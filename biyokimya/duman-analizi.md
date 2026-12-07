@@ -4,6 +4,12 @@
 
 Yanan bir sigara, biyokimyasal açıdan küçük bir **kimyasal reaktör** gibi davranır. Sigaranın yanan ucundaki sıcaklık nefes çekildiğinde **800–900 °C**'ye ulaşır. Bu yüksek ısıda tütün yaprağı, kağıt ve endüstriyel katkı maddeleri (nemlendiriciler, amonyak bileşikleri, şekerler, aromalar) piroliz ve pirosentez süreçlerinden geçerek **7.000'den fazla kimyasal bileşik** üretir.
 
+> *"Tütün dumanına maruziyetin güvenli bir düzeyi yoktur. Tek bir sigaradan alınan duman bile kan damarlarının iç yüzeyine anında zarar verir ve DNA üzerinde kansere giden zinciri başlatabilecek kimyasal bir iz bırakır."*
+> — **U.S. Surgeon General Raporu**, *How Tobacco Smoke Causes Disease* (2010)
+
+> *"Tütün, kullanım talimatına birebir uyulduğunda dahi kullanıcılarının yarısını öldüren yegâne yasal tüketim ürünüdür. Dünya genelinde her yıl 8 milyondan fazla insan tütün kaynaklı hastalıklar nedeniyle hayatını kaybetmektedir."*
+> — **Dünya Sağlık Örgütü (WHO)**, *Tobacco Fact Sheet*
+
 ---
 
 ## 1. Dumanın İki Fazı: Gaz ve Partikül
@@ -47,6 +53,9 @@ Sigara yalnızca akciğeri değil, kan dolaşımının ulaştığı **tüm organ
 
 - **Filtre ve "Light" İllüzyonu:** Düşük katranlı olarak pazarlanan sigaraların filtrelerinde mikroskobik havalandırma delikleri bulunur. Ancak içici, alışık olduğu nikotin dozunu almak için farkında olmadan daha derin ve daha sık nefes çeker (*telafi edici içim*), parmaklarıyla bu delikleri kapatır ve sonuçta benzer düzeyde toksine maruz kalır.
 - **Sarma / "Organik" Tütün:** Katkısız veya elde sarılmış tütün de yandığında katran, karbonmonoksit, PAH ve nitrozamin üretir. Zararı oluşturan ana etken yalnızca fabrikasyon katkı maddeleri değil, **bitkisel materyalin yanması (yanma/piroliz)** ve tütünün kendi alkaloidleridir.
+
+> *"Tütünün 'doğal', 'katkısız' veya 'hafif' olarak etiketlenmesi, yanma sonucu ortaya çıkan 70'ten fazla kanserojenin biyolojik gerçekliğini değiştirmez; yalnızca risk algısını maskeler."*
+> — **Uluslararası Kanser Araştırma Ajansı (IARC)**, *Monographs Vol. 100E* (özet değerlendirme)
 
 ---
 

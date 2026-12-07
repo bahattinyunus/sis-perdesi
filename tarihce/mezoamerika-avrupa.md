@@ -29,8 +29,12 @@ Mezoamerika (Maya, Aztek) ve Kuzey Amerika yerli topluluklarında tütün, bugü
 
 ## 3. 1492 ve Kıtalar Arası Taşınma
 
-- **Ekim 1492:** Kristof Kolomb'un Karayipler'e (Guanahani / Küba) ulaşmasıyla yerliler Avrupalı denizcilere hediye olarak kurutulmuş tütün yaprakları sundu. Kolomb'un seyir defterinde yerlilerin yaprakları yakıp dumanını içlerine çektiklerinden şaşkınlıkla bahsedilir.
-- **Rodrigo de Jerez:** Kolomb'un mürettebatından olan Jerez, tütün içme alışkanlığını İspanya'ya taşıyan ilk Avrupalılardan biri olarak bilinir. Rivayete göre ağzından ve burnundan duman çıkardığını gören komşularının ihbarıyla Engizisyon tarafından "şeytanla işbirliği" şüphesiyle yargılanıp yıllarca hapsedilmiştir.
+- **Ekim 1492:** Kristof Kolomb'un Karayipler'e (Guanahani / Küba) ulaşmasıyla yerliler Avrupalı denizcilere hediye olarak kurutulmuş tütün yaprakları sundu. Kolomb'un sefer notlarını aktaran **Bartolomé de las Casas**, Avrupalıların bu alışkanlıkla ilk karşılaşmasını şöyle nakleder:
+
+> *"Yerliler, 'tütün' (tabaco) dedikleri kurutulmuş otları bir yaprağın içine sarıp bir ucunu yakıyor, diğer ucundan nefesleriyle içlerine çekiyorlar; bunun kendilerini uyuşturduğunu ve yorgunluklarını aldığını söylüyorlardı. Bu garip âdeti gören bizim İspanyollar ise bunda ne lezzet bulduklarını bir türlü anlayamıyorlardı."*
+> — **Bartolomé de las Casas**, *Historia de las Indias* (Kolomb'un 1492 Seyir Defteri'nden aktarım)
+
+- **Rodrigo de Jerez:** Kolomb'un mürettebatından olan Jerez, tütün içme alışkanlığını İspanya'ya taşıyan ilk Avrupalılardan biri olarak bilinir. Rivayete göre ağzından ve burnundan duman çıkardığını gören komşularının ihbarıyla Engizisyon tarafından *"yalnızca şeytanın bir insana ağzından duman üfleme gücü verebileceği"* şüphesiyle yargılanıp yıllarca hapsedilmiştir. Serbest kaldığında ise tütün İspanya limanlarında çoktan yayılmaya başlamıştı.
 
 ---
 
@@ -44,12 +48,27 @@ Tütünün Avrupa saraylarında itibar kazanması tıbbi bir yanılgıyla başla
 
 ---
 
-## 5. Avrupa'da İlk Tepkiler ve Sömürge Ekonomisi
+## 5. Avrupa'da İlk Tepkiler, Dini Yasaklar ve Sömürge Ekonomisi
 
 Tütün 16. yüzyılın sonundan itibaren Avrupa'da hızla iki kutuplu bir tepki doğurdu:
 
-- **Karşı Çıkışlar:** İngiltere Kralı **I. James**, 1604 yılında yayımladığı *A Counterblaste to Tobacco* (Tütüne Karşı Bir Haykırış) adlı risalesinde tütünü *"göze iğrenç, buruna nefret verici, beyne zararlı, akciğere tehlikeli; cehennemin dibinden yükselen korkunç Kara Styx dumanına en çok benzeyen alışkanlık"* olarak tanımladı ve ağır vergiler koydu.
-- **Ekonomik Zafer:** Kraliyet karşıtlığına rağmen, Virginia (Jamestown, 1612 — John Rolfe) kolonisinde başlayan büyük ölçekli tütün plantasyonları İngiliz ve İspanyol hazineleri için devasa bir vergi ve ticaret gelirine dönüştü. Kısa süre içinde ahlaki ve tıbbi endişeler, sömürge ekonomisinin vergi iştahına yenik düştü.
+- **İngiltere Kralı I. James'in Sert Eleştirisi (1604):** Kral I. James, *A Counterblaste to Tobacco* (Tütüne Karşı Bir Haykırış) adlı ünlü risalesinde tütünü tarihin en keskin cümlelerinden biriyle mahkûm etti:
+
+> *"Göze iğrenç, buruna nefret verici, beyne zararlı, akciğere tehlikeli bir alışkanlık... O kara ve pis dumanı, cehennemin dipsiz çukurundan yükselen korkunç Kara Styx buharına en çok benzeyen şeydir."*
+> — **Kral I. James**, *A Counterblaste to Tobacco* (1604)
+
+Aynı risalede I. James, tütünün "ilaç" olduğu iddiasıyla da alay ederek şu soruyu sorar:
+
+> *"Aynı tek bir duman nasıl olur da hem soğuk mizaçlıya hem sıcak mizaçlıya, hem baş ağrısına hem mideye iyi gelebilir? Bu, bütün akıl sahiplerinin gözünde açık bir safsatadır."*
+> — **Kral I. James**, *A Counterblaste to Tobacco* (1604)
+
+- **Kiliselerde ve Çarlık Rusya'sında Yasaklar:**
+  - **Papa VIII. Urban (1642):** İspanya'nın Sevilla şehrindeki kiliselerde ayin sırasında enfiye ve tütün kullanılmasını aforoz tehdidiyle yasakladı.
+  - **Çar Mihail Romanov (1634):** Rusya'da tütün bulundurmayı ve içmeyi ağır bedensel cezalar ve sürgünle yasakladı; zira Moskova'daki ahşap ev yangınlarının başlıca sebebi tütün koruydu.
+- **Ekonomik Zafer:** Kraliyet ve kilise karşıtlığına rağmen, Virginia (Jamestown, 1612 — **John Rolfe**) kolonisinde başlayan büyük ölçekli tütün plantasyonları İngiliz ve İspanyol hazineleri için devasa bir vergi ve ticaret gelirine dönüştü. Kısa süre içinde ahlaki ve tıbbi endişeler, sömürge ekonomisinin vergi iştahına yenik düştü.
+
+> *"Tütün, Amerika'nın Avrupa'ya altın ve gümüşten sonra gönderdiği en kârlı, fakat insanlık tarihine faturası en ağır tarım ürününe dönüştü."*
+> — **Jordan Goodman**, *Tobacco in History* (özet değerlendirme)
 
 ---
 

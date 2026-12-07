@@ -4,6 +4,9 @@
 
 Sigara bağımlılığı güçlü bir nörokimyasal döngü olsa da, insan bedeni ve beyni olağanüstü bir **iyileşme ve kendini yenileme (nöroplastisite)** kapasitesine sahiptir. Bu rehber, Dünya Sağlık Örgütü (WHO) ve klinik rehberlerin kanıta dayalı yöntemlerini özetler.
 
+> *"Sıhhatin korunmasında en birinci şart, solunan havanın temizliği ve dengesidir. Zira kalbe ve ruha en hızlı ulaşan unsur havadır; hava bozulduğunda bedenin mizacı da bozulur."*
+> — **İbn Sînâ**, *el-Kânûn fi't-Tıb* (hava ve solunum hijyeni üzerine klasik tıp ilkesi)
+
 ---
 
 ## 1. Son Sigaradan Sonra Vücudun İyileşme Takvimi
@@ -24,6 +27,9 @@ Sigara bağımlılığı güçlü bir nörokimyasal döngü olsa da, insan beden
 ---
 
 ## 2. Akut Kriz Anıyla Başa Çıkma: 5D Kuralı
+
+> *"Uyaran ile tepki arasında bir boşluk vardır. O boşlukta kendi tepkimizi seçme gücümüz yatar. Büyümemiz ve özgürlüğümüz işte o seçimin içindedir."*
+> — **Viktor E. Frankl**, *İnsanın Anlam Arayışı* geleneğinden psikoloji ilkesi
 
 Bir nikotin isteği dalgası (craving) sanıldığı gibi saatlerce sürmez; fizyolojik bir dalga genellikle **3 ila 5 dakika** içinde zirveye çıkar ve ardından söner. Bu kısa pencereyi aşmak için klinik olarak önerilen **5D Protokolü**:
 

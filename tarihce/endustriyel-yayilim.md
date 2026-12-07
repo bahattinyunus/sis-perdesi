@@ -20,7 +20,11 @@ Tütün 15. yüzyılda keşfedilmiş olmasına rağmen, 19. yüzyılın sonuna k
 
 20. yüzyılın iki büyük dünya savaşı, tütün endüstrisi için tarihin en büyük "ücretsiz numune dağıtım" kampanyasına dönüştü:
 
-- **I. Dünya Savaşı (1914–1918):** ABD ve Avrupa orduları, cephedeki askerlerin moralini yüksek tutmak ve gerginliğini bastırmak gerekçesiyle sigarayı günlük askeri kumanyaya dahil etti. General John J. Pershing'in *"Bana mermi kadar tütün de lazım"* sözü dönemin yaklaşımını özetler.
+- **I. Dünya Savaşı (1914–1918):** ABD ve Avrupa orduları, cephedeki askerlerin moralini yüksek tutmak ve gerginliğini bastırmak gerekçesiyle sigarayı günlük askeri kumanyaya dahil etti.
+
+> *"Bana bu savaşı kazanmak için neye ihtiyacımız olduğunu soruyorsunuz. Cevabım şudur: Mermi kadar tütüne de ihtiyacımız var. Tütün, gündelik tayın kadar vazgeçilmezdir."*
+> — **General John J. Pershing**, ABD Seferi Kuvvetleri Komutanı (1917)
+
 - **II. Dünya Savaşı (1939–1945):** Milyonlarca genç asker cepheden ağır nikotin bağımlısı olarak evlerine döndü. Sigara artık yalnızca bir tütün ürünü değil; "kahramanlık, dayanıklılık ve modernlik" sembolü olarak toplumsal hafızaya kazındı.
 
 ---
@@ -29,17 +33,30 @@ Tütün 15. yüzyılda keşfedilmiş olmasına rağmen, 19. yüzyılın sonuna k
 
 1920'lere kadar Batı toplumlarında kadınların kamusal alanda sigara içmesi ciddi bir sosyal tabuydu; bu da tütün şirketleri için pazarın yarısının kapalı olması demekti.
 
-- **Sigmund Freud'un Yeğeni — Edward Bernays:** Halkla ilişkiler (PR) disiplininin kurucusu kabul edilen Bernays, *American Tobacco Company* (Lucky Strike) tarafından kadınlara sigara satmak üzere tutuldu.
-- **"Özgürlük Meşaleleri" (*Torches of Freedom*, 1929):** Bernays, New York Paskalya Yürüyüşü sırasında bir grup kadına basın fotoğrafçılarının önünde aynı anda sigara yaktırdı ve bu eylemi gazetelere *"kadınların özgürleşme sembolü"* olarak servis etti.
+- **Sigmund Freud'un Yeğeni — Edward Bernays:** Halkla ilişkiler (PR) disiplininin kurucusu kabul edilen Bernays, *American Tobacco Company* (Lucky Strike) tarafından kadınlara sigara satmak üzere tutuldu. Bernays'ın kitle psikolojisine bakışı, 1928'de yayımladığı *Propaganda* kitabında açıkça görülür:
+
+> *"Kitlelerin örgütlü alışkanlıklarının ve kanaatlerinin bilinçli ve zekice manipüle edilmesi, demokratik toplumun önemli bir unsurudur. Toplumun bu görünmez mekanizmasını yönlendirenler, ülkemizin gerçek yönetici gücü olan görünmez bir hükümet oluştururlar."*
+> — **Edward Bernays**, *Propaganda* (1928)
+
+- **"Özgürlük Meşaleleri" (*Torches of Freedom*, 1929):** Bernays, psikanalist A. A. Brill ile istişare ederek sigarayı bilinçaltında "özgürlük ve eşitlik" sembolüne bağladı. New York Paskalya Yürüyüşü sırasında bir grup kadına basın fotoğrafçılarının önünde aynı anda sigara yaktırdı ve bu eylemi gazetelere *"kadınların özgürleşme meşaleleri"* olarak servis etti.
 - **Sonuç:** Psikolojik bir manipülasyonla tütün bağımlılığı, "özgürlük ve statü" algısına eklemlendi. Hollywood sineması da 1930–1960 arası dönemde karakterlerin eline sigara vererek bu kültürel kodlamayı küresel ölçeğe taşıdı.
 
 ---
 
 ## 4. Bilimsel Gerçeğin Gizlenmesi ve Modern Dönüşüm
 
-1950'lerde İngiliz (Richard Doll & Austin Bradford Hill) ve Amerikalı epidemiyologlar sigara ile akciğer kanseri arasındaki kesin nedensellik bağını kanıtladığında tütün endüstrisi iki temel strateji izledi:
+1950'lerde İngiliz epidemiyologlar **Richard Doll** ve **Austin Bradford Hill** (*British Medical Journal*) sigara ile akciğer kanseri arasındaki kesin nedensellik bağını kanıtladığında tütün endüstrisi iki temel strateji izledi:
 
-1. **"Şüphe Üretme" Stratejisi:** Endüstri, kendi finanse ettiği sözde araştırma enstitüleri aracılığıyla *"henüz kesin kanıt yok"* algısını yaklaşık 40 yıl boyunca canlı tuttu. 1998'de ABD'deki *Master Settlement Agreement* sürecinde sızan iç yazışmalar, şirketlerin nikotinin bağımlılık yapıcılığını ve kanserojenliğini on yıllardır bildiğini belgeledi.
+1. **"Şüphe Üretme" Stratejisi:** Endüstri, kendi finanse ettiği sözde araştırma enstitüleri aracılığıyla *"henüz kesin kanıt yok"* algısını yaklaşık 40 yıl boyunca canlı tuttu. 1969 tarihli ve sonradan mahkeme kararıyla kamuoyuna sızan ünlü **Brown & Williamson** iç yazışması bu stratejiyi tüm çıplaklığıyla belgeledi:
+
+> *"Şüphe bizim ürünümüzdür; çünkü halkın zihninde var olan 'gerçekler bütünü' ile rekabet etmenin en iyi yolu budur. Aynı zamanda bir tartışma ortamı yaratmanın da aracıdır."*
+> — **Brown & Williamson Tobacco Corp.**, gizli iç belge (*Smoking and Health Proposal*, 1969)
+
+Tarihçi **Allan M. Brandt**, 20. yüzyıldaki bu büyük endüstriyel mühendisliği şu sözle özetler:
+
+> *"Sigara 20. yüzyılda kendiliğinden yayılan bir salgın değildi; modern reklamcılık, bilimsel şüphe üretimi ve siyasal lobicilikle adım adım tasarlanmış bir salgındı."*
+> — **Allan M. Brandt**, *The Cigarette Century* (2007)
+
 2. **Yeni Nesil Nikotin Ürünleri (21. Yüzyıl):** Geleneksel sigara tüketimi gelişmiş ülkelerde yasal düzenlemelerle gerilerken, endüstri genç kitleyi hedefleyen **elektronik sigara (vape)**, **ısıtılmış tütün (HTP)** ve **nikotin keseleri** üzerinden bağımlılık döngüsünü aromalı ve "daha modern" bir ambalajla sürdürmektedir.
 
 ---

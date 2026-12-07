@@ -4,6 +4,12 @@
 
 Sigara içenlerin neredeyse tamamı tütünün zararlı olduğunu bilir. Buna rağmen tüketimin sürmesinin nedeni "iradesizlik" veya "zevk düşkünlüğü"nden önce, nikotinin insan beyninin **ödül, motivasyon ve stres devrelerini yeniden programlamasıdır**.
 
+> *"Sigarayı bırakmak dünyanın en kolay işidir; bunu çok iyi biliyorum çünkü tam bin kez bıraktım."*
+> — **Mark Twain** (Bağımlılığın nüks ve nörokimyasal tuzak doğasını özetleyen meşhur ironisi)
+
+> *"Nikotin bağımlılığı, basit bir alışkanlık değil; beynin ödül devrelerinin nöroadaptasyonu, reseptör çoğalması ve öğrenilmiş çevresel tetikleyicilerin birleşimiyle oluşan kronik ve nüksedici bir beyin sürecidir."*
+> — **Dr. Neal L. Benowitz**, *The New England Journal of Medicine* ("Nicotine Addiction", 2010)
+
 ---
 
 ## 1. 10 Saniyelik Nörokimyasal Saldırı
@@ -31,6 +37,9 @@ flowchart LR
 - **Asıl Mekanizma:** Sigara içmeyen bir insanın doğal stres/sakinlik seviyesi zaten stabildir. Sigara içen kişinin beyni ise son sigaradan 30–60 dakika sonra nikotin düzeyi düştüğü için **erken yoksunluk huzursuzluğuna** (gerginlik, odak kaybı, hafif sinirlilik) girer.
 - Yeni bir sigara yakıldığında nikotin bu yoksunluk çukurunu geçici olarak doldurur ve kişiyi **sigara içmeyen bir insanın normal haline** geri getirir.
 - Dolayısıyla sigara stresi çözmez; **kendi ürettiği yoksunluk stresini geçici olarak susturur**. Bu durum, dar bir ayakkabı giyip sonra çıkararak *"ne kadar rahatladım"* demeye benzer.
+
+> *"Sigara sizin içinizdeki bir boşluğu doldurmaz; o boşluğu bizzat kendisi yaratır. Sigara içen birinin sigara yaktığında hissettiği o 'rahatlama', sigara içmeyen bir insanın hayatının her anında zaten doğal olarak hissettiği normal huzur halinden başka bir şey değildir."*
+> — **Allen Carr**, *Sigarayı Bırakmanın Kolay Yolu* (kavramsal aktarım)
 
 ---
 

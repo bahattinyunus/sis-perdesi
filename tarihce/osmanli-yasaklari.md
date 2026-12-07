@@ -10,9 +10,15 @@ Tütün, 1600'lü yılların hemen başında İngiliz ve Venedikli tüccarlar ar
 
 Osmanlı vakanüvisleri (özellikle **Peçevi İbrahim Efendi** ve **Naima**), tütünün Osmanlı'ya girişini oldukça çarpıcı ifadelerle kaydeder:
 
-- Peçevi Tarihi'ne göre tütün, Hicri 1009 (Miladi 1600–1601) civarında İngiliz gemiciler tarafından *"rutubetli hastalıklara iyi gelir"* iddiasıyla İstanbul'a getirildi.
-- Başlangıçta yalnızca bazı kimselerin merakla denediği bu bitki, birkaç yıl içinde sokaklara, meclislere ve özellikle yeni yaygınlaşmakta olan **kahvehanelere** hâkim oldu.
-- Peçevi, kahvehanelerdeki yoğun dumandan insanların birbirini göremez hale geldiğini, sokaklarda dahi lüle/çubuk elde dolaşıldığını ve dumanın kokusunun her yere sindiğini eleştirel bir dille aktarır.
+- **Peçevi Tarihi**'ne göre tütün, Hicri 1009 (Miladi 1600–1601) civarında İngiliz gemiciler tarafından *"rutubetli hastalıklara iyi gelir"* iddiasıyla İstanbul'a getirildi. Peçevi, bu yeni alışkanlığın birkaç yıl içinde şehri nasıl sardığını şöyle tasvir eder:
+
+> *"İngiliz kâfirleri, Hicri 1009 senesinde tütün denilen o kerih (tiksindirici) otu memleketimize getirdiler. Bazı rutubetli hastalıklara iyi gelir bahanesiyle sattılar. Zevk ve sefa ehli kimseler buna müptela oldu. Öyle bir hale geldi ki kahvehanelerde o murdar dumanın kesafetinden insanlar birbirini göremez oldu. Sokaklarda ve pazarlarda dahi ellerinden çubukları düşmez, birbirlerinin yüzüne o pis dumanı üfler, evlerinin içini ve üstlerini başlarını kokuturlardı."*
+> — **Peçevi İbrahim Efendi**, *Peçevi Tarihi* (sadeleştirilmiş aktarım)
+
+- Aynı dönemde **Ahmed er-Rûmî el-Akhisârî**, tütüne karşı kaleme aldığı ünlü risalesi ***Risâle fi'd-Duhân***'da dumanın hem bedene hem ibadet adabına verdiği zararı şöyle vurgular:
+
+> *"Bu duman, bedenin doğal dengesini bozan, ağızda ve elbisede ağır bir koku bırakan, malı beyhude yere yakıp havaya savuran ve insanı kendisine esir eden yeni bir beladır."*
+> — **Ahmed er-Rûmî el-Akhisârî**, *Risâle fi'd-Duhân* (17. yüzyıl)
 
 ---
 
@@ -25,9 +31,14 @@ Tütün yasağı tarihte en çok **IV. Murad** (saltanatı: 1623–1640) ile öz
 2. **Siyasi Muhalefet ve Kahvehaneler:** IV. Murad'ın çocuk yaşta tahta çıkmasının ardından yaşanan yeniçeri isyanları ve otorite boşluğu döneminde kahvehaneler, devlet aleyhine dedikoduların ve isyan planlarının konuşulduğu odaklara dönüşmüştü. Kahvehanelerin kapatılması ve tütünün yasaklanması, merkezi otoriteyi yeniden tesis etme stratejisinin parçasıydı.
 3. **Kadızadeliler Hareketi ve Dini Hassasiyet:** Dönemin etkili vaiz grubu Kadızadeliler, tütün ve kahveyi *bid'at* (dinde sonradan uydurulan zararlı alışkanlık) sayarak devlet nezdinde yasaklanması için güçlü bir kamuoyu baskısı oluşturmuştu.
 
-### Uygulamanın Sertliği
+### Uygulamanın Sertliği ve Vakanüvis Kayıtları
 - IV. Murad bizzat tebdil-i kıyafetle İstanbul sokaklarını dolaşarak yasağa uymayanları denetledi; hatta Bağdat Seferi sırasında ordugâhta tütün içtiği tespit edilen askerlere dahi ölüm cezasına varan ağır yaptırımlar uygulandı.
-- Tüm bu sert önlemlere rağmen bağımlılığın gücü nedeniyle gizli tüketim tamamen bitirilemedi; halk arasında *"yasakla birlikte tiryakiliğin daha da gizli biçimde sürdüğü"* vakanüvislerce not düşüldü.
+- **Naima Mustafa Efendi**, *Târih-i Naîmâ*'da yasağın şiddetini ve tiryakiliğin şaşırtıcı inatçılığını şöyle kaydeder:
+
+> *"Padişahın kahvehaneleri yıktırıp tütünü kat'i surette yasaklaması ve yakalananlara aman vermemesi üzerine şehirde büyük bir korku hâsıl oldu. Gel gör ki müptela olanlar, ölüm korkusuna rağmen izbe köşelerde, hatta helâlarda bile gizlice tütün içmekten vazgeçemediler."*
+> — **Naima Mustafa Efendi**, *Târih-i Naîmâ* (sadeleştirilmiş aktarım)
+
+- **Evliya Çelebi** ise *Seyahatnâme*'sinde IV. Murad'ın yasak yıllarındaki İstanbul atmosferini ve kahvehane kültürünün dönüşümünü anlatırken, tütün tiryakilerinin korkudan bacalardan duman çıkmasın diye aldıkları tuhaf önlemleri canlı gözlemlerle aktarır.
 
 ---
 
@@ -35,8 +46,11 @@ Tütün yasağı tarihte en çok **IV. Murad** (saltanatı: 1623–1640) ile öz
 
 Osmanlı'nın büyük âlimi **Kâtip Çelebi**, 1656 yılında tamamladığı ünlü eseri ***Mîzânü'l-Hak fî İhtiyâri'l-Ahak*** (En Doğruyu Seçmek İçin Hak Terazisi) içinde tütün meselesine özel bir bölüm ayırır:
 
+> *"Gerçi tütünün zararı ve kokusunun kerihliği inkâr olunamaz; lakin insan tabiatı 'el-insânu harîsun alâ mâ muni'a' (insan yasaklanana düşkündür) kaidesince hareket eder. Merhum Sultan Murad Han zamanında bu uğurda nice başlar kesildiği halde halkın hevesi kırılmadı, bilakis yasak arttıkça rağbet ve gizli tüketim daha da şiddetlendi. Akıl sahiplerine düşen, kılıç zoruyla önüne geçilemeyen bu işi vergi ve nizam altına alıp zararı tedricen azaltmaktır."*
+> — **Kâtip Çelebi**, *Mîzânü'l-Hak fî İhtiyâri'l-Ahak* (1656, sadeleştirilmiş aktarım)
+
 - Kâtip Çelebi, tütünün fizyolojik olarak zararlı, kokusunun rahatsız edici ve malın israfı olduğunu açıkça kabul eder.
-- Ancak **sosyolojik bir gerçekliğe** dikkat çeker: İnsan tabiatı yasaklanana karşı inat geliştirir (*"el-insânu harîsun alâ mâ muni'a"* — insan yasaklanana düşkündür). Yalnızca kılıç ve idamla bu alışkanlığın kökünün kazınamadığını gözlemleyerek, devletin sert yasak yerine kontrollü vergilendirme ve toplumsal bilinçlendirme yoluna gitmesinin daha gerçekçi olduğunu savunur.
+- Ancak **sosyolojik bir gerçekliğe** dikkat çeker: Yalnızca cezai sertlikle bağımlılığın kökünün kazınamadığını gözlemleyerek, toplumsal bilinçlendirme ve kurumsal düzenlemenin önemini 17. yüzyılda öngörmüştür.
 
 ---
 

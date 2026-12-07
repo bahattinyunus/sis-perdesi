@@ -30,6 +30,15 @@ Fıkıh usulünde **"El-hükmü ale'ş-şey'i fer'un an tasavvurihî"** (*Bir ş
 
 Modern tıbbın tütünün **doğrudan ve kesin biçimde öldürücü/kanserojen** olduğunu ortaya koymasıyla birlikte eski dönemdeki "zararı kesin değil" gerekçesi ortadan kalkmıştır. Günümüzde **Diyanet İşleri Başkanlığı Din İşleri Yüksek Kurulu**, **Ezher Fetva Kurulu**, **İslam Fıkıh Akademisi** ve pek çok çağdaş müçtehit sigaranın **haram** olduğu yönünde fetva vermektedir.
 
+> *"Sigara içmek, insan sağlığına ciddi ve kesin zararlar vermesi, canı ve malı tehlikeye atması, başkasının hakkına (pasif içicilik yoluyla) tecavüz oluşturması ve israfa yol açması sebebiyle dinen haramdır; bir Müslümanın bu zararlı alışkanlıktan uzak durması gerekir."*
+> — **Diyanet İşleri Başkanlığı Din İşleri Yüksek Kurulu** (Sigaranın Dini Hükmü Kararı, özet metin)
+
+> *"Şeriatın bütün hükümleri kulların dünya ve ahiret maslahatlarını (can, akıl, din, nesil ve malın korunmasını) temin etmek ve zararları defetmek üzere vaz' edilmiştir."*
+> — **İmam Şâtıbî**, *el-Muvâfakât* (*Makâsıdü'ş-Şerîa* temel ilkesi)
+
+> *"Şüphesiz ki bedenin senin üzerinde hakkı vardır."*
+> — **Hz. Muhammed (s.a.v.)** (Buhârî, *Savm*, 51; Müslim, *Sıyâm*, 183)
+
 ### Beş Temel Şer'î Dayanak
 
 1. **Canın Korunması (*Hıfzu'n-Nefs*):**
