@@ -1,0 +1,67 @@
+# ⚖️ İslam Hukuku (Fıkıh) Perspektifi: Tarihi Tartışmalar ve Çağdaş Fetvalar
+
+> [← Bırakma Rehberi](../biyokimya/birakma-rehberi.md) | [Ana Sayfa](../README.md) | [Sonraki: Cinler, Koku ve İrade →](cinler-koku-ve-irade.md)
+
+Tütün, Hz. Muhammed (s.a.v.) döneminden yaklaşık bin yıl sonra Eski Dünya'ya ulaştığı için Kur'an-ı Kerim'de ve sahih hadislerde doğrudan ismiyle geçmez. İslam hukukunda bu tür sonradan ortaya çıkan meseleler (*nevâzil*), **kıyas**, **istislah (maslahat)** ve **makâsıdü'ş-şerîa** (dinin beş temel koruma hedefi: can, akıl, din, nesil ve mal) ilkeleri çerçevesinde değerlendirilir.
+
+---
+
+## 1. Hüküm Evrimi: Neden Görüşler Zamanla Kesinleşti?
+
+Fıkıh usulünde **"El-hükmü ale'ş-şey'i fer'un an tasavvurihî"** (*Bir şey hakkında hüküm vermek, o şeyin mahiyetini doğru bilmeye bağlıdır*) ilkesi esastır. Tütünün biyolojik zararları yüzyıllar içinde tıbben kesinleştikçe fıkhi hüküm de buna paralel olarak netleşmiştir:
+
+| Dönem | Tıbbi Bilgi Düzeyi | Hakim Fıkhi Yaklaşımlar |
+| :--- | :--- | :--- |
+| **17. Yüzyıl Başları** | Tütünün tıbbi zararı bilinmiyor; hatta bazı çevrelerde "ilaç" sanılıyor. | **Üç görüş:** *Mubah* (eşyada asıl olan ibahadır), *Mekruh* (kötü koku ve israf), *Haram* (sarhoşluk/uyuşturma ve zarar şüphesi). |
+| **18.–19. Yüzyıllar** | Kötü koku, bağımlılık ve maddi israf belirgin; ancak kanser ilişkisi henüz laboratuvarla kanıtlanmamış. | Çoğunluk görüşü **Tahrimen Mekruh** (harama yakın mekruh) veya **Tenzîhen Mekruh** ekseninde şekillenir. |
+| **20. Yüzyıl Ortası – Günümüz** | 7.000+ kimyasal, 70+ kanserojen, KOAH, kalp krizi ve erken ölüm ilişkisi kesin tıbbi kanıtlarla sabit. | Çağdaş fıkıh kurulları ve alimlerin ezici çoğunluğu **Haram** hükmünde birleşir. |
+
+---
+
+## 2. Tarihi Dönem Alimlerinin Yaklaşımları
+
+- **Haram Diyen Klasik Alimler:** Osmanlı'da Ahmed er-Rûmî el-Akhisârî, Şeyhülislam Sun'ullah Efendi, Şeyhülislam Zekeriyyazâde Yahya Efendi, Mısır'da İbrahim el-Lekânî ve Maliki fakihlerinden bazıları tütünü *müftir* (bedeni uyuşturan/gevşeten) ve zararlı görerek **haram** saymışlardır.
+- **Tahrimen Mekruh Diyenler:** İbn Âbidîn (*Reddü'l-Muhtâr*) gibi geç dönem Hanefi fakihlerinin bir kısmı, tütünün doğrudan sarhoş edici (*müskir*) olmadığını ancak kötü kokusuyla cami cemaatini ve melekleri rahatsız ettiğini (çiğ soğan-sarımsak hadisi kıyasıyla) ve mal israfına yol açtığını belirterek *mekruh* çizgisinde durmuştur. Ancak İbn Âbidîn dahi *"kişiye zarar verdiği sabit olursa o kişi hakkında haram olur"* kaydını düşmüştür.
+- **Mubah / İhtiyatlı Yaklaşanlar:** Şeyhülislam Bahâyî Efendi ve Abdülganî en-Nablusî gibi alimler, kesin zarar delili olmadığı dönem şartlarında "eşyada asıl olan ibahadır" kaidesini öncelemişlerdir.
+
+---
+
+## 3. Çağdaş Fıkıh Kurulları ve Temel Şer'î Deliller
+
+Modern tıbbın tütünün **doğrudan ve kesin biçimde öldürücü/kanserojen** olduğunu ortaya koymasıyla birlikte eski dönemdeki "zararı kesin değil" gerekçesi ortadan kalkmıştır. Günümüzde **Diyanet İşleri Başkanlığı Din İşleri Yüksek Kurulu**, **Ezher Fetva Kurulu**, **İslam Fıkıh Akademisi** ve pek çok çağdaş müçtehit sigaranın **haram** olduğu yönünde fetva vermektedir.
+
+### Beş Temel Şer'î Dayanak
+
+1. **Canın Korunması (*Hıfzu'n-Nefs*):**
+   - *"Kendi ellerinizle kendinizi tehlikeye atmayın."* (Bakara, 2/195)
+   - *"Kendinizi öldürmeyin. Şüphesiz Allah size karşı çok merhametlidir."* (Nisâ, 4/29)
+   - Sigara, ani bir intihar değilse de tıbben **yavaşlatılmış ve zamana yayılmış öz-tahribat** niteliği taşır.
+
+2. **Zararın Yasaklanması (*Lâ Darar* İlkesi):**
+   - *"İslam'da zarar vermek de zarara zararla karşılık vermek de yoktur."* (İbn Mâce, Ahkâm, 17; Muvatta, Akdiye, 31)
+   - Pasif içicilik yoluyla aile bireylerine, çocuklara ve çevredeki insanlara zarar verilmesi **kul hakkı** boyutunu doğurur.
+
+3. **Habâis (Pis ve Zararlı Şeyler) Kapsamı:**
+   - *"O peygamber onlara temiz ve hoş şeyleri (*tayyibât*) helal, pis ve zararlı şeyleri (*habâis*) haram kılar."* (A'râf, 7/157)
+   - Zehirli, ağır kokulu ve bağımlılık yapıcı tütün dumanı *tayyibât* değil, *habâis* kategorisinde değerlendirilir.
+
+4. **Malın Korunması ve İsraf Yasağı (*Hıfzu'l-Mâl*):**
+   - *"Yiyin, için fakat israf etmeyin. Çünkü Allah israf edenleri sevmez."* (A'râf, 7/31)
+   - *"Saçıp savuranlar (mübezzirler) şeytanların kardeşleridir."* (İsrâ, 17/27)
+   - Hiçbir maddi veya manevi fayda sağlamadan, aksine bedene zarar veren bir şeye düzenli servet harcanması klasik fıkıhta **tebzîr** (malın anlamsız ve zararlı yere telef edilmesi) kapsamına girer.
+
+5. **İrade ve Emanet Bilinci:**
+   - İslam'da beden insanın mutlak mülkü değil, Allah'ın ona teslim ettiği bir **emanettir**. Emanete bilerek zarar vermek ve nefsi kimyasal bir bağımlılığa köle kılmak sorumluluk doğurur.
+
+---
+
+## 4. Özet Değerlendirme
+
+Fıkıh literatüründe eski dönemdeki *mekruh* görüşü, **tütünün zararının henüz tıbben bilinmediği çağın** bilimsel verilerine dayanıyordu. Bugün gelinen noktada, tütünün hem kullanıcıya hem de çevresindekilere verdiği kesin zarar nedeniyle çağdaş İslam hukukunda sigaranın **haram** olduğu hükmü baskın ve yerleşik kanaattir.
+
+---
+
+> 📖 **İlgili Belgeler:**
+> - [Cinler, Koku ve İrade İlişkisi](cinler-koku-ve-irade.md)
+> - [Metafizik Okuma: Nefes-i Rahmânî ve Ahir Zaman](metafizik-okuma.md)
+> - [Osmanlı'da Tütün Yasakları ve Kâtip Çelebi](../tarihce/osmanli-yasaklari.md)
