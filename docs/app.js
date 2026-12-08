@@ -1,0 +1,570 @@
+"use strict";
+
+const REPO_BLOB_BASE = "https://github.com/bahattinyunus/sis-perdesi/blob/main/";
+
+const QUOTES = [
+  {
+    category: "bilim",
+    text: "Tütün, kullanım talimatına birebir uyulduğunda dahi kullanıcılarının yarısını öldüren yegâne yasal tüketim ürünüdür.",
+    author: "Dünya Sağlık Örgütü (WHO) — Tobacco Fact Sheet"
+  },
+  {
+    category: "bilim",
+    text: "Sigara sizin içinizdeki bir boşluğu doldurmaz; o boşluğu bizzat kendisi yaratır.",
+    author: "Allen Carr — Sigarayı Bırakmanın Kolay Yolu"
+  },
+  {
+    category: "bilim",
+    text: "Dürtüye direnmek ya da ona teslim olmak yerine, bedende o an gerçekte ne hissettiğinizi yargılamadan gözlemlediğinizde otomatik döngü çözülmeye başlar.",
+    author: "Dr. Judson Brewer — The Craving Mind"
+  },
+  {
+    category: "tarih",
+    text: "Merhum Sultan Murad Han zamanında bu uğurda nice başlar kesildiği halde halkın hevesi kırılmadı; akıl sahiplerine düşen, zararı nizam ve bilinçle tedricen azaltmaktır.",
+    author: "Kâtip Çelebi — Mîzânü'l-Hak fî İhtiyâri'l-Ahak (1656)"
+  },
+  {
+    category: "tarih",
+    text: "Şüphe bizim ürünümüzdür; çünkü halkın zihninde var olan 'gerçekler bütünü' ile rekabet etmenin en iyi yolu budur.",
+    author: "Brown & Williamson Tobacco Corp. — Gizli İç Belge (1969)"
+  },
+  {
+    category: "ekoloji",
+    text: "Tütün yalnızca insan sağlığını değil, üzerinde yaşadığımız gezegenin tüm ekosistemini zehirlemektedir; her yıl trilyonlarca zehirli izmarit toprağa ve denizlere karışmaktadır.",
+    author: "Dünya Sağlık Örgütü (WHO) — Tobacco: Poisoning Our Planet (2022)"
+  },
+  {
+    category: "ekoloji",
+    text: "Tütün kullanımının yol açtığı ekonomik yük, endüstrinin ödediği toplam vergi gelirlerini katbekat aşmaktadır.",
+    author: "WHO & U.S. National Cancer Institute — Monograph 21"
+  },
+  {
+    category: "maneviyat",
+    text: "Sıhhatin korunmasında en birinci şart, solunan havanın temizliği ve dengesidir; hava bozulduğunda bedenin mizacı da bozulur.",
+    author: "İbn Sînâ — el-Kânûn fi't-Tıb"
+  },
+  {
+    category: "maneviyat",
+    text: "Kalp bir kale gibidir; şeytan ise bu kaleye girmek isteyen bir düşmandır. Düşman, ancak senin nefsinde açık bıraktığın kapılardan içeri sızabilir.",
+    author: "İmam Gazâlî — İhyâü Ulûmi'd-Dîn"
+  },
+  {
+    category: "maneviyat",
+    text: "Alem, Rahmân'ın nefesiyle (Nefes-i Rahmânî) varlık bulur ve her an o nefesle hayatla tazelenir.",
+    author: "Muhyiddîn İbnü'l-Arabî — el-Fütûhâtü'l-Mekkiyye"
+  }
+];
+
+const TIMELINE_STEPS = [
+  {
+    id: "20m",
+    label: "20 Dakika",
+    title: "Nabız ve Tansiyon Normalleşmeye Başlar",
+    body: "Nikotinin damar daraltıcı akut etkisi zayıflamaya başlar; kalp atış hızınız ve kan basıncınız düşer, el ve ayak uçlarınızdaki periferik kan akışı ısınır."
+  },
+  {
+    id: "12h",
+    label: "8–12 Saat",
+    title: "Karbonmonoksit Temizlenir, Oksijen Yükselir",
+    body: "Hemoglobine oksijenden 200+ kat hızlı bağlanan karbonmonoksit düzeyi yarılanır ve normale döner. Beyin, kalp kası ve dokular yeniden tam oksijen almaya başlar."
+  },
+  {
+    id: "48h",
+    label: "24–48 Saat",
+    title: "Tat ve Koku Sinirleri Yeniden Uyanır",
+    body: "Akut kalp krizi riski düşmeye başlar. Duman nedeniyle körelmiş sinir uçları kendini onarır; yemeklerin gerçek tadını ve temiz havanın kokusunu fark etmeye başlarsınız."
+  },
+  {
+    id: "72h",
+    label: "72 Saat (3 Gün)",
+    title: "Nikotin Vücuttan Atılır — Büyük Eşik!",
+    body: "Vücuttaki serbest nikotin neredeyse tamamen temizlenir. Bronş tüpleri gevşediği için nefes alma kolaylaşır. Akut fiziksel yoksunluk zirvesi bu eşikten sonra inişe geçer."
+  },
+  {
+    id: "12w",
+    label: "2–12 Hafta",
+    title: "Reseptörler Normalleşir, Akciğer Kapasitesi Artar",
+    body: "Kan dolaşımı belirgin biçimde güçlenir ve akciğer fonksiyonları %30'a kadar iyileşir. Beyindeki fazla nikotinik reseptör sayısı sigara içmeyen bir bireyin düzeyine geri döner."
+  },
+  {
+    id: "9m",
+    label: "1–9 Ay",
+    title: "Bronş Silleri Canlanır, Öksürük Azalır",
+    body: "Hava yollarını süpüren mikroskobik tüycükler (siller) yeniden çalışmaya başlar; sabah öksürüğü, balgam, sinüs tıkanıklığı ve eforla gelen nefes darlığı azalır."
+  },
+  {
+    id: "1y",
+    label: "1 Yıl",
+    title: "Koroner Kalp Hastalığı Riski Yarıya İner",
+    body: "Tek bir dumansız yılın sonunda kalp damar hastalığı riski, içmeye devam eden bir bireye kıyasla %50 oranında azalır."
+  },
+  {
+    id: "5y",
+    label: "5 Yıl",
+    title: "İnme Riski Normal Seviyeye Yaklaşır",
+    body: "Ağız, boğaz, yemek borusu ve mesane kanseri riski yarı yarıya düşer; beyin damar kaynaklı inme riski sigara hiç içmemiş bireylerin seviyesine yaklaşır."
+  },
+  {
+    id: "10y",
+    label: "10 Yıl",
+    title: "Akciğer Kanseri Riski Yarıya Düşer",
+    body: "Akciğer kanserinden ölüm riski sigaraya devam edenlerin yaklaşık yarısına iner; gırtlak ve pankreas kanseri riskleri de belirgin biçimde geriler."
+  },
+  {
+    id: "15y",
+    label: "15 Yıl",
+    title: "Kalp Sağlığında Tam Yenilenme",
+    body: "Koroner kalp hastalığı riskiniz, hayatı boyunca hiç sigara içmemiş bir kişinin seviyesine iner."
+  }
+];
+
+const ARCHIVE_DOCS = [
+  {
+    cat: "tarih",
+    tag: "Tarihçe",
+    title: "Mezoamerika ve Avrupa'ya Giriş",
+    desc: "Şamanik ritüellerden 1492 Kolomb seyrine, Jean Nicot yanılgısından Kral I. James'in eleştirisine.",
+    path: "tarihce/mezoamerika-avrupa.md"
+  },
+  {
+    cat: "tarih",
+    tag: "Tarihçe",
+    title: "Osmanlı'da Tütün ve IV. Murad Yasakları",
+    desc: "Peçevi, Naima, 1633 Cibali Yangını, Kâtip Çelebi'nin sosyolojik tespiti ve Reji İdaresi.",
+    path: "tarihce/osmanli-yasaklari.md"
+  },
+  {
+    cat: "tarih",
+    tag: "Tarihçe",
+    title: "Endüstriyel Yayılım ve Reklam Mühendisliği",
+    desc: "1880 Bonsack makinesi, Dünya Savaşları, Edward Bernays ve 'Doubt is our product' belgesi.",
+    path: "tarihce/endustriyel-yayilim.md"
+  },
+  {
+    cat: "biyokimya",
+    tag: "Biyokimya",
+    title: "Dumanın Kimyasal Analizi",
+    desc: "800–900 °C piroliz, 7.000+ bileşik, 70+ IARC kanserojeni, Polonyum-210 ve pasif duman.",
+    path: "biyokimya/duman-analizi.md"
+  },
+  {
+    cat: "biyokimya",
+    tag: "Biyokimya",
+    title: "Nikotin Reseptörleri ve Dopamin Döngüsü",
+    desc: "10 saniyede kan-beyin bariyeri, α4β2 upregulation ve 'rahatlama' illüzyonunun nörobilimi.",
+    path: "biyokimya/dopamin-dongusu.md"
+  },
+  {
+    cat: "biyokimya",
+    tag: "Biyokimya",
+    title: "Bilimsel Bırakma Rehberi",
+    desc: "İyileşme takvimi, 5D protokolü, NRT/klinik destekler ve ALO 171 başvuru rehberi.",
+    path: "biyokimya/birakma-rehberi.md"
+  },
+  {
+    cat: "ekoloji",
+    tag: "Ekonomi & Ekoloji",
+    title: "Tütün Ekonomisi ve Bireysel İsraf",
+    desc: "1,4 trilyon dolarlık küresel maliyet, tütün oligopolü, fırsat maliyeti ve tebzîr analizi.",
+    path: "ekonomi-ve-ekoloji/ekonomik-maliyet.md"
+  },
+  {
+    cat: "ekoloji",
+    tag: "Ekonomi & Ekoloji",
+    title: "Ekolojik Tahribat ve İzmarit Kirliliği",
+    desc: "600M ağaç, 22B ton su, 4,5T plastik izmarit, mikroplastikler ve Yeşil Tütün Hastalığı.",
+    path: "ekonomi-ve-ekoloji/ekolojik-tahribat.md"
+  },
+  {
+    cat: "ekoloji",
+    tag: "Ekonomi & Ekoloji",
+    title: "Yeni Nesil Nikotin Tuzağı",
+    desc: "E-sigara (vape) aerosolü, ısıtılmış tütün (HTP), nargile yanılgısı ve nikotin keseleri.",
+    path: "ekonomi-ve-ekoloji/yeni-nesil-urunler.md"
+  },
+  {
+    cat: "psikoloji",
+    tag: "Psikoloji & Kültür",
+    title: "Bağımlılık Psikolojisi ve FTND",
+    desc: "Bilişsel çelişki, 7 klasik bahane, alışkanlık döngüsü, dürtü sörfü ve Fagerström testi.",
+    path: "psikoloji-ve-sosyoloji/bagimlilik-psikolojisi.md"
+  },
+  {
+    cat: "psikoloji",
+    tag: "Psikoloji & Kültür",
+    title: "Sinema, Gençlik ve Tütün Kontrolü",
+    desc: "Ergen beyni (25 yaş eşiği), WHO FCTC / MPOWER ve Türkiye 4207 sayılı Kanun devrimi.",
+    path: "psikoloji-ve-sosyoloji/kultur-sinema-ve-genclik.md"
+  },
+  {
+    cat: "maneviyat",
+    tag: "Fıkıh & Metafizik",
+    title: "İslam Hukuku: Tarihi ve Çağdaş Fetvalar",
+    desc: "Tahrimen mekruh tartışmalarından modern tıpla netleşen haram hükmüne beş şer'î delil.",
+    path: "maneviyat/fikih-ve-fetvalar.md"
+  },
+  {
+    cat: "maneviyat",
+    tag: "Fıkıh & Metafizik",
+    title: "Cinler, Koku, İrade ve Bilgi Sınırı",
+    desc: "Hurafeden uzak kelami denge, melek-koku prensibi, zaaf kapısı ve 1492 sorusunun yanıtı.",
+    path: "maneviyat/cinler-koku-ve-irade.md"
+  },
+  {
+    cat: "maneviyat",
+    tag: "Fıkıh & Metafizik",
+    title: "Metafizik Okuma: Nefes-i Rahmânî",
+    desc: "Anâsır-ı Erbaa, topraktan ateşe kayış, Duhân sembolizmi ve basiret perdelenmesi.",
+    path: "maneviyat/metafizik-okuma.md"
+  },
+  {
+    cat: "rehber",
+    tag: "Referans",
+    title: "Kapsamlı Tütün Tarihi Kronolojisi",
+    desc: "MÖ 6000'den 2026'ya tüm tarihsel, tıbbi ve hukuki dönüm noktaları.",
+    path: "kronoloji.md"
+  },
+  {
+    cat: "rehber",
+    tag: "Referans",
+    title: "Çok Disiplinli Kavramlar Sözlüğü",
+    desc: "Biyokimya, ekonomi, psikoloji, fıkıh ve tasavvuftan 30+ temel kavram.",
+    path: "sozluk.md"
+  },
+  {
+    cat: "rehber",
+    tag: "Referans",
+    title: "Sıkça Sorulan Sorular (SSS)",
+    desc: "Sarma tütün, light sigara, kilo/öksürük, nüks ve dini sorulara net yanıtlar.",
+    path: "sss.md"
+  },
+  {
+    cat: "rehber",
+    tag: "Uygulama",
+    title: "21 Günlük İrade ve Bırakma Günlüğü",
+    desc: "Tetikleyici haritası, ilk 72 saat kriz kaydı ve 21 günlük takip şablonu.",
+    path: "birakma-gunlugu-sablonu.md"
+  }
+];
+
+function formatTR(value) {
+  return Math.round(value).toLocaleString("tr-TR");
+}
+
+function initQuotes() {
+  const categorySelect = document.getElementById("quoteCategory");
+  const quoteText = document.getElementById("quoteText");
+  const quoteAuthor = document.getElementById("quoteAuthor");
+  const nextBtn = document.getElementById("nextQuoteBtn");
+
+  let index = 0;
+
+  function renderQuote() {
+    const filter = categorySelect.value;
+    const pool = filter === "all" ? QUOTES : QUOTES.filter((q) => q.category === filter);
+    const chosen = pool[index % pool.length];
+    quoteText.textContent = `“${chosen.text}”`;
+    quoteAuthor.textContent = `— ${chosen.author}`;
+  }
+
+  nextBtn.addEventListener("click", () => {
+    index += 1;
+    renderQuote();
+  });
+
+  categorySelect.addEventListener("change", () => {
+    index = 0;
+    renderQuote();
+  });
+
+  renderQuote();
+}
+
+function initCalculator() {
+  const dailyInput = document.getElementById("dailyCount");
+  const dailyOut = document.getElementById("dailyCountOut");
+  const packPriceInput = document.getElementById("packPrice");
+  const yearsInput = document.getElementById("yearsUsed");
+  const modeSelect = document.getElementById("calcMode");
+  const presetBtns = document.querySelectorAll(".preset-row .chip");
+
+  const moneyLabel = document.getElementById("moneyLabel");
+  const resMoney = document.getElementById("resMoney");
+  const resMonthly = document.getElementById("resMonthly");
+  const resInvest = document.getElementById("resInvest");
+  const resCount = document.getElementById("resCount");
+  const resTar = document.getElementById("resTar");
+  const resLife = document.getElementById("resLife");
+  const resEco = document.getElementById("resEco");
+
+  function compute() {
+    const daily = Math.max(1, Number(dailyInput.value) || 20);
+    const packPrice = Math.max(1, Number(packPriceInput.value) || 85);
+    const years = Math.max(1, Math.min(80, Number(yearsInput.value) || 1));
+    const mode = modeSelect.value;
+
+    dailyOut.textContent = daily;
+
+    const totalDays = years * 365;
+    const totalCigarettes = daily * totalDays;
+    const pricePerStick = packPrice / 20;
+    const dailySpend = daily * pricePerStick;
+    const monthlySpend = dailySpend * 30;
+    const annualSpend = dailySpend * 365;
+    const directMoney = annualSpend * years;
+
+    // Aylık düzenli %5 reel yıllık getiri ile bileşik birikim formülü
+    const r = 0.05 / 12;
+    const n = years * 12;
+    const compounded = monthlySpend * ((Math.pow(1 + r, n) - 1) / r);
+
+    const tarGrams = (totalCigarettes * 10) / 1000;
+    const waterLiters = totalCigarettes * 3.7;
+    const trees = totalCigarettes / 300;
+    // Jackson et al. (2024): ~20 dakika/sigara
+    const lifeDays = (totalCigarettes * 20) / (60 * 24);
+    const lifeYears = lifeDays / 365;
+
+    moneyLabel.textContent = mode === "future" ? "Doğrudan Maddi Kazanç" : "Doğrudan Harcanan Tutar";
+    resMoney.textContent = `${formatTR(directMoney)} TL`;
+    resMonthly.textContent = `Aylık ~${formatTR(monthlySpend)} TL · Yıllık ${formatTR(annualSpend)} TL`;
+    resInvest.textContent = `${formatTR(compounded)} TL`;
+    resCount.textContent = `${formatTR(totalCigarettes)} adet`;
+    resTar.textContent =
+      mode === "future"
+        ? `Akciğer yükünden kurtarılan katran: ~${formatTR(tarGrams)} g`
+        : `Solunan tahmini katran yükü: ~${formatTR(tarGrams)} g`;
+
+    resLife.textContent =
+      lifeYears >= 1 ? `~${lifeYears.toFixed(1).replace(".", ",")} Yıl` : `~${formatTR(lifeDays)} Gün`;
+    resEco.textContent = `~${formatTR(waterLiters)} L temiz su · ~${formatTR(trees)} ağaç eşdeğeri`;
+  }
+
+  [dailyInput, packPriceInput, yearsInput, modeSelect].forEach((el) => {
+    el.addEventListener("input", compute);
+    el.addEventListener("change", compute);
+  });
+
+  presetBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      presetBtns.forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      yearsInput.value = btn.dataset.years;
+      compute();
+    });
+  });
+
+  compute();
+}
+
+function initFagerstrom() {
+  const form = document.getElementById("ftndForm");
+  const scoreEl = document.getElementById("ftndScore");
+  const barEl = document.getElementById("ftndBar");
+  const levelEl = document.getElementById("ftndLevel");
+  const adviceEl = document.getElementById("ftndAdvice");
+
+  function updateScore() {
+    let total = 0;
+    for (let i = 1; i <= 6; i += 1) {
+      total += Number(document.getElementById(`q${i}`).value) || 0;
+    }
+
+    scoreEl.textContent = total;
+    barEl.style.width = `${(total / 10) * 100}%`;
+
+    if (total <= 2) {
+      levelEl.textContent = "Çok Düşük Düzey Bağımlılık (0–2)";
+      adviceEl.textContent =
+        "Fiziksel nikotin bağımlılığınız düşük; psikolojik ve rutin tetikleyicileri yöneterek 5D protokolüyle tek başına yüksek başarı elde edebilirsiniz.";
+    } else if (total <= 4) {
+      levelEl.textContent = "Düşük Düzey Bağımlılık (3–4)";
+      adviceEl.textContent =
+        "Net bir bırakma tarihi belirleyip ilk 72 saatlik kriz dalgalarını 5D ve nefes egzersiziyle aşarak hızla özgürleşebilirsiniz.";
+    } else if (total === 5) {
+      levelEl.textContent = "Orta Düzey Bağımlılık (5)";
+      adviceEl.textContent =
+        "Davranışsal hazırlığa ek olarak ALO 171 veya hekim görüşmesi başarı şansınızı 2–3 kat artıracaktır.";
+    } else if (total <= 7) {
+      levelEl.textContent = "Yüksek Düzey Bağımlılık (6–7)";
+      adviceEl.textContent =
+        "Beyninizdeki nikotin reseptörleri belirgin düzeyde çoğalmıştır. Hekim kontrolünde Nikotin Replasman Tedavisi (NRT) veya reçeteli destek değerlendirmeniz önerilir.";
+    } else {
+      levelEl.textContent = "Çok Yüksek Düzey Bağımlılık (8–10)";
+      adviceEl.textContent =
+        "Güçlü fiziksel bağımlılık söz konusudur. Tek başınıza zorlanmak yerine bir Sigara Bırakma Polikliniği ile tıbbi ve davranışsal desteği birlikte yürütün.";
+    }
+  }
+
+  form.addEventListener("change", updateScore);
+  updateScore();
+}
+
+function initCrisisTool() {
+  const circle = document.getElementById("breathCircle");
+  const phaseEl = document.getElementById("breathPhase");
+  const timerEl = document.getElementById("breathTimer");
+  const waveEl = document.getElementById("waveTimer");
+  const startBtn = document.getElementById("startBreathBtn");
+  const resetBtn = document.getElementById("resetBreathBtn");
+  const checks = document.querySelectorAll(".five-d-check");
+  const statusEl = document.getElementById("fiveDStatus");
+
+  let running = false;
+  let intervalId = null;
+  let waveRemaining = 180; // 3 dakika
+  let cycleTick = 0;
+
+  const phases = [
+    { name: "Nefes Al", cls: "inhale", duration: 4 },
+    { name: "Tut", cls: "hold", duration: 4 },
+    { name: "Yavaşça Ver", cls: "exhale", duration: 6 }
+  ];
+
+  function formatMMSS(sec) {
+    const m = String(Math.floor(sec / 60)).padStart(2, "0");
+    const s = String(sec % 60).padStart(2, "0");
+    return `${m}:${s}`;
+  }
+
+  function renderCycle(tick) {
+    const totalCycle = 14;
+    let pos = tick % totalCycle;
+    for (const p of phases) {
+      if (pos < p.duration) {
+        phaseEl.textContent = p.name;
+        timerEl.textContent = `${p.duration - pos} sn`;
+        circle.className = `breath-circle ${p.cls}`;
+        return;
+      }
+      pos -= p.duration;
+    }
+  }
+
+  function stopExercise() {
+    running = false;
+    clearInterval(intervalId);
+    intervalId = null;
+    startBtn.textContent = "Nefes & Sayacı Devam Ettir";
+  }
+
+  startBtn.addEventListener("click", () => {
+    if (running) {
+      stopExercise();
+      return;
+    }
+
+    running = true;
+    startBtn.textContent = "Duraklat";
+    renderCycle(cycleTick);
+
+    intervalId = setInterval(() => {
+      cycleTick += 1;
+      renderCycle(cycleTick);
+
+      if (waveRemaining > 0) {
+        waveRemaining -= 1;
+        waveEl.textContent = formatMMSS(waveRemaining);
+      } else {
+        stopExercise();
+        phaseEl.textContent = "Dalga Geçti!";
+        timerEl.textContent = "Tebrikler";
+        circle.className = "breath-circle";
+        startBtn.textContent = "Tekrar Başlat";
+      }
+    }, 1000);
+  });
+
+  resetBtn.addEventListener("click", () => {
+    stopExercise();
+    waveRemaining = 180;
+    cycleTick = 0;
+    waveEl.textContent = "03:00";
+    phaseEl.textContent = "Hazır";
+    timerEl.textContent = "4-4-6";
+    circle.className = "breath-circle";
+    startBtn.textContent = "Nefes & Sayacı Başlat";
+  });
+
+  function updateChecklist() {
+    const done = Array.from(checks).filter((c) => c.checked).length;
+    statusEl.textContent =
+      done === checks.length
+        ? "5 / 5 adım tamamlandı — Bu kriz dalgasını başarıyla yendiniz!"
+        : `${done} / ${checks.length} adım tamamlandı.`;
+  }
+
+  checks.forEach((c) => c.addEventListener("change", updateChecklist));
+}
+
+function initTimeline() {
+  const pillsWrap = document.getElementById("timelineButtons");
+  const detailWrap = document.getElementById("timelineDetail");
+
+  function selectStep(step) {
+    pillsWrap.querySelectorAll(".chip").forEach((btn) => {
+      const active = btn.dataset.id === step.id;
+      btn.classList.toggle("active", active);
+      btn.setAttribute("aria-selected", String(active));
+    });
+    detailWrap.innerHTML = `
+      <span class="stat-label">Geçen Süre: ${step.label}</span>
+      <h3>${step.title}</h3>
+      <p>${step.body}</p>
+    `;
+  }
+
+  TIMELINE_STEPS.forEach((step, idx) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = `chip${idx === 0 ? " active" : ""}`;
+    btn.dataset.id = step.id;
+    btn.setAttribute("role", "tab");
+    btn.textContent = step.label;
+    btn.addEventListener("click", () => selectStep(step));
+    pillsWrap.appendChild(btn);
+  });
+
+  selectStep(TIMELINE_STEPS[0]);
+}
+
+function initArchive() {
+  const grid = document.getElementById("archiveGrid");
+  const filterBtns = document.querySelectorAll(".filter-bar .chip");
+
+  function render(filter) {
+    const items = filter === "all" ? ARCHIVE_DOCS : ARCHIVE_DOCS.filter((d) => d.cat === filter);
+    grid.innerHTML = items
+      .map(
+        (doc) => `
+      <a class="archive-card" href="${REPO_BLOB_BASE}${doc.path}" target="_blank" rel="noopener noreferrer">
+        <div>
+          <span class="badge">${doc.tag}</span>
+          <h3>${doc.title}</h3>
+          <p>${doc.desc}</p>
+        </div>
+        <span class="archive-link">Belgeyi Oku ↗</span>
+      </a>`
+      )
+      .join("");
+  }
+
+  filterBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      filterBtns.forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      render(btn.dataset.filter);
+    });
+  });
+
+  render("all");
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  initQuotes();
+  initCalculator();
+  initFagerstrom();
+  initCrisisTool();
+  initTimeline();
+  initArchive();
+});
