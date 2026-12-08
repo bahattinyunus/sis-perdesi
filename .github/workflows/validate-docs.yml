@@ -1,4 +1,4 @@
-name: Belge ve Kod Doğrulama
+name: Belge, Test ve Kod Doğrulama
 
 on:
   push:
@@ -23,8 +23,14 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Depo kodlama ve Markdown bağlantı doğrulaması
+      - name: Depo kodlama, JSON ve Markdown bağlantı doğrulaması
         run: python scripts/validate_repo.py
+
+      - name: Otomatik bütünlük ve şema testleri (unittest)
+        run: python -m unittest discover -s tests -v
+
+      - name: Depo istatistik özeti
+        run: python scripts/repo_stats.py
 
       - name: Web uygulaması sözdizimi kontrolü
         run: node --check docs/app.js
