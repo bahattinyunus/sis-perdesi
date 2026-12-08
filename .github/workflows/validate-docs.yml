@@ -1,0 +1,30 @@
+name: Belge ve Kod Doğrulama
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu kontrol et
+        uses: actions/checkout@v4
+
+      - name: Python kurulumu
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Node.js kurulumu
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Depo kodlama ve Markdown bağlantı doğrulaması
+        run: python scripts/validate_repo.py
+
+      - name: Web uygulaması sözdizimi kontrolü
+        run: node --check docs/app.js
