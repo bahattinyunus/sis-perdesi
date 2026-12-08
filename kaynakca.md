@@ -40,6 +40,7 @@ Bu depoda yer alan tarihsel, tıbbi, biyokimyasal, ekonomik, ekolojik, psikoloji
 - **George F. Koob & Michel Le Moal**, "Addiction and the Brain Antireward System", *Annual Review of Psychology*, 2008.
 - **Neal L. Benowitz**, "Nicotine Addiction", *The New England Journal of Medicine (NEJM)*, 2010; 362:2295–2303.
 - **Sarah E. Jackson, Martin J. Jarvis & Robert West**, "The price of a cigarette: 20 minutes of life?", *Addiction*, 2024.
+- **Cochrane Tobacco Addiction Group**, *Nicotine replacement therapy versus control for smoking cessation*, *Nicotine receptor partial agonists for smoking cessation* (Vareniklin & Sitizin) ve *Antidepressants for smoking cessation* (Bupropion) sistematik derlemeleri.
 - **Türk Toraks Derneği**, *Tütün Kontrolü ve Sigara Bırakma Rehberleri*.
 - **T.C. Sağlık Bakanlığı**, *ALO 171 Sigara Bırakma Danışma Hattı* ve tütünle mücadele yayınları.
 

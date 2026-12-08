@@ -224,6 +224,7 @@ flowchart TD
 > - [Baştan Ayağa Organ Sistemleri Atlası ve Özel Risk Grupları (Buerger, Gebelik, Cerrahi)](biyokimya/sistemik-etkiler-ve-ozel-gruplar.md)
 > - [Nikotin Reseptörleri, MAO-B İnhibisyonu, İnsula ve Dopamin Döngüsü](biyokimya/dopamin-dongusu.md)
 > - [Bilimsel Bırakma Rehberi, 5D Protokolü ve İyileşme Takvimi](biyokimya/birakma-rehberi.md)
+> - [Kanıta Dayalı Farmakoloji, Psikoterapi ve Klinik Tedavi Rehberi](biyokimya/farmakoloji-ve-tedavi-rehberi.md)
 
 ---
 
@@ -406,6 +407,7 @@ Araştırmacılar, öğrenciler ve yazılım geliştiriciler için deponun temel
 | [`data/quotes.json`](data/quotes.json) | Kategori, tutum (*stance*: `bilimsel`, `savunan`, `estetik`, `ironik`, `elestirel`, `manevi`, `tarihsel`), yazar, eser ve yıl etiketli alıntılar | 38 kayıt |
 | [`data/timeline.json`](data/timeline.json) | MÖ 6000–2022 arası tarih, kültür, tıp, ekonomi ve hukuk dönüm noktaları | 26 kayıt |
 | [`data/products-comparison.json`](data/products-comparison.json) | Klasik sigara, sarma tütün, e-sigara, HTP, nargile ve nikotin keselerinin teknik karşılaştırması | 6 ürün |
+| [`data/glossary.json`](data/glossary.json) | 7 disiplinden temel teknik, hukuki, kültürel ve manevi kavram tanımları | 38 kayıt |
 
 ---
 
@@ -418,7 +420,8 @@ Depo, okumaların yanında doğrudan karar, araştırma ve bırakma sürecine de
 3. **🌬️ 5D Kriz Söndürücü & 4-4-6 Nefes Egzersizi:** Canlı animasyonlu nefes rehberi ve 3 dakikalık istek dalgası sayacı.
 4. **🔬 Ürün Karşılaştırma Laboratuvarı:** İki nikotin/tütün ürününü sıcaklık, toksin profili, CO yükü, nikotin hızı ve mit/gerçek ekseninde yan yana kıyaslama aracı.
 5. **🎯 "Gerçek mi, Mit mi?" Bilgi Testi:** 8 soruluk anında açıklamalı etkileşimli mit-kırıcı quiz.
-6. **⏱️ Etkileşimli İyileşme Takvimi & 📚 Canlı Arşiv Gezgini:** 20 dk–15 yıl durakları, anahtar kelime aramalı belge gezgini, tutum filtreli ve tek tık kopyalanabilir alıntı seçici.
+6. **⏳ Etkileşimli Tarih Çizelgesi & 📓 21 Günlük İrade Takipçisi:** MÖ 6000–2022 arası filtrelenebilir kronoloji ile tarayıcıda saklanan ve tek tıkla Markdown raporu olarak indirilebilen 21 günlük takip defteri.
+7. **🌓 Koyu "Sis" / Aydınlık "Berrak" Tema, Mobil Menü & 📚 Canlı Arşiv Gezgini:** `localStorage` tema hafızalı duyarlı arayüz, anahtar kelime aramalı belge gezgini ve tutum filtreli/kopyalanabilir alıntı seçici.
 
 > 💡 **GitHub Pages Etkinleştirme:** Depo ayarlarında (`Settings → Pages → Source: Deploy from a branch → main / docs`) seçildiğinde bu arayüz doğrudan canlı web uygulaması olarak yayınlanır. Yerelde görüntülemek için `docs/index.html` dosyasını tarayıcıda açabilirsiniz.
 
@@ -435,10 +438,12 @@ sis-perdesi/
 ├── sss.md                             # 18 maddelik sıkça sorulan sorular ve yaygın mitler
 ├── birakma-gunlugu-sablonu.md         # 21 günlük pratik irade ve bırakma çalışma defteri
 ├── kaynakca.md                        # Akademik, tıbbi, hukuki, edebi ve dini kaynakça
+├── CHANGELOG.md                       # Sürüm geçmişi (v1.0.0 – v3.0.0)
 ├── data/                              # Makine tarafından okunabilir açık JSON veri setleri
 │   ├── quotes.json
 │   ├── timeline.json
-│   └── products-comparison.json
+│   ├── products-comparison.json
+│   └── glossary.json
 ├── CONTRIBUTING.md                    # Katkı rehberi ve yazım ilkeleri
 ├── LICENSE                            # MIT Lisansı
 ├── .editorconfig                      # UTF-8 ve satır sonu standardizasyonu
@@ -464,7 +469,10 @@ sis-perdesi/
 │   ├── maneviyat-nefes-i-rahmani.jpg  # Anikonik avlu ve şafak ışığı
 │   └── ozgurluk-temiz-nefes-banner.jpg # İyileşme ve temiz nefes ufku
 ├── scripts/
-│   └── validate_repo.py               # Depo bütünlüğü, UTF-8 ve Markdown link denetleyicisi
+│   ├── validate_repo.py               # Depo bütünlüğü, UTF-8, JSON ve bağlantı denetleyicisi
+│   └── repo_stats.py                  # Sıfır bağımlılıklı depo istatistikleri CLI aracı
+├── tests/
+│   └── test_repo_integrity.py         # Otomatik bütünlük, JSON, JPEG ve DOM test paketi
 ├── tarihce/
 │   ├── mezoamerika-avrupa.md          # Kolomb öncesi ritüeller, Nicot ve Avrupa'ya giriş
 │   ├── osmanli-yasaklari.md           # IV. Murad, Kadızadeliler, Kâtip Çelebi ve Reji kolcuları
@@ -477,7 +485,8 @@ sis-perdesi/
 │   ├── duman-analizi.md               # 7.000+ bileşen, TP53 mutasyonları ve katkı kimyası
 │   ├── sistemik-etkiler-ve-ozel-gruplar.md # 10 organ sistemi atlası, Buerger, gebelik ve cerrahi
 │   ├── dopamin-dongusu.md             # α4β2 reseptörleri, MAO-B, insula ve allostaz
-│   └── birakma-rehberi.md             # İyileşme takvimi, 5D protokolü ve kanıta dayalı yöntemler
+│   ├── birakma-rehberi.md             # İyileşme takvimi, 5D protokolü ve kanıta dayalı yöntemler
+│   └── farmakoloji-ve-tedavi-rehberi.md # Cochrane kanıtlarıyla NRT, Vareniklin, Sitizin ve BDT
 ├── ekonomi-ve-ekoloji/
 │   ├── ekonomik-maliyet.md            # Küresel 1,4 trilyon USD yük, epidemiyoloji ve fırsat maliyeti
 │   ├── ekolojik-tahribat.md           # 600M ağaç, 4,5T plastik izmarit, su ve GTS analizi
@@ -498,6 +507,6 @@ sis-perdesi/
 
 ## 🤝 16. Kaynakça, Katkı ve Lisans
 
-- **Referans Dosyaları:** [alintilar.md](alintilar.md) · [kronoloji.md](kronoloji.md) · [sozluk.md](sozluk.md) · [sss.md](sss.md) · [birakma-gunlugu-sablonu.md](birakma-gunlugu-sablonu.md) · [kaynakca.md](kaynakca.md)
-- **Katkıda Bulunma:** Tarihsel belgeler, hakemli tıbbi veriler, fıkhi metin referansları veya kavramsal düzeltmeler için [CONTRIBUTING.md](CONTRIBUTING.md) rehberini inceleyip Pull Request gönderebilir ya da Issue açabilirsiniz. Katkı öncesi `python scripts/validate_repo.py` ve `node --check docs/app.js` kontrollerini çalıştırabilirsiniz.
+- **Referans Dosyaları:** [alintilar.md](alintilar.md) · [kronoloji.md](kronoloji.md) · [sozluk.md](sozluk.md) · [sss.md](sss.md) · [birakma-gunlugu-sablonu.md](birakma-gunlugu-sablonu.md) · [kaynakca.md](kaynakca.md) · [CHANGELOG.md](CHANGELOG.md)
+- **Katkıda Bulunma:** Tarihsel belgeler, hakemli tıbbi veriler, fıkhi metin referansları veya kavramsal düzeltmeler için [CONTRIBUTING.md](CONTRIBUTING.md) rehberini inceleyip Pull Request gönderebilir ya da Issue açabilirsiniz. Katkı öncesi `python scripts/validate_repo.py`, `python -m unittest discover -s tests -v` ve `node --check docs/app.js` kontrollerini çalıştırabilirsiniz.
 - **Lisans:** Bu depo içeriği eğitim, araştırma ve farkındalık amacıyla [MIT Lisansı](LICENSE) altında paylaşılmıştır.

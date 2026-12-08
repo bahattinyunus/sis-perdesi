@@ -1,6 +1,6 @@
 # 🌱 Bilimsel Bırakma Rehberi ve Vücudun İyileşme Takvimi
 
-> [← Dopamin Döngüsü](dopamin-dongusu.md) | [Ana Sayfa](../README.md) | [Sonraki: Ekonomik Maliyet →](../ekonomi-ve-ekoloji/ekonomik-maliyet.md)
+> [← Dopamin Döngüsü](dopamin-dongusu.md) | [Ana Sayfa](../README.md) | [Sonraki: Farmakoloji ve Tedavi Rehberi →](farmakoloji-ve-tedavi-rehberi.md)
 
 ![Özgürlük, İyileşme ve Temiz Nefes Ufku](../assets/images/ozgurluk-temiz-nefes-banner.jpg)
 
@@ -72,6 +72,7 @@ Sigarayı bırakmak bir "mahrumiyet" veya "fedakârlık" değildir; aksine bir *
 ---
 
 > 📖 **İlgili Belgeler:**
+> - [Kanıta Dayalı Farmakoloji ve Klinik Tedavi Rehberi](farmakoloji-ve-tedavi-rehberi.md)
 > - [21 Günlük İrade ve Bırakma Günlüğü Şablonu](../birakma-gunlugu-sablonu.md)
 > - [Etkileşimli Bırakma Araçları (Web)](../docs/index.html)
 > - [Nikotin Reseptörleri ve Dopamin Döngüsü](dopamin-dongusu.md)

@@ -1,0 +1,268 @@
+[
+  {
+    "id": "g01",
+    "term": "Aerosol",
+    "category": "Biyokimya & Tıp",
+    "definition": "Gaz içinde asılı duran mikroskobik sıvı veya katı damlacıklar; e-sigara bulutu su buharı değil kimyasal/metal partikülü taşıyan bir aerosoldür.",
+    "relatedDoc": "ekonomi-ve-ekoloji/yeni-nesil-urunler.md"
+  },
+  {
+    "id": "g02",
+    "term": "Alveol",
+    "category": "Biyokimya & Tıp",
+    "definition": "Akciğerlerin en uç noktasında oksijen ile karbondioksit değişiminin gerçekleştiği mikroskobik hava kesecikleri.",
+    "relatedDoc": "biyokimya/duman-analizi.md"
+  },
+  {
+    "id": "g03",
+    "term": "α4β2 Nikotinik Asetilkolin Reseptörü (nAChR)",
+    "category": "Biyokimya & Tıp",
+    "definition": "Nikotinin kan-beyin bariyerini geçtikten sonra hızla bağlanıp dopamin patlamasını tetiklediği ana beyin reseptör alt tipi.",
+    "relatedDoc": "biyokimya/dopamin-dongusu.md"
+  },
+  {
+    "id": "g04",
+    "term": "Buerger Hastalığı (Tromboanjitis Obliterans)",
+    "category": "Biyokimya & Tıp",
+    "definition": "Neredeyse yalnızca tütün kullanan bireylerde görülen, el ve ayak damarlarını tıkayıp kangrene kadar ilerleyebilen iltihabi damar hastalığı.",
+    "relatedDoc": "biyokimya/sistemik-etkiler-ve-ozel-gruplar.md"
+  },
+  {
+    "id": "g05",
+    "term": "EVALI",
+    "category": "Biyokimya & Tıp",
+    "definition": "E-cigarette or Vaping Product Use-Associated Lung Injury; e-sigara aerosolündeki zararlı katkılara bağlı gelişen akut akciğer hasarı sendromu.",
+    "relatedDoc": "ekonomi-ve-ekoloji/yeni-nesil-urunler.md"
+  },
+  {
+    "id": "g06",
+    "term": "Karboksihemoglobin (COHb)",
+    "category": "Biyokimya & Tıp",
+    "definition": "Karbonmonoksitin hemoglobine oksijenden ~200–250 kat güçlü bağlanmasıyla oluşan ve dokularda hipoksiye yol açan bileşik.",
+    "relatedDoc": "biyokimya/duman-analizi.md"
+  },
+  {
+    "id": "g07",
+    "term": "Katran (Zift)",
+    "category": "Biyokimya & Tıp",
+    "definition": "Tütünün yanmasıyla partikül fazında açığa çıkan yüzlerce kanserojen ve yapışkan kimyasalın toplam kalıntısı.",
+    "relatedDoc": "biyokimya/duman-analizi.md"
+  },
+  {
+    "id": "g08",
+    "term": "MAO-B İnhibisyonu",
+    "category": "Biyokimya & Tıp",
+    "definition": "Sigara dumanındaki beta-karbolinlerin beyinde dopamini parçalayan monoamin oksidaz B enzimini %30–40 baskılayarak bağımlılığı güçlendirmesi.",
+    "relatedDoc": "biyokimya/dopamin-dongusu.md"
+  },
+  {
+    "id": "g09",
+    "term": "Nöroplastisite",
+    "category": "Biyokimya & Tıp",
+    "definition": "Beynin sigara bırakıldıktan sonraki 4–12 haftada fazla nikotin reseptörlerini normale döndürerek kendini yeniden yapılandırma kapasitesi.",
+    "relatedDoc": "biyokimya/birakma-rehberi.md"
+  },
+  {
+    "id": "g10",
+    "term": "Piroliz",
+    "category": "Biyokimya & Tıp",
+    "definition": "Sınırlı oksijen altında yüksek ısıda (sigarada 800–900 °C; HTP'de 300–350 °C) organik maddenin ısıl bozunmaya uğrayarak toksik bileşikler üretmesi.",
+    "relatedDoc": "biyokimya/duman-analizi.md"
+  },
+  {
+    "id": "g11",
+    "term": "Polonyum-210 (210Po)",
+    "category": "Biyokimya & Tıp",
+    "definition": "Tütün bitkisinin fosfatlı gübrelerden emdiği ve akciğer bronş çatalında birikerek yerel alfa radyasyonu yayan radyoaktif izotop.",
+    "relatedDoc": "biyokimya/duman-analizi.md"
+  },
+  {
+    "id": "g12",
+    "term": "Sitizin (Cytisine)",
+    "category": "Biyokimya & Tıp",
+    "definition": "Sigara bırakma tedavisinde kullanılan, varenikline benzer şekilde α4β2 reseptörlerine kısmi bağlanan bitkisel kökenli alkaloid.",
+    "relatedDoc": "biyokimya/farmakoloji-ve-tedavi-rehberi.md"
+  },
+  {
+    "id": "g13",
+    "term": "Telafi Edici İçim",
+    "category": "Biyokimya & Tıp",
+    "definition": "Light sigara içicisinin alışık olduğu nikotini almak için farkında olmadan daha derin ve sık nefes çekerek aynı toksin dozunu alması.",
+    "relatedDoc": "biyokimya/duman-analizi.md"
+  },
+  {
+    "id": "g14",
+    "term": "Upregulation (Reseptör Çoğalması)",
+    "category": "Biyokimya & Tıp",
+    "definition": "Kronik nikotine maruz kalan beynin duyarsızlaşmayı telafi etmek için milyonlarca ekstra nikotinik reseptör üretmesi.",
+    "relatedDoc": "biyokimya/dopamin-dongusu.md"
+  },
+  {
+    "id": "g15",
+    "term": "Üçüncü El Duman",
+    "category": "Biyokimya & Tıp",
+    "definition": "Sigara söndürüldükten sonra duvar, halı, koltuk ve kıyafetlere sinip günlerce toksik kalıntı salmaya devam eden kimyasal tabaka.",
+    "relatedDoc": "biyokimya/duman-analizi.md"
+  },
+  {
+    "id": "g16",
+    "term": "Vareniklin",
+    "category": "Biyokimya & Tıp",
+    "definition": "Hem yoksunluğu hafifleten hem de sigaradan alınan dopamin ödülünü bloke eden α4β2 kısmi nikotinik agonist ilaç.",
+    "relatedDoc": "biyokimya/farmakoloji-ve-tedavi-rehberi.md"
+  },
+  {
+    "id": "g17",
+    "term": "Bonsack Makinesi (1880)",
+    "category": "Tarih, Ekonomi & Ekoloji",
+    "definition": "James Albert Bonsack tarafından icat edilen, dakikada 200 sigara sararak kitle bağımlılığı çağını başlatan otomatik makine.",
+    "relatedDoc": "tarihce/endustriyel-yayilim.md"
+  },
+  {
+    "id": "g18",
+    "term": "Dışlama Etkisi (Crowding-Out)",
+    "category": "Tarih, Ekonomi & Ekoloji",
+    "definition": "Dar gelirli hanelerde tütüne ayrılan bütçenin gıda, eğitim ve temel sağlık harcamalarından kesinti yapması.",
+    "relatedDoc": "ekonomi-ve-ekoloji/ekonomik-maliyet.md"
+  },
+  {
+    "id": "g19",
+    "term": "Master Settlement Agreement (1998)",
+    "category": "Tarih, Ekonomi & Ekoloji",
+    "definition": "46 ABD eyaleti ile büyük tütün şirketleri arasında 206 milyar USD tazminat ve şirket içi belgelerin kamuya açılmasını sağlayan tarihi uzlaşma.",
+    "relatedDoc": "hukuk-ve-politika/davalar-ve-lobicilik.md"
+  },
+  {
+    "id": "g20",
+    "term": "Reji İdaresi (1883)",
+    "category": "Tarih, Ekonomi & Ekoloji",
+    "definition": "Osmanlı dış borçlarını ödemek için Düyûn-ı Umûmiye bünyesinde kurulan, silahlı kolcularıyla bilinen yabancı sermayeli tütün tekeli.",
+    "relatedDoc": "tarihce/osmanli-yasaklari.md"
+  },
+  {
+    "id": "g21",
+    "term": "Selüloz Asetat",
+    "category": "Tarih, Ekonomi & Ekoloji",
+    "definition": "Sigara filtrelerinin %95'ten fazlasını oluşturan, pamuk görünümlü ancak doğada yıllarca parçalanmayıp mikroplastik üreten sentetik plastik.",
+    "relatedDoc": "ekonomi-ve-ekoloji/ekolojik-tahribat.md"
+  },
+  {
+    "id": "g22",
+    "term": "Yeşil Tütün Hastalığı (GTS)",
+    "category": "Tarih, Ekonomi & Ekoloji",
+    "definition": "Hasat sırasında yaş tütün yapraklarına temas eden tarım işçilerinin deri yoluyla yüksek doz nikotin emmesi sonucu gelişen zehirlenme.",
+    "relatedDoc": "ekonomi-ve-ekoloji/ekolojik-tahribat.md"
+  },
+  {
+    "id": "g23",
+    "term": "5D Protokolü",
+    "category": "Psikoloji & Halk Sağlığı",
+    "definition": "3–5 dakikalık kriz dalgasını aşmak için kullanılan klinik yöntem: Delay (Ertele), Deep Breathe (Derin Nefes), Drink Water (Su İç), Do Something Else (Odağı Değiştir), Discuss (Paylaş).",
+    "relatedDoc": "biyokimya/birakma-rehberi.md"
+  },
+  {
+    "id": "g24",
+    "term": "Bilişsel Çelişki (Cognitive Dissonance)",
+    "category": "Psikoloji & Halk Sağlığı",
+    "definition": "Kişinin sigaranın zararını bilmesine rağmen içmeye devam etmesinin yarattığı iç gerilimi bahanelerle bastırma mekanizması.",
+    "relatedDoc": "psikoloji-ve-sosyoloji/bagimlilik-psikolojisi.md"
+  },
+  {
+    "id": "g25",
+    "term": "Çift Kullanım (Dual Use)",
+    "category": "Psikoloji & Halk Sağlığı",
+    "definition": "Bırakmak için e-sigara veya HTP'ye geçip klasik sigarayı da bırakamadığı için iki nikotin kaynağını birlikte kullanma durumu.",
+    "relatedDoc": "ekonomi-ve-ekoloji/yeni-nesil-urunler.md"
+  },
+  {
+    "id": "g26",
+    "term": "Dürtü Sörfü (Urge Surfing)",
+    "category": "Psikoloji & Halk Sağlığı",
+    "definition": "İstek dalgasıyla savaşmak yerine onu geçici bir bedensel duyum olarak yargılamadan izleyip sönmesini bekleme tekniği.",
+    "relatedDoc": "psikoloji-ve-sosyoloji/bagimlilik-psikolojisi.md"
+  },
+  {
+    "id": "g27",
+    "term": "Fagerström Testi (FTND)",
+    "category": "Psikoloji & Halk Sağlığı",
+    "definition": "6 soru ve 0–10 puan ölçeği üzerinden fiziksel nikotin bağımlılığının şiddetini ölçen standart klinik ölçek.",
+    "relatedDoc": "psikoloji-ve-sosyoloji/bagimlilik-psikolojisi.md"
+  },
+  {
+    "id": "g28",
+    "term": "MPOWER",
+    "category": "Psikoloji & Halk Sağlığı",
+    "definition": "WHO FCTC sözleşmesinin 6 temel tütün kontrolü sütununu (Monitor, Protect, Offer help, Warn, Enforce bans, Raise taxes) özetleyen eylem paketi.",
+    "relatedDoc": "psikoloji-ve-sosyoloji/kultur-sinema-ve-genclik.md"
+  },
+  {
+    "id": "g29",
+    "term": "Zarar İlkesi (Harm Principle)",
+    "category": "Hukuk & Felsefe",
+    "definition": "John Stuart Mill'in devlet müdahalesini yalnızca başkalarına gelecek zararı önleme koşuluyla meşru sayan klasik liberal hukuk ilkesi.",
+    "relatedDoc": "hukuk-ve-politika/ozgurluk-ve-paternalizm.md"
+  },
+  {
+    "id": "g30",
+    "term": "Anâsır-ı Erbaa",
+    "category": "Fıkıh & Tasavvuf",
+    "definition": "Klasik kozmolojide maddi alemi oluşturan dört temel unsur: toprak, su, hava ve ateş.",
+    "relatedDoc": "maneviyat/metafizik-okuma.md"
+  },
+  {
+    "id": "g31",
+    "term": "Habâis",
+    "category": "Fıkıh & Tasavvuf",
+    "definition": "Kur'an'da (A'râf 7/157) haram kılındığı bildirilen pis, zararlı ve fıtratı bozan şeyler (tayyibâtın zıddı).",
+    "relatedDoc": "maneviyat/fikih-ve-fetvalar.md"
+  },
+  {
+    "id": "g32",
+    "term": "Hûş Der-Dem",
+    "category": "Fıkıh & Tasavvuf",
+    "definition": "Tasavvufta her nefeste uyanıklık ve farkındalık halinde olma disiplini.",
+    "relatedDoc": "maneviyat/metafizik-okuma.md"
+  },
+  {
+    "id": "g33",
+    "term": "Nefes-i Rahmânî",
+    "category": "Fıkıh & Tasavvuf",
+    "definition": "İbnü'l-Arabî metafiziğinde alemin her an kendisiyle varlık ve hayat bulduğu ilahi rahmet nefesi.",
+    "relatedDoc": "maneviyat/metafizik-okuma.md"
+  },
+  {
+    "id": "g34",
+    "term": "Tebzîr",
+    "category": "Fıkıh & Tasavvuf",
+    "definition": "Malı meşru ve faydalı bir amaç olmaksızın zararlı veya anlamsız biçimde yakıp telef etme; israftan daha ağır mali savurganlık.",
+    "relatedDoc": "ekonomi-ve-ekoloji/ekonomik-maliyet.md"
+  },
+  {
+    "id": "g35",
+    "term": "Chanupa & Mapacho",
+    "category": "Dünya Kültürleri & Edebiyat",
+    "definition": "Amerika yerli kültürlerinde barış, dua ve şamanik arınma törenlerinde kullanılan kutsal törensel pipo (Chanupa) ve saf törensel tütün (Mapacho).",
+    "relatedDoc": "kulturler-ve-edebiyat/dunya-kulturlerinde-tutun.md"
+  },
+  {
+    "id": "g36",
+    "term": "Kiseru",
+    "category": "Dünya Kültürleri & Edebiyat",
+    "definition": "Edo dönemi Japonya'sında bambu gövdeli, metal uçlu ince uzun geleneksel pipo.",
+    "relatedDoc": "kulturler-ve-edebiyat/dunya-kulturlerinde-tutun.md"
+  },
+  {
+    "id": "g37",
+    "term": "Tönbeki Boykotu (1891–1892)",
+    "category": "Dünya Kültürleri & Edebiyat",
+    "definition": "İran'da Mîrzâ Hasan Şîrâzî'nin fetvasıyla İngiliz tütün tekeline karşı şah sarayında bile nargilelerin kırıldığı tarihi sivil direniş.",
+    "relatedDoc": "kulturler-ve-edebiyat/dunya-kulturlerinde-tutun.md"
+  },
+  {
+    "id": "g38",
+    "term": "Ultima Sigaretta",
+    "category": "Dünya Kültürleri & Edebiyat",
+    "definition": "Italo Svevo'nun Zeno'nun Bilinci romanında her sigarayı 'son sigara' ilan ederek bırakmayı sürekli erteleme paradoksu.",
+    "relatedDoc": "kulturler-ve-edebiyat/aydinlar-ve-edebiyat.md"
+  }
+]
