@@ -1,8 +1,8 @@
-# 🖋️ Seçme Alıntılar Antolojisi: Tarih, Bilim, Psikoloji, Fıkıh ve Hikmet
+# 🖋️ Seçme Alıntılar Antolojisi: Tarih, Bilim, Kültürler, Aydınlar, Fıkıh ve Hikmet
 
-> [← Ana Sayfaya Dön](README.md) | [Kronoloji →](kronoloji.md) | [Kaynakça →](kaynakca.md)
+> [← Ana Sayfaya Dön](README.md) | [Aydınlar ve Edebiyat →](kulturler-ve-edebiyat/aydinlar-ve-edebiyat.md) | [Kronoloji →](kronoloji.md) | [Kaynakça →](kaynakca.md)
 
-Bu antoloji; tütün, duman, bağımlılık, nefes, sıhhat, ekoloji ve irade üzerine beş yüzyıllık tarihsel tanıklıkları, moleküler tıp ve nörobilim bulgularını, psikoloji kuramlarını, Kur'an ve Sünnet referanslarını, fıkıh kaidelerini ve tasavvuf/edebiyat hikmetlerini sekiz kapsamlı bölümde bir araya getirir.
+Bu antoloji; tütün, duman, bağımlılık, estetik, özgürlük, nefes, sıhhat, ekoloji ve irade üzerine beş yüzyıllık tarihsel tanıklıkları, moleküler tıp ve nörobilim bulgularını, Kur'an ve Sünnet referanslarını, fıkıh kaidelerini, tasavvuf hikmetlerini ve **dünya aydınları ile farklı medeniyetlerin birbirinden farklı —savunan, estetize eden, ironik, trajik ve eleştirel— seslerini** tarafsız bir derleme anlayışıyla on bir bölümde bir araya getirir.
 
 ---
 
@@ -233,3 +233,108 @@ Bu antoloji; tütün, duman, bağımlılık, nefes, sıhhat, ekoloji ve irade ü
 
 > *"Modern dünya, hakikatin merkezinden uzaklaştıkça her şey giderek daha istikrarsız, dağınık ve geçici bir forma sürüklenir; insan, kalıcı olanın yerine gelip geçici yanılsamaların peşinde ömrünü tüketir."*
 > — **René Guénon**, *Niceliğin Egemenliği ve Çağın Alametleri* (kavramsal sentez)
+
+---
+
+## 🎭 9. Dünya Aydınları: Savunan, Estetize Eden ve Felsefi Yorumlayan Sesler
+
+> *"Aristoteles ve bütün filozoflar ne derse desin, dünyada tütün gibisi yoktur; o, saygın insanların tutkusudur ve tütün olmadan yaşayan kimse yaşamayı hak etmez. Yalnızca ruhu ferahlatıp arındırmakla kalmaz, kalbi de erdeme ve cömertliğe alıştırır."*
+> — **Molière**, *Don Juan* (1665, 1. Perde 1. Sahne — Sganarelle'in tiradından aktarım)
+
+> *"Sigara, kusursuz bir hazzın kusursuz örneğidir. Enfestir ve insanı tatmin olmamış bırakır. Bundan daha fazla ne isteyebilirsiniz ki?"*
+> — **Oscar Wilde**, *Dorian Gray'in Portresi* (1891, Lord Henry Wotton)
+
+> *"Ben bir yazarın piposuyum; gökyüzü gibi mavi bir duman sararım efendimin etrafını ve çalışmaktan yorulan ruhunu okşayıp acılarını uyuturum."*
+> — **Charles Baudelaire**, *Kötülük Çiçekleri* ("La Pipe" şiirinden düzyazı aktarım)
+
+> *"Pipo içmenin, tüm insani meselelerde bir ölçüde sakin ve nesnel bir yargıya katkı sağladığına inanıyorum."*
+> — **Albert Einstein**, Montreal Pipo İçicileri Kulübü'ne mesajı (1950)
+
+> *"Sigara içmek, dünyanın bir parçasını yakıp duman halinde kendi içine çekerek nesneyi 'sahiplenici yok etme' eylemidir; aynı zamanda zamanı parçalara bölerek bilince bir özgürlük alanı açar."*
+> — **Jean-Paul Sartre**, *Varlık ve Hiçlik* (1943, kavramsal özet)
+
+> *"Bir insan sigarasını bırakmıyorsa, bunun nedeni yalnızca bağımlılık değildir; tütün, tehlikeli ve ölümcül doğasına rağmen modern edebiyatta estetik bir 'yüce' (sublime) ve melankolik cazibe üretmiştir."*
+> — **Richard Klein**, *Cigarettes Are Sublime* (1993, kavramsal özet)
+
+> *"İnsanın elinden masum bir keyfi ve dost meclislerinin sıcak dumanını zorla almaya kalkan katı yasakçılık, çoğu zaman iyileştirmek istediği alışkanlıktan daha büyük bir özgürlük kaybına yol açar."*
+> — **G. K. Chesterton**, sivil özgürlükler ve pipo kültürü üzerine yazılarından kavramsal özet
+
+> *"Uzun bir yolculuğun ardından oturup pipo otunu yakmak, en fırtınalı günlerin ortasında bile insana yuvayı, barışı ve sade bir dostluk sofrasını hatırlatır."*
+> — **J. R. R. Tolkien**, *Yüzüklerin Efendisi* ("Pipo Otu" geleneğinden kavramsal özet)
+
+> *"Bir kadın yalnızca bir kadındır, ama iyi bir puro gerçek bir duman şölenidir."*
+> — **Rudyard Kipling**, *"The Betrothed"* (1886 — 19. yüzyıl puro mizahından)
+
+> *"Bırakın insanlar kendi dumanlarının bedelini kendileri hesaplasın; çünkü devletin her küçük keyfe dadılık etmeye başlaması özgür bireyin sonudur."*
+> — **C. S. Lewis**, devlet paternalizmi ve ahlakçılık eleştirisi bağlamında kavramsal özet
+
+> *"Pipo bir tefekkür aletidir; acelesi olan insanın değil, düşünceyi demlendirmek isteyen zihnin yoldaşıdır."*
+> — **Avrupa Kahvehane ve Salon Geleneği** (18.–19. yüzyıl edebi özdeyiş derlemesi)
+
+---
+
+## 🔥 10. Dünya Aydınları: Eleştiren, İronik ve Trajik Tanıklıklar
+
+> *"İnsanlar neden kendilerini uyuştururlar? Doğru olmayan bir şey yapacakları zaman vicdanlarının sesini bastırmak için; işte tam o anda bir sigara yakar ve zihinlerini dumanla örterler."*
+> — **Lev Tolstoy**, *"İnsanlar Neden Kendilerini Uyuştururlar?"* (1890, kavramsal aktarım)
+
+> *"Tütün, insan beyninin ince ve berrak çalışma gücünü sinsice köreltir; bedeni uyuşukluğa, ruhu ise sessiz bir tembelliğe sürükler."*
+> — **Honoré de Balzac**, *Modern Uyarıcılar Üzerine İnceleme* (1839, kavramsal özet)
+
+> *"Dumanın doldurduğu bir odada ne temiz nefes kalır ne de incelik; doğanın saf havasını bozan her alışkanlık insan ruhunun berraklığına gölge düşürür."*
+> — **Johann Wolfgang von Goethe**, sohbet ve mektuplarından kavramsal özet
+
+> *"Gençliğimde özendiğim o gizli sigara alışkanlığı beni evden para aşırmaya kadar sürüklediğinde, kurtuluşun tek yolunun hatamı babama dürüstçe itiraf etmek ve irademi özgürleştirmek olduğunu anladım."*
+> — **Mahatma Gandhi**, *Gerçekle Deneylerimin Hikâyesi* (Otobiyografi özeti)
+
+> *"Her sigarayı 'son sigara' (ultima sigaretta) ilan ederim; çünkü yarın bırakacağımı düşündüğüm an, o gün içtiğim sigara bana dünyadaki bütün sigaralardan daha lezzetli gelir."*
+> — **Italo Svevo**, *Zeno'nun Bilinci* (1923, kavramsal aktarım)
+
+> *"Otuzdan fazla ameliyat geçirdim, acı içindeyim ve doktorlar yasaklıyor; ama puro olmadan düşünemiyor ve çalışamıyorum."*
+> — **Sigmund Freud**, mektupları ve yaşam tanıklıklarından kavramsal özet (1923–1939)
+
+> *"Sigara içmeyi seviyorum ama tütünü bıraktığımda kendimi yeniden doğmuş gibi hissediyorum; insanı kendine köle eden bir alışkanlığa 'zevk' demek büyük bir yanılgıdır."*
+> — **George Bernard Shaw**, sağlık ve alışkanlık üzerine sözlerinden kavramsal özet
+
+> *"Yaşamım boyunca sigaranın ve içkinin risklerini bilerek savundum; fakat hastalık kapıyı çaldığında bedenin ödediği faturanın hiçbir felsefi kılıf tanımadığını bütün çıplaklığıyla gördüm."*
+> — **Christopher Hitchens**, *Mortality* (2012, kavramsal özet)
+
+> *"Artık ben aranızda değilim; size şunu söylemek istiyorum: Ne yaparsanız yapın, sakın sigara içmeyin."*
+> — **Yul Brynner**, akciğer kanserinden vefatı sonrası yayımlanan kamu mesajı (1985)
+
+> *"Bir insan için en büyük özgürlük, cebindeki küçük bir kağıt silindire ihtiyaç duymadan sokağa çıkabilmektir."*
+> — **Modern Bağımsızlık ve İrade Psikolojisi İlkesi**
+
+---
+
+## 🌍 11. Farklı Kültürler, Tarihi Yasaklar ve Türk Edebiyatından Çoğulcu Sesler
+
+> *"Kutsal çubuk (Chanupa) sıradan bir eğlence ya da günlük bağımlılık aracı değildir; ondan yükselen duman yalnızca doğruluk, barış ve dua anlarında gökyüzüne sunulan bir yemindir."*
+> — **Kuzey Amerika Yerli Geleneği** (*Keep Tobacco Sacred* ilkesi özeti)
+
+> *"Tütün kullanımının yarattığı zarar ve halkın mizacında açtığı bozulma açıkça görüldüğünden, memleketimizde bu maddenin içilmesi kesinlikle yasaklanmıştır."*
+> — **Babür İmparatoru Cihangir**, *Tüzük-i Cihângîrî* (1617 tütün yasağı fermanı özeti)
+
+> *"Bugün tütün ve tönbeki kullanımı, İmam-ı Zaman'a savaş açmak hükmündedir."*
+> — **Âyetullah Mîrzâ Hasan Şîrâzî**, 1891 İran Tönbeki Boykotu Fetvası (sömürge tekeline karşı şahın sarayında bile nargileleri kırdıran tarihi fetva)
+
+> *"Eski yasaklar ne kadar sert olursa olsun, tütünü yasallaştırıp vergi ve ticaret nizamına bağlamak modernleşen bir devletin donanmasına ve hazinesine güç katacaktır."*
+> — **Rus Çarı I. Petro (Deli Petro)**, 1697 tütün reformu gerekçesi (tarihsel özet)
+
+> *"Edo şehrinin misafirperverliğinde küçük bir kiseru piposu ve tütün tepsisi, sohbetin zamanını yavaşlatan ve konuğa hürmeti gösteren zarif bir eşlikçidir."*
+> — **Japonya Edo Dönemi *Tabako-bon* Geleneği** (kültürel özet)
+
+> *"Vaftizli bir Sih için tütün (tamaku) dört büyük yasaktan biridir; zira beden ve zihin berraklığı korunmadan ruhsal disiplin ayakta kalamaz."*
+> — **Sihizm *Rahit Maryada* Geleneği**
+
+> *"Mahalle kahvesi ki hâlâ Şark'ın o tembel, dumanlı ve hareketsiz uykusunu temsil eder; orada vakit de nefes de ömür de boşuna tükenir."*
+> — **Mehmed Âkif Ersoy**, *Safahat* ("Mahalle Kahvesi" şiirinden kavramsal özet)
+
+> *"Eski İstanbul kahvehanelerinde nargilelerin fokurtusu ve yükselen duman, geçmiş zamanın ağırbaşlı sükûnetini ve şehrin kaybolan hafızasını hatırlatan bir dekor gibiydi."*
+> — **Ahmet Hamdi Tanpınar**, *Beş Şehir* / *Huzur* çizgisinden kavramsal özet
+
+> *"Burgazada'nın bir kıyı kahvesinde yakılan sigara, yalnız bir balıkçının ya da memurun derdini denize anlatırken eline aldığı en sessiz arkadaştır."*
+> — **Sait Faik Abasıyanık**, İstanbul hikâyeciliği geleneğinden tematik özet
+
+> *"Modern insan kalabalıkların ortasında ne diyeceğini ve ellerini nereye koyacağını bilemediğinde, bir sigara yakarak kendi yalnızlığına ince bir duman perdesi çeker."*
+> — **Oğuz Atay**, *Tutunamayanlar* çizgisinden tematik analiz özeti

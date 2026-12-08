@@ -11,7 +11,7 @@
 [![Lisans: MIT](https://img.shields.io/badge/Lisans-MIT-blue.svg)](LICENSE)
 [![Dil: Türkçe](https://img.shields.io/badge/Dil-T%C3%BCrk%C3%A7e-red.svg)](#)
 [![Etkileşimli Araçlar](https://img.shields.io/badge/Web%20Ara%C3%A7lar%C4%B1-GitHub%20Pages-teal.svg)](docs/index.html)
-[![Alıntılar Antolojisi](https://img.shields.io/badge/Al%C4%B1nt%C4%B1lar-55%2B%20Se%C3%A7ki-amber.svg)](alintilar.md)
+[![Alıntılar Antolojisi](https://img.shields.io/badge/Al%C4%B1nt%C4%B1lar-90%2B%20%C3%87o%C4%9Fulcu%20Se%C3%A7ki-amber.svg)](alintilar.md)
 [![Kronoloji](https://img.shields.io/badge/Kronoloji-M%C3%96%206000%E2%80%932026-purple.svg)](kronoloji.md)
 [![Durum: Aktif Araştırma](https://img.shields.io/badge/Durum-Aktif%20Ara%C5%9Ft%C4%B1rma-brightgreen.svg)](#)
 
@@ -43,11 +43,12 @@ Tütün olgusunu tek bir cümleyle özetleyen temel ampirik göstergeler:
 | Okuyucu Profili | Önerilen Başlangıç Rotası |
 | :--- | :--- |
 | **🔬 Bilim ve Tarih Araştırmacısı** | [Mezoamerika → Avrupa](tarihce/mezoamerika-avrupa.md) · [Kapsamlı Kronoloji](kronoloji.md) · [Duman Analizi](biyokimya/duman-analizi.md) · [Kaynakça](kaynakca.md) |
+| **🌐 Dünya Kültürleri & Aydınlar** | [Farklı Kültürlerde Tütün](kulturler-ve-edebiyat/dunya-kulturlerinde-tutun.md) · [Aydınlar & Edebiyat (Çoğulcu)](kulturler-ve-edebiyat/aydinlar-ve-edebiyat.md) |
 | **🌱 Bırakma Sürecindeki Birey** | [Etkileşimli Hesaplayıcı & Kriz Söndürücü](docs/index.html) · [Bilimsel Bırakma Rehberi](biyokimya/birakma-rehberi.md) · [21 Günlük Günlük Şablonu](birakma-gunlugu-sablonu.md) |
 | **💨 E-Sigara / Nargile Meraklısı** | [Yeni Nesil Nikotin Tuzağı](ekonomi-ve-ekoloji/yeni-nesil-urunler.md) · [Sıkça Sorulan Sorular (SSS)](sss.md) |
 | **🧠 Psikoloji ve Bağımlılık Analizi** | [Bağımlılık Psikolojisi & Fagerström](psikoloji-ve-sosyoloji/bagimlilik-psikolojisi.md) · [Kültür, Sinema ve Gençlik](psikoloji-ve-sosyoloji/kultur-sinema-ve-genclik.md) |
 | **🕌 Fıkhi ve Manevi İnceleme** | [Tarihi & Çağdaş Fetvalar](maneviyat/fikih-ve-fetvalar.md) · [Cinler, Koku ve İrade](maneviyat/cinler-koku-ve-irade.md) · [Metafizik Okuma](maneviyat/metafizik-okuma.md) |
-| **🖋️ Alıntılar ve Kavramlar** | [55+ Seçme Alıntılar Antolojisi](alintilar.md) · [Çok Disiplinli Kavramlar Sözlüğü](sozluk.md) |
+| **🖋️ Alıntılar ve Kavramlar** | [90+ Çoğulcu Alıntılar Antolojisi](alintilar.md) · [Çok Disiplinli Kavramlar Sözlüğü](sozluk.md) |
 
 ---
 
@@ -55,17 +56,18 @@ Tütün olgusunu tek bir cümleyle özetleyen temel ampirik göstergeler:
 
 1. [Neden "Sis Perdesi"? ve Metodoloji](#-1-neden-sis-perdesi-ve-metodoloji)
 2. [Köken ve Tarihsel Süreç](#-2-köken-ve-tarihsel-süreç)
-3. [Bilimsel, Moleküler ve Nörobiyolojik Analiz](#-3-bilimsel-moleküler-ve-nörobiyolojik-analiz)
-4. [Ekonomi, Ekoloji ve Yeni Nesil Nikotin Ürünleri](#-4-ekonomi-ekoloji-ve-yeni-nesil-nikotin-ürünleri)
-5. [Bağımlılık Psikolojisi, Kültür ve Tütün Kontrolü](#-5-bağımlılık-psikolojisi-kültür-ve-tütün-kontrolü)
-6. [İslami ve Fıkhi Perspektif](#-6-islami-ve-fıkhi-perspektif)
-7. [Spiritüel Boyut: Cinler, Koku ve İrade İlişkisi](#-7-spiritüel-boyut-cinler-koku-ve-irade-ilişkisi)
-8. [Metafizik Okuma: Nefes-i Rahmânî ve Ahir Zaman](#-8-metafizik-okuma-nefes-i-rahmânî-ve-ahir-zaman)
-9. [Disiplinlerarası Sentez: Sis Perdesini Aralamak İçin 5 Katmanlı Çıkış](#-9-disiplinlerarası-sentez-sis-perdesini-aralamak-için-5-katmanlı-çıkış)
-10. [Seçme Alıntılar Vitrini](#-10-seçme-alıntılar-vitrini)
-11. [Etkileşimli Web Uygulaması ve Uygulama Araçları](#-11-etkileşimli-web-uygulaması-ve-uygulama-araçları)
-12. [Depo Mimarisi ve İnceleme Rehberi](#-12-depo-mimarisi-ve-inceleme-rehberi)
-13. [Kaynakça, Katkı ve Lisans](#-13-kaynakça-katkı-ve-lisans)
+3. [Farklı Kültürlerde Tütün ve Aydınların Çoğulcu Bakışı](#-3-farklı-kültürlerde-tütün-ve-aydınların-çoğulcu-bakışı)
+4. [Bilimsel, Moleküler ve Nörobiyolojik Analiz](#-4-bilimsel-moleküler-ve-nörobiyolojik-analiz)
+5. [Ekonomi, Ekoloji ve Yeni Nesil Nikotin Ürünleri](#-5-ekonomi-ekoloji-ve-yeni-nesil-nikotin-ürünleri)
+6. [Bağımlılık Psikolojisi, Kültür ve Tütün Kontrolü](#-6-bağımlılık-psikolojisi-kültür-ve-tütün-kontrolü)
+7. [İslami ve Fıkhi Perspektif](#-7-islami-ve-fıkhi-perspektif)
+8. [Spiritüel Boyut: Cinler, Koku ve İrade İlişkisi](#-8-spiritüel-boyut-cinler-koku-ve-irade-ilişkisi)
+9. [Metafizik Okuma: Nefes-i Rahmânî ve Ahir Zaman](#-9-metafizik-okuma-nefes-i-rahmânî-ve-ahir-zaman)
+10. [Disiplinlerarası Sentez: Sis Perdesini Aralamak İçin 5 Katmanlı Çıkış](#-10-disiplinlerarası-sentez-sis-perdesini-aralamak-için-5-katmanlı-çıkış)
+11. [Seçme Alıntılar Vitrini](#-11-seçme-alıntılar-vitrini)
+12. [Etkileşimli Web Uygulaması ve Uygulama Araçları](#-12-etkileşimli-web-uygulaması-ve-uygulama-araçları)
+13. [Depo Mimarisi ve İnceleme Rehberi](#-13-depo-mimarisi-ve-inceleme-rehberi)
+14. [Kaynakça, Katkı ve Lisans](#-14-kaynakça-katkı-ve-lisans)
 
 ---
 
@@ -89,6 +91,8 @@ Bu depo, bilimsel gerçekler ile tarihsel gözlemleri, fıkhi hükümleri ve tas
 | **2. Tarih & Ekonomi-Ekoloji** | Vakanüvisler, arşiv belgeleri, makroekonomi ve yaşam döngüsü analizleri | 1633 Yangını, Reji kolcuları, 1954 Frank Statement, 4,5T izmarit |
 | **3. Kesin Nass & Fıkıh Usûlü** | Kur'an, sahih Sünnet, *Makâsıdü'ş-Şerîa*, Mecelle kaideleri, fetva kurulları | *Lâ darar*, *hıfzu'n-nefs*, *habâis*, *tebzîr*, haram hükmü |
 | **4. Tasavvuf & Metafizik Okuma** | Klasik irfan metinleri, sembolik kozmoloji, kelam içi mantık | *Anâsır-ı Erbaa*, *Nefes-i Rahmânî*, *Duhân*, *tezyîn* |
+
+> **⚖️ Tarafsızlık ve Çoğulculuk İlkesi:** Bu depo hiçbir görüşü gizlemeyen, tarafsız bir araştırma arşividir. Tütün dumanının kanserojenliği ve nörobiyolojik bağımlılık mekanizmaları ampirik bilimle nesnel biçimde ortaya konurken; **farklı dünya kültürleri, dinler, filozoflar, şairler ve romancıların** tütüne yönelik savunucu, estetize edici, varoluşsal, ironik, trajik ve eleştirel bütün yaklaşımları da eşit özenle belgelenir.
 
 ---
 
@@ -135,7 +139,41 @@ flowchart LR
 
 ---
 
-## 🔬 3. Bilimsel, Moleküler ve Nörobiyolojik Analiz
+## 🌐 3. Farklı Kültürlerde Tütün ve Aydınların Çoğulcu Bakışı
+
+Tütün yalnızca tıbbi veya fıkhi bir mesele değil; beş kıtada bambaşka ritüellere, yasaklara, edebî eserlere ve felsefi tartışmalara konu olmuş küresel bir olgudur:
+
+### Dünya Kültürleri ve İnanç Geleneklerinden Kesitler
+- **Amerika Yerlileri:** *Chanupa* (kutsal barış çubuğu) ve *Mapacho* törenleri; günümüzde ticari/katkılı sigarayı kutsal gelenekten ayıran *Keep Tobacco Sacred* yaklaşımı.
+- **Japonya (Edo) & Çin (Ming/Qing):** Tokugawa ve Chongzhen yasaklarına rağmen doğan zarif ***kiseru*** (*tabako-bon*) kültürü ile Qing sarayının sanat eseri enfiye şişeleri (*biyan hu*).
+- **İran (1891–1892 Tönbeki Boykotu):** Mîrzâ Hasan Şîrâzî'nin fetvasıyla şah sarayında bile nargilelerin kırıldığı ve İngiliz tütün tekelini iptal ettiren tarihi sivil direniş.
+- **Rusya & Hindistan:** Çar Mihail Romanov'un 1634 ve Babür İmparatoru Cihangir'in 1617 yasaklarına karşılık 1697'de I. Petro'nun (Deli Petro) Batılılaşma hamlesiyle tütünü yasallaştırması; Sihizm'de ise kesin yasak (*Kurahit*).
+
+### Aydınlar, Filozoflar ve Yazarlar Sigara İçin Ne Dedi?
+
+| Perspektif | Temsilciler | Öne Çıkan Bakış Açısı |
+| :--- | :--- | :--- |
+| **Savunan & Estetize Edenler** | **Molière, Oscar Wilde, Baudelaire, Einstein, Sartre, Chesterton, Tolkien, Richard Klein** | Kusursuz/tatminsiz haz, melankolik ilham, sakin yargı (*pipo*), zamanı düzenleyen *"sahiplenici yok etme"* ve bireysel sivil özgürlük. |
+| **İronik & Trajik Tanıklar** | **Italo Svevo, Sigmund Freud, Mark Twain, Christopher Hitchens, Yul Brynner** | *"Son sigara" (ultima sigaretta)* paradoksu, 30+ çene ameliyatına rağmen puroyu bırakamama ve son nefesteki açık uyarılar. |
+| **Ahlaki & Zihinsel Eleştirmenler** | **Lev Tolstoy, Balzac, Goethe, Mahatma Gandhi, Mehmed Âkif, Yûsuf Nâbî** | Vicdanın sesini uyuşturma eleştirisi, zihinsel tembellik, öz-denetim (*swaraj*) ve kahvehane ataleti eleştirisi. |
+| **Türk Edebiyatında İki Damar** | **Nâbî & Mehmed Âkif** vs. **Tanpınar, Sait Faik, Orhan Veli, Oğuz Atay** | Bir yanda toplumsal atalet ve israf eleştirisi; diğer yanda Boğaz kahvehanelerinin sükûneti ve modern insanın yalnızlık imgesi. |
+
+> *"Sigara, kusursuz bir hazzın kusursuz örneğidir. Enfestir ve insanı tatmin olmamış bırakır. Bundan daha fazla ne isteyebilirsiniz ki?"*
+> — **Oscar Wilde**, *Dorian Gray'in Portresi* (1891)
+
+> *"Pipo içmenin, tüm insani meselelerde bir ölçüde sakin ve nesnel bir yargıya katkı sağladığına inanıyorum."*
+> — **Albert Einstein**, Montreal Pipo İçicileri Kulübü'ne mesajı (1950)
+
+> *"İnsanlar neden kendilerini uyuştururlar? Doğru olmayan bir şey yapacakları zaman vicdanlarının sesini bastırmak için; işte tam o anda bir sigara yakar ve zihinlerini dumanla örterler."*
+> — **Lev Tolstoy**, *"İnsanlar Neden Kendilerini Uyuştururlar?"* (1890, kavramsal aktarım)
+
+> 📖 **Detaylı İncelemeler:**
+> - [Farklı Kültürlerde ve Medeniyetlerde Tütün](kulturler-ve-edebiyat/dunya-kulturlerinde-tutun.md)
+> - [Aydınlar, Filozoflar ve Yazarlar Sigara İçin Ne Dedi? (Çoğulcu Derleme)](kulturler-ve-edebiyat/aydinlar-ve-edebiyat.md)
+
+---
+
+## 🔬 4. Bilimsel, Moleküler ve Nörobiyolojik Analiz
 
 ![Akciğer ve Beyinde Nikotin-Oksijen Dönüşümü](assets/images/biyokimya-nefes-ve-beyin.jpg)
 
@@ -178,7 +216,7 @@ flowchart TD
 
 ---
 
-## 🌍 4. Ekonomi, Ekoloji ve Yeni Nesil Nikotin Ürünleri
+## 🌍 5. Ekonomi, Ekoloji ve Yeni Nesil Nikotin Ürünleri
 
 ![Tütünün Gezegensel ve Ekolojik Ayak İzi](assets/images/ekoloji-gezegen-ve-izmarit.jpg)
 
@@ -212,7 +250,7 @@ Tütün yalnızca bireysel bir sağlık krizi değil; devasa bir **küresel mali
 
 ---
 
-## 🧩 5. Bağımlılık Psikolojisi, Kültür ve Tütün Kontrolü
+## 🧩 6. Bağımlılık Psikolojisi, Kültür ve Tütün Kontrolü
 
 ![Zihin Labirenti, Duman Zincirleri ve İrade Berraklığı](assets/images/psikoloji-zihin-ve-irade.jpg)
 
@@ -234,7 +272,7 @@ Bağımlılığın sürmesi yalnızca reseptörlerden değil; zihnin ürettiği 
 
 ---
 
-## 🕌 6. İslami ve Fıkhi Perspektif
+## 🕌 7. İslami ve Fıkhi Perspektif
 
 ![Mîzân, İlim ve Emanet Bilinci](assets/images/fikih-mizan-ve-emanet.jpg)
 
@@ -254,7 +292,7 @@ Tütün, Asr-ı Saadet'ten yaklaşık on asır sonra Eski Dünya'ya ulaştığı
 
 ---
 
-## 👁️ 7. Spiritüel Boyut: Cinler, Koku ve İrade İlişkisi
+## 👁️ 8. Spiritüel Boyut: Cinler, Koku ve İrade İlişkisi
 
 Havas literatürü, rukye tecrübeleri ve halk irfanında *"cinlerin sigara dumanını sevdiği ve sigara içen kişilere daha kolay yaklaştığı"* yönünde yaygın bir anlatı vardır. Bu konuda doğrudan *"sigara içene kesin cin musallat olur"* şeklinde sahih bir ayet veya hadis **bulunmamakla birlikte**, meselenin İslam kelamı ve tasavvuf içi mantığı şu temellere dayanır:
 
@@ -272,7 +310,7 @@ Havas literatürü, rukye tecrübeleri ve halk irfanında *"cinlerin sigara duma
 
 ---
 
-## 🌌 8. Metafizik Okuma: Nefes-i Rahmânî ve Ahir Zaman
+## 🌌 9. Metafizik Okuma: Nefes-i Rahmânî ve Ahir Zaman
 
 ![Elementler, Nefes-i Rahmânî ve Sis Perdesinin Aralanması](assets/images/maneviyat-nefes-i-rahmani.jpg)
 
@@ -293,7 +331,7 @@ Tütünün ve dumanın tam olarak insanlık tarihinin son evresinde (sanayi ça�
 
 ---
 
-## 🔓 9. Disiplinlerarası Sentez: Sis Perdesini Aralamak İçin 5 Katmanlı Çıkış
+## 🔓 10. Disiplinlerarası Sentez: Sis Perdesini Aralamak İçin 5 Katmanlı Çıkış
 
 ![Özgürlük, İyileşme ve Temiz Nefes Ufku](assets/images/ozgurluk-temiz-nefes-banner.jpg)
 
@@ -317,9 +355,9 @@ flowchart LR
 
 ---
 
-## 🖋️ 10. Seçme Alıntılar Vitrini
+## 🖋️ 11. Seçme Alıntılar Vitrini
 
-Tüm disiplinlerden **55+ kaynaklı söz ve metin** için [Seçme Alıntılar Antolojisi (alintilar.md)](alintilar.md) dosyasına göz atabilirsiniz:
+Tüm disiplinlerden ve dünya aydınlarından **90+ çoğulcu söz ve metin** için [Seçme Alıntılar Antolojisi (alintilar.md)](alintilar.md) dosyasına göz atabilirsiniz:
 
 - **Vakanüvis:** *"Merhum Sultan Murad Han zamanında nice başlar kesildiği halde halkın hevesi kırılmadı; akıl sahiplerine düşen, zararı nizam ve bilinçle tedricen azaltmaktır."* — **Kâtip Çelebi** (1656)
 - **Endüstri İtirafı:** *"Şüphe bizim ürünümüzdür; çünkü halkın zihninde var olan 'gerçekler bütünü' ile rekabet etmenin en iyi yolu budur."* — **Brown & Williamson** (1969)
@@ -332,7 +370,7 @@ Tüm disiplinlerden **55+ kaynaklı söz ve metin** için [Seçme Alıntılar An
 
 ---
 
-## 🛠️ 11. Etkileşimli Web Uygulaması ve Uygulama Araçları
+## 🛠️ 12. Etkileşimli Web Uygulaması ve Uygulama Araçları
 
 Depo, okumaların yanında doğrudan karar ve bırakma sürecine destek olmak için sıfır bağımlılıklı bir web arayüzü ([docs/index.html](docs/index.html)) içerir:
 
@@ -346,7 +384,7 @@ Depo, okumaların yanında doğrudan karar ve bırakma sürecine destek olmak i�
 
 ---
 
-## 📁 12. Depo Mimarisi ve İnceleme Rehberi
+## 📁 13. Depo Mimarisi ve İnceleme Rehberi
 
 ```text
 sis-perdesi/
@@ -385,6 +423,9 @@ sis-perdesi/
 │   ├── mezoamerika-avrupa.md          # Kolomb öncesi ritüeller, Nicot ve Avrupa'ya giriş
 │   ├── osmanli-yasaklari.md           # IV. Murad, Kadızadeliler, Kâtip Çelebi ve Reji kolcuları
 │   └── endustriyel-yayilim.md         # Bonsack, 1954 Plaza zirvesi, Bernays ve 1998 MSA
+├── kulturler-ve-edebiyat/
+│   ├── dunya-kulturlerinde-tutun.md   # Japonya, Çin, İran, Rusya, Hindistan ve dünya dinleri
+│   └── aydinlar-ve-edebiyat.md        # Savunan, estetize eden, ironik ve eleştiren aydınlar
 ├── biyokimya/
 │   ├── duman-analizi.md               # 7.000+ bileşen, TP53 mutasyonları ve katkı kimyası
 │   ├── dopamin-dongusu.md             # α4β2 reseptörleri, MAO-B, insula ve allostaz
@@ -404,7 +445,7 @@ sis-perdesi/
 
 ---
 
-## 🤝 13. Kaynakça, Katkı ve Lisans
+## 🤝 14. Kaynakça, Katkı ve Lisans
 
 - **Referans Dosyaları:** [alintilar.md](alintilar.md) · [kronoloji.md](kronoloji.md) · [sozluk.md](sozluk.md) · [sss.md](sss.md) · [birakma-gunlugu-sablonu.md](birakma-gunlugu-sablonu.md) · [kaynakca.md](kaynakca.md)
 - **Katkıda Bulunma:** Tarihsel belgeler, hakemli tıbbi veriler, fıkhi metin referansları veya kavramsal düzeltmeler için [CONTRIBUTING.md](CONTRIBUTING.md) rehberini inceleyip Pull Request gönderebilir ya da Issue açabilirsiniz. Katkı öncesi `python scripts/validate_repo.py` ve `node --check docs/app.js` kontrollerini çalıştırabilirsiniz.

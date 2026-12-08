@@ -57,3 +57,18 @@ Bu sözlük; `sis-perdesi` deposunun tarih, biyokimya, ekonomi-ekoloji, psikoloj
 - **Tahrimen Mekruh:** Hanefi fıkhında harama yakın derecede sakıncalı ve yasaklanmış olan fiil. Tütünün kanser yapıcı etkisinin henüz bilinmediği 18.–19. yüzyıllarda yaygın fıkhi hükümdü ([Fıkıh ve Fetvalar](maneviyat/fikih-ve-fetvalar.md)).
 - **Tebzîr:** Malı meşru ve faydalı bir amaç olmaksızın zararlı veya anlamsız biçimde yakıp telef etme; israftan daha ağır mali savurganlık ([Ekonomik Maliyet](ekonomi-ve-ekoloji/ekonomik-maliyet.md)).
 - **Tezyîn:** İnsanın kendi nefsiyle yöneldiği zararlı fiillerin şeytani vesvese tarafından "çekici, süslü ve normal" gösterilmesi ([Cinler, Koku ve İrade](maneviyat/cinler-koku-ve-irade.md)).
+
+---
+
+## 🌐 5. Dünya Kültürleri, Dinler ve Edebiyat Terimleri
+
+- **Bidi:** Güney Asya'da özellikle Hindistan'da *tendu* yaprağına sarılarak içilen ucuz, filtresiz el sigarası ([Dünya Kültürlerinde Tütün](kulturler-ve-edebiyat/dunya-kulturlerinde-tutun.md)).
+- **Chanupa:** Kuzey Amerika Ova yerlilerinde kabileler arası barış, dua ve yemin törenlerinde kullanılan kutsal törensel pipo.
+- **Kiseru:** Edo dönemi Japonya'sında bambu gövde ve metal uçtan oluşan ince uzun geleneksel pipo; misafirperverlik tepsisi (*tabako-bon*) ile sunulurdu.
+- **Mapacho:** Amazon havzasında geleneksel şamanik ritüellerde ve arınma törenlerinde kullanılan katkısız *Nicotiana rustica* tütünü.
+- **Pikuach Nefesh:** Yahudi hukukunda (*Halakha*) insan hayatını ve sağlığını koruma yükümlülüğü; çağdaş haham otoritelerinin sigarayı yasaklama gerekçesi.
+- **Qalyan:** İran ve Orta Asya kültüründe yaygın olan geleneksel su piposu (nargile).
+- **Sahiplenici Yok Etme (*Destructive Appropriation*):** Jean-Paul Sartre'ın *Varlık ve Hiçlik* eserinde, insanın bir nesneyi yakıp dumanını içine çekerek kendi bilincine katmasını tanımladığı varoluşsal kavram ([Aydınlar ve Edebiyat](kulturler-ve-edebiyat/aydinlar-ve-edebiyat.md)).
+- **Sublime (Yüce Estetik):** Richard Klein'ın *Cigarettes Are Sublime* kitabında sigaranın tehlikeli doğasına rağmen edebiyatta ürettiği karanlık, melankolik estetik çekiciliği niteleyen kavram.
+- **Tönbeki Boykotu (1891–1892):** İran'da Kaçar yönetiminin İngilizlere verdiği tütün tekelini iptal ettiren, Mîrzâ Hasan Şîrâzî'nin fetvasıyla yürütülmüş tarihi sivil direniş.
+- **Ultima Sigaretta:** Italo Svevo'nun *Zeno'nun Bilinci* romanında bağımlının her sigarayı "son sigara" ilan ederek bırakmayı sonsuza dek ertelemesini anlatan psikolojik paradoks ([Aydınlar ve Edebiyat](kulturler-ve-edebiyat/aydinlar-ve-edebiyat.md)).

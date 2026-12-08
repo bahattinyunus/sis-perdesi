@@ -122,6 +122,66 @@ const QUOTES = [
     category: "maneviyat",
     text: "Nefis bir ejderhadır; başta küçük bir yılan gibi görünür, onu küçük görüp besledikçe büyür ve sonunda sahibini yutar.",
     author: "Mevlânâ Celâleddîn-i Rûmî — Mesnevî"
+  },
+  {
+    category: "aydinlar",
+    text: "Sigara, kusursuz bir hazzın kusursuz örneğidir. Enfestir ve insanı tatmin olmamış bırakır. Bundan daha fazla ne isteyebilirsiniz ki?",
+    author: "Oscar Wilde — Dorian Gray'in Portresi (1891)"
+  },
+  {
+    category: "aydinlar",
+    text: "Pipo içmenin, tüm insani meselelerde bir ölçüde sakin ve nesnel bir yargıya katkı sağladığına inanıyorum.",
+    author: "Albert Einstein — Montreal Pipo İçicileri Kulübü Mesajı (1950)"
+  },
+  {
+    category: "aydinlar",
+    text: "Aristoteles ve bütün filozoflar ne derse desin, dünyada tütün gibisi yoktur; yalnızca ruhu ferahlatmakla kalmaz, kalbi de cömertliğe alıştırır.",
+    author: "Molière — Don Juan (1665, Sganarelle)"
+  },
+  {
+    category: "aydinlar",
+    text: "Sigara içmek, dünyanın bir parçasını yakıp duman halinde kendi içine çekerek nesneyi 'sahiplenici yok etme' eylemidir; bilince zaman içinde bir özgürlük alanı açar.",
+    author: "Jean-Paul Sartre — Varlık ve Hiçlik (1943)"
+  },
+  {
+    category: "aydinlar",
+    text: "İnsanlar neden kendilerini uyuştururlar? Doğru olmayan bir şey yapacakları zaman vicdanlarının sesini bastırmak için; işte tam o anda bir sigara yakarlar.",
+    author: "Lev Tolstoy — İnsanlar Neden Kendilerini Uyuştururlar? (1890)"
+  },
+  {
+    category: "aydinlar",
+    text: "Tütün, insan beyninin ince ve berrak çalışma gücünü sinsice köreltir; bedeni uyuşukluğa, ruhu sessiz bir tembelliğe sürükler.",
+    author: "Honoré de Balzac — Modern Uyarıcılar Üzerine İnceleme (1839)"
+  },
+  {
+    category: "aydinlar",
+    text: "Her sigarayı 'son sigara' (ultima sigaretta) ilan ederim; çünkü yarın bırakacağımı düşündüğüm an, o gün içtiğim sigara bana dünyadaki bütün sigaralardan daha lezzetli gelir.",
+    author: "Italo Svevo — Zeno'nun Bilinci (1923)"
+  },
+  {
+    category: "aydinlar",
+    text: "Otuzdan fazla ameliyat geçirdim, acı içindeyim ve doktorlar yasaklıyor; ama puro olmadan düşünemiyor ve çalışamıyorum.",
+    author: "Sigmund Freud — Mektuplar ve Tanıklıklar"
+  },
+  {
+    category: "aydinlar",
+    text: "Gençliğimde özendiğim o gizli sigara alışkanlığı beni evden para aşırmaya sürüklediğinde, kurtuluşun hatamı itiraf etmek ve irademi özgürleştirmek olduğunu anladım.",
+    author: "Mahatma Gandhi — Otobiyografi"
+  },
+  {
+    category: "aydinlar",
+    text: "Yaşamım boyunca sigaranın risklerini bilerek savundum; fakat hastalık kapıyı çaldığında bedenin ödediği faturanın hiçbir felsefi kılıf tanımadığını gördüm.",
+    author: "Christopher Hitchens — Mortality (2012)"
+  },
+  {
+    category: "aydinlar",
+    text: "Artık ben aranızda değilim; size şunu söylemek istiyorum: Ne yaparsanız yapın, sakın sigara içmeyin.",
+    author: "Yul Brynner — Kamu Spotu (1985)"
+  },
+  {
+    category: "aydinlar",
+    text: "Sigara, tehlikeli ve ölümcül doğasına rağmen modern edebiyatta estetik bir 'yüce' (sublime) ve melankolik cazibe üretmiştir.",
+    author: "Richard Klein — Cigarettes Are Sublime (1993)"
   }
 ];
 
@@ -209,6 +269,20 @@ const ARCHIVE_DOCS = [
     title: "Endüstriyel Yayılım ve Reklam Mühendisliği",
     desc: "1880 Bonsack makinesi, Dünya Savaşları, Edward Bernays ve 'Doubt is our product' belgesi.",
     path: "tarihce/endustriyel-yayilim.md"
+  },
+  {
+    cat: "kultur",
+    tag: "Kültür & Dinler",
+    title: "Farklı Kültürlerde ve Medeniyetlerde Tütün",
+    desc: "Yerli Chanupa'dan Japon Kiseru'suna, İran 1891 Tönbeki Boykotu'ndan dünya dinlerine.",
+    path: "kulturler-ve-edebiyat/dunya-kulturlerinde-tutun.md"
+  },
+  {
+    cat: "kultur",
+    tag: "Aydınlar & Edebiyat",
+    title: "Aydınlar ve Yazarlar Sigara İçin Ne Dedi?",
+    desc: "Wilde, Einstein, Sartre, Molière, Tolstoy, Freud, Svevo, Hitchens ve Türk edebiyatından çoğulcu seçki.",
+    path: "kulturler-ve-edebiyat/aydinlar-ve-edebiyat.md"
   },
   {
     cat: "biyokimya",

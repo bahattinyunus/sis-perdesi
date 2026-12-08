@@ -84,3 +84,21 @@ Bu depoda yer alan tarihsel, tıbbi, biyokimyasal, ekonomik, ekolojik, psikoloji
 - **Yûsuf Nâbî**, *Hayriyye*.
 - **Yunus Emre**, *Dîvân*; **Muhibbî (Kanuni Sultan Süleyman)**, *Dîvân*.
 - **René Guénon**, *The Reign of Quantity and the Signs of the Times* (*Niceliğin Egemenliği ve Çağın Alametleri*).
+
+---
+
+## 🌐 6. Kültür Tarihi, Dünya Edebiyatı ve Felsefe Kaynakları
+
+- **Molière**, *Don Juan* (1665, 1. Perde, 1. Sahne).
+- **Oscar Wilde**, *The Picture of Dorian Gray* (*Dorian Gray'in Portresi*, 1891).
+- **Charles Baudelaire**, *Les Fleurs du mal* (*Kötülük Çiçekleri* — *"La Pipe"*).
+- **Jean-Paul Sartre**, *L'Être et le Néant* (*Varlık ve Hiçlik*, 1943).
+- **Italo Svevo**, *La Coscienza di Zeno* (*Zeno'nun Bilinci*, 1923).
+- **Lev Tolstoy**, *"Why Do Men Stupefy Themselves?"* (*İnsanlar Neden Kendilerini Uyuştururlar?*, 1890).
+- **Honoré de Balzac**, *Traité des excitants modernes* (*Modern Uyarıcılar Üzerine İnceleme*, 1839).
+- **Mahatma Gandhi**, *An Autobiography: The Story of My Experiments with Truth*.
+- **Richard Klein**, *Cigarettes Are Sublime*, Duke University Press, 1993.
+- **Christopher Hitchens**, *Mortality*, Twelve, 2012.
+- **J. R. R. Tolkien**, *The Lord of the Rings*; **G. K. Chesterton**, denemeler; **Albert Einstein**, Montreal Pipo İçicileri Kulübü mektubu (1950).
+- **Babür İmparatoru Cihangir**, *Tüzük-i Cihângîrî* (1617); **Nikki R. Keddie**, *Religion and Rebellion in Iran: The Tobacco Protest of 1891–1892*, Routledge, 1966.
+- **Mehmed Âkif Ersoy**, *Safahat*; **Ahmet Hamdi Tanpınar**, *Huzur* & *Beş Şehir*; **Sait Faik Abasıyanık**, öyküler; **Oğuz Atay**, *Tutunamayanlar*.

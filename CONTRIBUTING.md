@@ -16,6 +16,7 @@
 ## 🧭 Yazım ve Kalite İlkeleri
 
 - **Kaynak Temelli Yaklaşım:** Tıbbi iddialar mutlaka hakemli veya resmi sağlık kurumu kaynaklarına (WHO, CDC, IARC, Sağlık Bakanlığı vb.) dayanmalıdır.
+- **Tarafsızlık ve Çoğulculuk:** Bu depo hiçbir görüşü sansürlemeyen bir araştırma arşividir. Tıbbi zarar bilimsel olarak nesnel biçimde sunulurken; farklı kültürlerin gelenekleri ve filozofların/yazarların tütüne dair estetik, varoluşsal, savunucu, ironik veya eleştirel görüşleri de eksiksiz belgelenir.
 - **Metodolojik Ayrım:** Kesin dini nasslar (Kur'an ve sahih hadis) ile fıkhi içtihatlar, tasavvufi yorumlar ve felsefi/sembolik okumalar birbirinden açıkça ayırt edilmelidir.
 - **Saygılı ve Yapıcı Üslup:** Bağımlılıkla mücadele eden bireyleri yargılayıcı değil, bilgilendirici ve güçlendirici bir dil tercih edilir.
 
