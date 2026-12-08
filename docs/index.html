@@ -22,18 +22,22 @@
           <small>Bilim · Tarih · Kültür · Hukuk · İrade</small>
         </span>
       </a>
-      <nav class="main-nav" aria-label="Bölüm Gezinmesi">
+      <nav id="mainNav" class="main-nav" aria-label="Bölüm Gezinmesi">
         <a href="#hesaplayici">Hesaplayıcı</a>
-        <a href="#fagerstrom">Bağımlılık Testi</a>
+        <a href="#fagerstrom">Test</a>
         <a href="#karsilastirma">Karşılaştır</a>
         <a href="#mit-testi">Mit Testi</a>
-        <a href="#kriz-araci">5D &amp; Nefes</a>
-        <a href="#takvim">Takvim</a>
+        <a href="#tarih-cizelgesi">Kronoloji</a>
+        <a href="#gunluk-takip">21 Gün</a>
         <a href="#arsiv">Arşiv</a>
       </nav>
-      <a class="repo-btn" href="https://github.com/bahattinyunus/sis-perdesi" target="_blank" rel="noopener noreferrer">
-        GitHub Deposu ↗
-      </a>
+      <div class="header-controls">
+        <button id="themeToggle" type="button" class="icon-btn" aria-label="Temayı değiştir" title="Koyu / Aydınlık Tema">☀️ Berrak</button>
+        <button id="mobileMenuBtn" type="button" class="icon-btn mobile-only" aria-label="Menüyü aç/kapat" aria-expanded="false">☰</button>
+        <a class="repo-btn" href="https://github.com/bahattinyunus/sis-perdesi" target="_blank" rel="noopener noreferrer">
+          GitHub ↗
+        </a>
+      </div>
     </div>
   </header>
 
@@ -385,12 +389,61 @@
       </div>
     </section>
 
+    <section id="tarih-cizelgesi" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">07 · Tarihsel Perspektif</span>
+          <h2>Etkileşimli Tütün Tarihi Çizelgesi (MÖ 6000 – 2022)</h2>
+          <p>Amerika yerli ritüellerinden İran Tönbeki Boykotu'na, MSA davalarından günümüze 26 dönüm noktasını kategoriye göre süzün.</p>
+        </div>
+
+        <div id="historyFilters" class="filter-bar" role="group" aria-label="Tarih Kategori Filtresi">
+          <button type="button" class="chip active" data-hcat="all">Tümü</button>
+          <button type="button" class="chip" data-hcat="kultur">Kültür &amp; Dinler</button>
+          <button type="button" class="chip" data-hcat="tarih">Tarih</button>
+          <button type="button" class="chip" data-hcat="edebiyat">Edebiyat &amp; Felsefe</button>
+          <button type="button" class="chip" data-hcat="bilim">Bilim &amp; Tıp</button>
+          <button type="button" class="chip" data-hcat="hukuk">Hukuk &amp; Yasaklar</button>
+          <button type="button" class="chip" data-hcat="ekonomi">Ekonomi &amp; Ekoloji</button>
+        </div>
+
+        <div id="historyTimeline" class="history-grid"></div>
+      </div>
+    </section>
+
+    <section id="gunluk-takip" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">08 · 21 Günlük İrade Takipçisi</span>
+          <h2>Dumansız 21 Gün Çizelgesi &amp; Rapor Dışa Aktarımı</h2>
+          <p>Her dumansız günü işaretleyin; verileriniz tarayıcınızda saklanır ve tek tıkla kendi Markdown günlüğünüz olarak indirilebilir.</p>
+        </div>
+
+        <div class="card tracker-card">
+          <div class="tracker-top">
+            <div>
+              <strong id="trackerSummary" class="tracker-summary">0 / 21 Gün Tamamlandı (%0)</strong>
+              <p id="trackerSaved" class="muted small-text">Tahmini korunan bütçe: 0 TL</p>
+            </div>
+            <div class="tracker-actions">
+              <button id="exportTrackerBtn" type="button" class="btn btn-primary">📥 Markdown İndir</button>
+              <button id="resetTrackerBtn" type="button" class="btn btn-ghost">Sıfırla</button>
+            </div>
+          </div>
+          <div class="meter-track" aria-hidden="true">
+            <div id="trackerBar" class="meter-fill" style="width: 0%;"></div>
+          </div>
+          <div id="trackerGrid" class="tracker-grid" aria-label="21 Günlük Takip Kutuları"></div>
+        </div>
+      </div>
+    </section>
+
     <section id="arsiv" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="section-tag">07 · Çok Disiplinli Kütüphane</span>
+          <span class="section-tag">09 · Çok Disiplinli Kütüphane</span>
           <h2>Canlı Araştırma Arşivi Gezgini</h2>
-          <p>Depodaki 24 inceleme ve referans belgesini disiplinlere göre filtreleyin veya anahtar kelimeyle arayın.</p>
+          <p>Depodaki 26 inceleme ve referans belgesini disiplinlere göre filtreleyin veya anahtar kelimeyle arayın.</p>
         </div>
 
         <div class="archive-toolbar">

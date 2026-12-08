@@ -2,6 +2,8 @@
 
 const REPO_BLOB_BASE = "https://github.com/bahattinyunus/sis-perdesi/blob/main/";
 const STORAGE_KEY = "sis_perdesi_calc_v1";
+const THEME_KEY = "sis_perdesi_theme_v1";
+const TRACKER_KEY = "sis_perdesi_21days_v1";
 
 const QUOTES = [
   { category: "bilim", stance: "bilimsel", text: "Tütün, kullanım talimatına birebir uyulduğunda dahi kullanıcılarının yarısını öldüren yegâne yasal tüketim ürünüdür.", author: "Dünya Sağlık Örgütü (WHO) — Tobacco Fact Sheet" },
@@ -178,6 +180,7 @@ const ARCHIVE_DOCS = [
   { cat: "biyokimya", tag: "Klinik Atlas", title: "Sistemik Etkiler ve Özel Risk Grupları", desc: "10 organ sistemi atlası, Buerger hastalığı, gebelik riskleri ve cerrahi öncesi bırakma.", path: "biyokimya/sistemik-etkiler-ve-ozel-gruplar.md" },
   { cat: "biyokimya", tag: "Nörobilim", title: "Nikotin Reseptörleri ve Dopamin Döngüsü", desc: "10 saniyede beyin, α4β2 upregulation, MAO-B blokajı ve insula korteksi bulguları.", path: "biyokimya/dopamin-dongusu.md" },
   { cat: "biyokimya", tag: "Bırakma", title: "Bilimsel Bırakma Rehberi", desc: "İyileşme takvimi, 5D protokolü, NRT/klinik destekler ve ALO 171 başvuru rehberi.", path: "biyokimya/birakma-rehberi.md" },
+  { cat: "biyokimya", tag: "Farmakoloji", title: "Kanıta Dayalı Farmakoloji ve Tedavi Rehberi", desc: "Cochrane verileriyle Tekli/Kombinasyon NRT, Vareniklin, Sitizin, Bupropion ve BDT.", path: "biyokimya/farmakoloji-ve-tedavi-rehberi.md" },
   { cat: "ekoloji", tag: "Ekonomi", title: "Tütün Ekonomisi ve Bireysel İsraf", desc: "1,4 trilyon dolarlık küresel maliyet, tütün oligopolü, fırsat maliyeti ve tebzîr analizi.", path: "ekonomi-ve-ekoloji/ekonomik-maliyet.md" },
   { cat: "ekoloji", tag: "Ekoloji", title: "Ekolojik Tahribat ve İzmarit Kirliliği", desc: "600M ağaç, 22B ton su, 4,5T plastik izmarit, mikroplastikler ve Yeşil Tütün Hastalığı.", path: "ekonomi-ve-ekoloji/ekolojik-tahribat.md" },
   { cat: "ekoloji", tag: "Yeni Nesil", title: "Yeni Nesil Nikotin Tuzağı", desc: "E-sigara (vape) aerosolü, ısıtılmış tütün (HTP), nargile yanılgısı ve nikotin keseleri.", path: "ekonomi-ve-ekoloji/yeni-nesil-urunler.md" },
@@ -192,8 +195,47 @@ const ARCHIVE_DOCS = [
   { cat: "rehber", tag: "Referans", title: "Kapsamlı Tütün Tarihi Kronolojisi", desc: "MÖ 6000'den 2026'ya tüm tarihsel, kültürel, tıbbi ve hukuki dönüm noktaları.", path: "kronoloji.md" },
   { cat: "rehber", tag: "Referans", title: "Çok Disiplinli Kavramlar Sözlüğü", desc: "Biyokimya, kültür, psikoloji, fıkıh ve tasavvuftan 40+ temel kavram.", path: "sozluk.md" },
   { cat: "rehber", tag: "Referans", title: "18 Maddelik Sıkça Sorulan Sorular (SSS)", desc: "Sarma tütün, Buerger, gebelik, Mill'in Zarar İlkesi, tarafsızlık ve dini sorular.", path: "sss.md" },
-  { cat: "rehber", tag: "Uygulama", title: "21 Günlük İrade ve Bırakma Günlüğü", desc: "Tetikleyici haritası, ilk 72 saat kriz kaydı ve 21 günlük takip şablonu.", path: "birakma-gunlugu-sablonu.md" }
+  { cat: "rehber", tag: "Uygulama", title: "21 Günlük İrade ve Bırakma Günlüğü", desc: "Tetikleyici haritası, ilk 72 saat kriz kaydı ve 21 günlük takip şablonu.", path: "birakma-gunlugu-sablonu.md" },
+  { cat: "rehber", tag: "Proje", title: "Sürüm Geçmişi (CHANGELOG)", desc: "v1.0.0'dan v3.0.0'a mimari, içerik, açık veri ve web portalı güncellemeleri.", path: "CHANGELOG.md" }
 ];
+
+const HISTORY_TIMELINE = [
+  { year: "~MÖ 6000", region: "Amerika Kıtası", cat: "kultur", catLabel: "Kültür", title: "İlk Tütün Kültivasyonu", summary: "Nicotiana rustica ve N. tabacum And Dağları ve Mezoamerika'da kültüre alındı." },
+  { year: "~MÖ 100", region: "Mezoamerika", cat: "kultur", catLabel: "Kültür", title: "Şamanik Ritüel ve Chanupa", summary: "Mayalar, Aztekler ve Ova yerlileri tütünü barış çubuğu ve trans törenlerinde kullandı." },
+  { year: "1492", region: "Karayipler / İspanya", cat: "tarih", catLabel: "Tarih", title: "Kolomb ve Eski Dünya Teması", summary: "Yerlilerin kurutulmuş yaprakları hediye etmesi Bartolomé de las Casas tarafından kaydedildi." },
+  { year: "1560", region: "Portekiz / Fransa", cat: "tarih", catLabel: "Tarih", title: "Jean Nicot ve Tıbbi İllüzyon", summary: "Jean Nicot tütünü migren ilacı olarak Fransız sarayına sundu; bitki 'Nicotiana' adını aldı." },
+  { year: "1600", region: "Osmanlı", cat: "tarih", catLabel: "Tarih", title: "Tütünün İstanbul'a Girişi", summary: "İngiliz ve Venedikli gemiciler tütünü 'rutubet ilacı' iddiasıyla İstanbul'a getirdi." },
+  { year: "1604", region: "İngiltere", cat: "edebiyat", catLabel: "Edebiyat", title: "Kral I. James — Counterblaste", summary: "Tütünü beyin ve akciğere zararlı bularak kınayan ilk kapsamlı kraliyet risalesi yazıldı." },
+  { year: "1609", region: "Japonya", cat: "kultur", catLabel: "Kültür", title: "Tokugawa Yasakları & Kiseru", summary: "Şogunluk yasaklarının ardından Edo dönemi kiseru ve tabako-bon sanatı doğdu." },
+  { year: "1617", region: "Hindistan", cat: "kultur", catLabel: "Kültür", title: "Babür İmparatoru Cihangir Yasağı", summary: "İmparator Cihangir tütün kullanımını yasaklayan fermanı yayımladı." },
+  { year: "1633", region: "Osmanlı", cat: "hukuk", catLabel: "Hukuk", title: "Cibali Yangını & IV. Murad", summary: "İstanbul yangını sonrası kahvehaneler kapatılıp tütün ölüm cezasıyla yasaklandı." },
+  { year: "1634", region: "Rusya", cat: "hukuk", catLabel: "Hukuk", title: "Çar Mihail Romanov Yasağı", summary: "Moskova yangınları nedeniyle sert bedensel cezalar ve sürgün getirildi." },
+  { year: "1656", region: "Osmanlı", catLabel: "Felsefe", cat: "edebiyat", title: "Kâtip Çelebi — Mîzânü'l-Hak", summary: "Yasakların psikolojik olarak ters teptiğini belirterek nizam ve bilinç önerdi." },
+  { year: "1665", region: "Fransa", cat: "edebiyat", catLabel: "Edebiyat", title: "Molière — Don Juan", summary: "Sganarelle karakterinin ağzından ünlü tütün övgüsü tiradı sahnelendi." },
+  { year: "1697", region: "Rusya", cat: "tarih", catLabel: "Tarih", title: "Çar I. Petro'nun Yasallaştırması", summary: "Batılılaşma reformları ve donanma vergisi amacıyla yasak kaldırıldı." },
+  { year: "1828", region: "Almanya", cat: "bilim", catLabel: "Bilim", title: "Nikotinin İzole Edilmesi", summary: "Posselt ve Reimann alkaloidi izole ederek Jean Nicot'ya atfen 'Nikotin' adını verdi." },
+  { year: "1880", region: "ABD", cat: "tarih", catLabel: "Tarih", title: "Bonsack Sigara Makinesi", summary: "Dakikada 200 sigara saran makine küresel kitle tüketimini başlattı." },
+  { year: "1883", region: "Osmanlı", cat: "ekonomi", catLabel: "Ekonomi", title: "Tütün Rejisi ve Kolcular", summary: "Yabancı sermayeli tekel Anadolu kırsalında ağır toplumsal çatışmalara yol açtı." },
+  { year: "1891", region: "İran", cat: "kultur", catLabel: "Kültür", title: "İran Tönbeki Boykotu", summary: "Mîrzâ Şîrâzî fetvasıyla İngiliz tekeline karşı şah sarayında bile nargileler kırıldı." },
+  { year: "1929", region: "ABD", cat: "tarih", catLabel: "Tarih", title: "Bernays — Torches of Freedom", summary: "PR mühendisliğiyle kadınlara yönelik tüketim 'özgürlük' imajıyla pazarlandı." },
+  { year: "1950", region: "Birleşik Krallık", cat: "bilim", catLabel: "Bilim", title: "Doll & Hill Çalışması", summary: "Sigara ile akciğer kanseri arasındaki kesin nedensellik kanıtlandı." },
+  { year: "1964", region: "ABD", cat: "bilim", catLabel: "Bilim", title: "İlk Surgeon General Raporu", summary: "Sigaranın akciğer kanserine yol açtığı resmi devlet raporuyla ilan edildi." },
+  { year: "1994", region: "ABD", cat: "hukuk", catLabel: "Hukuk", title: "İhbarcılar ve Wigand İfşası", summary: "Sızan belgeler ve Dr. Jeffrey Wigand amonyak temelli bağımlılık mühendisliğini açıkladı." },
+  { year: "1998", region: "ABD", cat: "hukuk", catLabel: "Hukuk", title: "Master Settlement Agreement", summary: "206 milyar USD tazminat ve şirket içi belgelerin kamuya açılması kararlaştırıldı." },
+  { year: "2003", region: "Küresel", cat: "hukuk", catLabel: "Hukuk", title: "WHO FCTC Çerçeve Sözleşmesi", summary: "Halk sağlığı tarihinin ilk bağlayıcı küresel antlaşması kabul edildi." },
+  { year: "2008", region: "Türkiye", cat: "hukuk", catLabel: "Hukuk", title: "4207/5727 Dumansız Hava Sahası", summary: "Kapalı alan yasağı, ALO 171 hattı ve 2019 düz paket düzenlemesi hayata geçti." },
+  { year: "2016", region: "Uruguay / Avustralya", cat: "hukuk", catLabel: "Hukuk", title: "ISDS Tahkim & TP53 Haritası", summary: "Halk sağlığı egemenliği tahkimde tescillendi; yılda 150 akciğer mutasyonu yayımlandı." },
+  { year: "2022", region: "Küresel", cat: "ekonomi", catLabel: "Ekoloji", title: "Gezegen Krizi ve Yeni Nesil Dalga", summary: "WHO yılda 4,5T izmarit ve 600M ağaç kaybını raporladı; vape düzenlemeleri hızlandı." }
+];
+
+const DAY_MILESTONES = {
+  1: "Başlangıç",
+  2: "Koku & Tat",
+  3: "Nikotin Atıldı",
+  7: "1. Hafta!",
+  14: "Dolaşım +",
+  21: "Yeni Rutin!"
+};
 
 function formatTR(value) {
   return Math.round(value).toLocaleString("tr-TR");
@@ -676,7 +718,178 @@ function initArchive() {
   render();
 }
 
+function initThemeAndNav() {
+  const themeBtn = document.getElementById("themeToggle");
+  const mobileBtn = document.getElementById("mobileMenuBtn");
+  const nav = document.getElementById("mainNav");
+
+  function applyTheme(theme) {
+    const isLight = theme === "light";
+    document.body.classList.toggle("theme-light", isLight);
+    themeBtn.textContent = isLight ? "🌙 Sis" : "☀️ Berrak";
+    try {
+      localStorage.setItem(THEME_KEY, theme);
+    } catch {
+      // yoksay
+    }
+  }
+
+  let savedTheme = "dark";
+  try {
+    savedTheme = localStorage.getItem(THEME_KEY) || "dark";
+  } catch {
+    savedTheme = "dark";
+  }
+  applyTheme(savedTheme);
+
+  themeBtn.addEventListener("click", () => {
+    const next = document.body.classList.contains("theme-light") ? "dark" : "light";
+    applyTheme(next);
+  });
+
+  mobileBtn.addEventListener("click", () => {
+    const opened = nav.classList.toggle("open");
+    mobileBtn.setAttribute("aria-expanded", String(opened));
+  });
+
+  nav.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      nav.classList.remove("open");
+      mobileBtn.setAttribute("aria-expanded", "false");
+    });
+  });
+}
+
+function initHistoryTimeline() {
+  const filtersWrap = document.getElementById("historyFilters");
+  const grid = document.getElementById("historyTimeline");
+  const btns = filtersWrap.querySelectorAll(".chip");
+
+  function render(cat) {
+    const items = cat === "all" ? HISTORY_TIMELINE : HISTORY_TIMELINE.filter((item) => item.cat === cat);
+    grid.innerHTML = items
+      .map(
+        (item) => `
+      <article class="history-card">
+        <div class="history-meta">
+          <span class="history-year">${item.year}</span>
+          <span class="badge">${item.catLabel} · ${item.region}</span>
+        </div>
+        <h3>${item.title}</h3>
+        <p>${item.summary}</p>
+      </article>`
+      )
+      .join("");
+  }
+
+  btns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      btns.forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      render(btn.dataset.hcat);
+    });
+  });
+
+  render("all");
+}
+
+function initDayTracker() {
+  const grid = document.getElementById("trackerGrid");
+  const summaryEl = document.getElementById("trackerSummary");
+  const savedEl = document.getElementById("trackerSaved");
+  const barEl = document.getElementById("trackerBar");
+  const exportBtn = document.getElementById("exportTrackerBtn");
+  const resetBtn = document.getElementById("resetTrackerBtn");
+
+  let checkedDays = new Set();
+  try {
+    const raw = JSON.parse(localStorage.getItem(TRACKER_KEY) || "[]");
+    if (Array.isArray(raw)) checkedDays = new Set(raw);
+  } catch {
+    checkedDays = new Set();
+  }
+
+  function getDailySpend() {
+    const daily = Number(document.getElementById("dailyCount")?.value) || 20;
+    const packPrice = Number(document.getElementById("packPrice")?.value) || 85;
+    return (daily / 20) * packPrice;
+  }
+
+  function save() {
+    try {
+      localStorage.setItem(TRACKER_KEY, JSON.stringify(Array.from(checkedDays).sort((a, b) => a - b)));
+    } catch {
+      // yoksay
+    }
+  }
+
+  function render() {
+    const count = checkedDays.size;
+    const pct = Math.round((count / 21) * 100);
+    const savedMoney = count * getDailySpend();
+
+    summaryEl.textContent = `${count} / 21 Gün Tamamlandı (%${pct})`;
+    savedEl.textContent = `Tahmini korunan bütçe: ${formatTR(savedMoney)} TL`;
+    barEl.style.width = `${pct}%`;
+
+    grid.innerHTML = "";
+    for (let d = 1; d <= 21; d += 1) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      const isDone = checkedDays.has(d);
+      btn.className = `day-btn${isDone ? " done" : ""}`;
+      btn.setAttribute("aria-pressed", String(isDone));
+      const note = DAY_MILESTONES[d] || (isDone ? "Dumansız" : "Bekliyor");
+      btn.innerHTML = `<span>${isDone ? "✓ " : ""}${d}. Gün</span><small>${note}</small>`;
+      btn.addEventListener("click", () => {
+        if (checkedDays.has(d)) checkedDays.delete(d);
+        else checkedDays.add(d);
+        save();
+        render();
+      });
+      grid.appendChild(btn);
+    }
+  }
+
+  exportBtn.addEventListener("click", () => {
+    const count = checkedDays.size;
+    const savedMoney = formatTR(count * getDailySpend());
+    const lines = [
+      "# 📓 Sis Perdesi — 21 Günlük İrade Raporum",
+      "",
+      `- **Tamamlanan Dumansız Gün:** ${count} / 21`,
+      `- **Tahmini Korunan Bütçe:** ${savedMoney} TL`,
+      "",
+      "## Günlük Durum",
+      ""
+    ];
+    for (let d = 1; d <= 21; d += 1) {
+      const mark = checkedDays.has(d) ? "x" : " ";
+      const note = DAY_MILESTONES[d] ? ` *(${DAY_MILESTONES[d]})*` : "";
+      lines.push(`- [${mark}] **${d}. Gün**${note}`);
+    }
+    const blob = new Blob([lines.join("\n")], { type: "text/markdown;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "sis-perdesi-21-gun-raporum.md";
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+  });
+
+  resetBtn.addEventListener("click", () => {
+    checkedDays.clear();
+    save();
+    render();
+  });
+
+  render();
+}
+
 document.addEventListener("DOMContentLoaded", () => {
+  initThemeAndNav();
   initQuotes();
   initCalculator();
   initFagerstrom();
@@ -684,5 +897,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initQuiz();
   initCrisisTool();
   initTimeline();
+  initHistoryTimeline();
+  initDayTracker();
   initArchive();
 });

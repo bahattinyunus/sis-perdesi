@@ -33,6 +33,46 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+body.theme-light {
+  --bg: #f4f7f9;
+  --bg-alt: #e9eff4;
+  --surface: rgba(255, 255, 255, 0.92);
+  --surface-solid: #ffffff;
+  --border: rgba(15, 23, 42, 0.14);
+  --text: #0f172a;
+  --muted: #475569;
+  --amber: #b45309;
+  --amber-soft: rgba(180, 83, 9, 0.11);
+  --mint: #059669;
+  --mint-soft: rgba(5, 150, 105, 0.12);
+  --shadow: 0 14px 34px rgba(15, 23, 42, 0.08);
+}
+
+body.theme-light .site-header {
+  background: rgba(244, 247, 249, 0.9);
+}
+
+body.theme-light .hero-quote {
+  color: #1e293b;
+}
+
+body.theme-light .btn-primary {
+  color: #ffffff;
+}
+
+body.theme-light .btn-secondary {
+  color: #9a3412;
+}
+
+body.theme-light .compare-row span,
+body.theme-light label {
+  color: #1e293b;
+}
+
+body.theme-light .site-footer {
+  background: #e2e8f0;
+}
+
 .smoke-glow {
   position: fixed;
   inset: 0;
@@ -106,6 +146,32 @@ body {
 
 .main-nav a:hover {
   color: var(--mint);
+}
+
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.icon-btn {
+  padding: 0.45rem 0.78rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-solid);
+  color: var(--text);
+  font-size: 0.82rem;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.icon-btn:hover {
+  border-color: var(--mint);
+}
+
+.mobile-only {
+  display: none;
 }
 
 .repo-btn {
@@ -697,6 +763,115 @@ input[type="range"] {
   color: var(--mint);
 }
 
+/* History Timeline */
+.history-grid {
+  margin-top: 1.35rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 1rem;
+}
+
+.history-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.15rem;
+  box-shadow: var(--shadow);
+}
+
+.history-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.45rem;
+}
+
+.history-year {
+  font-weight: 700;
+  color: var(--amber);
+  font-size: 0.96rem;
+}
+
+.history-card h3 {
+  margin: 0.2rem 0 0.35rem;
+  font-size: 1.02rem;
+}
+
+.history-card p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+/* 21-Day Tracker */
+.tracker-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.tracker-summary {
+  display: block;
+  font-size: 1.15rem;
+  color: var(--mint);
+}
+
+.tracker-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.tracker-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+
+.day-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  padding: 0.72rem 0.45rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--surface-solid);
+  color: var(--text);
+  cursor: pointer;
+  font-size: 0.86rem;
+  transition: transform 0.14s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.day-btn:hover {
+  border-color: var(--mint);
+  transform: translateY(-1px);
+}
+
+.day-btn.done {
+  background: var(--mint-soft);
+  border-color: var(--mint);
+  color: var(--mint);
+  font-weight: 700;
+}
+
+.day-btn small {
+  font-size: 0.68rem;
+  color: var(--muted);
+  text-align: center;
+  line-height: 1.15;
+}
+
+.day-btn.done small {
+  color: var(--text);
+}
+
 /* Archive */
 .archive-toolbar {
   display: grid;
@@ -796,8 +971,29 @@ input[type="range"] {
     grid-template-columns: 1fr;
   }
 
+  .mobile-only {
+    display: inline-flex;
+  }
+
   .main-nav {
     display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--surface-solid);
+    border-bottom: 1px solid var(--border);
+    padding: 0.9rem 4%;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .main-nav.open {
+    display: flex;
+  }
+
+  .tracker-grid {
+    grid-template-columns: repeat(3, 1fr);
   }
 
   .ftnd-result {
