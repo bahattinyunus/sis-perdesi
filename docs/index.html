@@ -2,7 +2,7 @@
 <html lang="tr">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Sis Perdesi — Çok Disiplinli Tütün Araştırma, Kültür ve Bırakma Portalı</title>
   <meta name="description" content="Tütün ve sigaranın 500 yıllık tarihsel, biyokimyasal, ekonomik-ekolojik, hukuki, kültürel, fıkhi ve metafizik anatomisi; 7 disiplin vitrini, aydınlar alıntı galerisi, hesaplayıcı, Fagerström testi, ürün karşılaştırıcı, 5D nefes aracı ve 21 günlük takip portalı." />
   <meta property="og:title" content="Sis Perdesi — Sis Perdesini Aralayın, Nefesinizi Geri Alın" />
@@ -44,6 +44,7 @@
         <a href="#gunluk-takip">21 Gün</a>
         <a href="#sozluk">Sözlük</a>
         <a href="#arsiv">Arşiv</a>
+        <a class="mobile-drawer-repo" href="https://github.com/bahattinyunus/sis-perdesi" target="_blank" rel="noopener noreferrer">GitHub Deposu ↗</a>
       </nav>
       <div class="header-controls">
         <button id="cmdOpenBtn" type="button" class="icon-btn cmd-trigger" aria-label="Hızlı arama (Ctrl+K)">🔍 Ara <kbd>Ctrl K</kbd></button>
@@ -79,6 +80,7 @@
             <a href="#hesaplayici" class="btn btn-primary">Maliyet &amp; Ekoloji Hesapla</a>
             <a href="#aydinlar-galerisi" class="btn btn-secondary">Kim Ne Dedi? (Alıntılar)</a>
             <a href="#kriz-araci" class="btn btn-ghost">3 Dk Kriz Söndürücü</a>
+            <button id="sharePortalBtn" type="button" class="btn btn-ghost">📤 Paylaş</button>
           </div>
 
           <blockquote class="hero-quote">
@@ -287,6 +289,9 @@
         </div>
 
         <div id="quoteGalleryGrid" class="quote-gallery-grid"></div>
+        <div class="load-more-wrap">
+          <button id="galleryMoreBtn" type="button" class="btn btn-ghost" hidden>Tümünü Göster</button>
+        </div>
       </div>
     </section>
 
@@ -730,6 +735,9 @@
         </div>
 
         <div id="glossaryGrid" class="glossary-grid"></div>
+        <div class="load-more-wrap">
+          <button id="glossaryMoreBtn" type="button" class="btn btn-ghost" hidden>Tümünü Göster</button>
+        </div>
       </div>
     </section>
 
@@ -799,6 +807,14 @@
     </div>
   </footer>
 
+  <nav id="mobileBottomNav" class="mobile-bottom-nav" aria-label="Hızlı Mobil Gezinme">
+    <a href="#top" data-bnav="top"><span aria-hidden="true">🌫️</span><small>Özet</small></a>
+    <a href="#aydinlar-galerisi" data-bnav="aydinlar-galerisi"><span aria-hidden="true">🖋️</span><small>Alıntı</small></a>
+    <a href="#hesaplayici" data-bnav="hesaplayici"><span aria-hidden="true">💰</span><small>Hesap</small></a>
+    <a href="#kriz-araci" data-bnav="kriz-araci"><span aria-hidden="true">🌬️</span><small>Nefes</small></a>
+    <button id="bottomSearchBtn" type="button"><span aria-hidden="true">🔍</span><small>Ara</small></button>
+  </nav>
+
   <button id="backToTopBtn" type="button" class="back-to-top" aria-label="Yukarı çık" title="Yukarı çık">↑</button>
 
   <!-- SAYFA İÇİ MONOGRAFİ OKUYUCU MODAL -->
@@ -809,12 +825,19 @@
           <span id="modalKicker" class="badge">Monografi Okuyucu</span>
           <span id="modalMeta" class="mono-tag muted small-text"></span>
         </div>
-        <button id="modalCloseBtn" type="button" class="icon-btn" aria-label="Pencereyi kapat">✕ Kapat</button>
+        <div class="modal-head-actions">
+          <button id="modalFontBtn" type="button" class="icon-btn" aria-label="Yazı boyutunu büyüt veya küçült" title="Okuma Boyutu">Aa+</button>
+          <button id="modalCloseBtn" type="button" class="icon-btn" aria-label="Pencereyi kapat">✕ Kapat</button>
+        </div>
       </div>
       <h2 id="modalTitle" class="modal-title"></h2>
       <div id="modalBody" class="modal-body md-content"></div>
       <div class="modal-foot">
-        <a id="modalGithubLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub’da Kaynak Dosyayı Aç ↗</a>
+        <div class="modal-nav-btns">
+          <button id="modalPrevBtn" type="button" class="btn btn-ghost">← Önceki</button>
+          <button id="modalNextBtn" type="button" class="btn btn-ghost">Sonraki →</button>
+        </div>
+        <a id="modalGithubLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub’da Aç ↗</a>
       </div>
     </div>
   </div>

@@ -449,7 +449,8 @@ function renderMarkdown(mdText, baseDocPath) {
 function initScrollEffects() {
   const progressBar = document.getElementById("scrollProgress");
   const backTopBtn = document.getElementById("backToTopBtn");
-  const navLinks = Array.from(document.querySelectorAll("#mainNav a"));
+  const navLinks = Array.from(document.querySelectorAll("#mainNav a[href^='#']"));
+  const bottomLinks = Array.from(document.querySelectorAll("#mobileBottomNav a[data-bnav]"));
   const sections = navLinks
     .map((a) => {
       const id = a.getAttribute("href").slice(1);
@@ -467,12 +468,17 @@ function initScrollEffects() {
     backTopBtn.classList.toggle("visible", window.scrollY > 520);
 
     const marker = window.scrollY + 150;
-    let activeId = "";
+    let activeId = "top";
     for (const item of sections) {
       if (item.sec.offsetTop <= marker) activeId = item.id;
     }
     sections.forEach((item) => {
       item.link.classList.toggle("active", item.id === activeId);
+    });
+    bottomLinks.forEach((bLink) => {
+      const target = bLink.dataset.bnav;
+      const isMatch = target === activeId || (target === "top" && window.scrollY < 320);
+      bLink.classList.toggle("active", isMatch);
     });
   }
 
@@ -595,6 +601,36 @@ function initQuotes() {
     }
   });
 
+  // Touch swipe on quote card for mobile ergonomics
+  const quoteCard = quoteText.closest(".quote-card");
+  if (quoteCard) {
+    let touchStartX = 0;
+    let touchStartY = 0;
+    quoteCard.addEventListener(
+      "touchstart",
+      (e) => {
+        if (e.changedTouches && e.changedTouches.length) {
+          touchStartX = e.changedTouches[0].clientX;
+          touchStartY = e.changedTouches[0].clientY;
+        }
+      },
+      { passive: true }
+    );
+    quoteCard.addEventListener(
+      "touchend",
+      (e) => {
+        if (!e.changedTouches || !e.changedTouches.length) return;
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        const dy = e.changedTouches[0].clientY - touchStartY;
+        if (Math.abs(dx) >= 42 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+          index += dx < 0 ? 1 : -1;
+          renderQuote();
+        }
+      },
+      { passive: true }
+    );
+  }
+
   renderQuote();
 }
 
@@ -603,8 +639,11 @@ function initQuoteGallery() {
   const filtersWrap = document.getElementById("galleryFilters");
   const countEl = document.getElementById("galleryCount");
   const grid = document.getElementById("quoteGalleryGrid");
+  const moreBtn = document.getElementById("galleryMoreBtn");
   const filterBtns = filtersWrap.querySelectorAll(".chip");
   let activeStance = "all";
+  let showAll = false;
+  const INITIAL_LIMIT = 12;
 
   function render() {
     const q = (searchInput.value || "").trim().toLocaleLowerCase("tr-TR");
@@ -616,13 +655,23 @@ function initQuoteGallery() {
       return hay.includes(q);
     });
 
+    const isFiltered = activeStance !== "all" || Boolean(q);
+    const visibleItems = isFiltered || showAll ? items : items.slice(0, INITIAL_LIMIT);
+
     countEl.textContent = `${items.length} alıntı`;
+    if (!isFiltered && items.length > INITIAL_LIMIT) {
+      moreBtn.hidden = false;
+      moreBtn.textContent = showAll ? "Daha Az Göster ↑" : `Tümünü Göster (${items.length} Alıntı) ↓`;
+    } else {
+      moreBtn.hidden = true;
+    }
+
     if (items.length === 0) {
       grid.innerHTML = `<p class="muted">Aramanızla eşleşen alıntı bulunamadı.</p>`;
       return;
     }
 
-    grid.innerHTML = items
+    grid.innerHTML = visibleItems
       .map((item, idx) => {
         const stanceLabel = STANCE_LABELS[item.stance] || item.stance;
         const fullAuthor = formatQuoteAuthor(item);
@@ -642,7 +691,7 @@ function initQuoteGallery() {
 
     grid.querySelectorAll(".mini-copy-btn").forEach((btn) => {
       btn.addEventListener("click", async () => {
-        const item = items[Number(btn.dataset.qidx)];
+        const item = visibleItems[Number(btn.dataset.qidx)];
         if (!item) return;
         const payload = `“${item.text}”\n— ${formatQuoteAuthor(item)}`;
         try {
@@ -657,6 +706,11 @@ function initQuoteGallery() {
       });
     });
   }
+
+  moreBtn.addEventListener("click", () => {
+    showAll = !showAll;
+    render();
+  });
 
   filterBtns.forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -682,22 +736,19 @@ function initEvidenceCharts() {
       b.setAttribute("aria-selected", String(active));
     });
 
-    const rowHeight = 52;
-    const svgHeight = chart.items.length * rowHeight + 24;
-    const barMaxW = 540;
-    const startX = 240;
-
-    const rowsSvg = chart.items
-      .map((item, idx) => {
-        const y = 16 + idx * rowHeight;
-        const w = Math.max(8, Math.round((item.value / chart.maxVal) * barMaxW));
+    const rowsHtml = chart.items
+      .map((item) => {
+        const pct = Math.max(4, Math.min(100, Math.round((item.value / chart.maxVal) * 100)));
         return `
-          <g>
-            <text x="0" y="${y + 18}" font-size="13" font-weight="600">${escapeHtml(item.label)}</text>
-            <rect x="${startX}" y="${y + 4}" width="${barMaxW}" height="22" rx="7" fill="rgba(148,163,184,0.12)" />
-            <rect x="${startX}" y="${y + 4}" width="${w}" height="22" rx="7" fill="${escapeHtml(chart.color)}" fill-opacity="0.88" />
-            <text x="${startX + w + 10}" y="${y + 19}" class="chart-val">${escapeHtml(item.display)}</text>
-          </g>`;
+          <div class="ev-row">
+            <div class="ev-top">
+              <span class="ev-label">${escapeHtml(item.label)}</span>
+              <span class="ev-val" style="color:${escapeHtml(chart.color)};">${escapeHtml(item.display)}</span>
+            </div>
+            <div class="ev-track">
+              <div class="ev-fill" style="width:${pct}%; background:${escapeHtml(chart.color)};"></div>
+            </div>
+          </div>`;
       })
       .join("");
 
@@ -706,12 +757,9 @@ function initEvidenceCharts() {
         <h3>${escapeHtml(chart.title)}</h3>
         <span class="badge">${escapeHtml(chart.badge)}</span>
       </div>
-      <svg class="chart-svg" viewBox="0 0 980 ${svgHeight}" role="img" aria-label="${escapeHtml(chart.title)}">
-        <line x1="${startX}" y1="0" x2="${startX}" y2="${svgHeight - 10}" class="chart-gridline" />
-        <line x1="${startX + barMaxW / 2}" y1="0" x2="${startX + barMaxW / 2}" y2="${svgHeight - 10}" class="chart-gridline" />
-        <line x1="${startX + barMaxW}" y1="0" x2="${startX + barMaxW}" y2="${svgHeight - 10}" class="chart-gridline" />
-        ${rowsSvg}
-      </svg>
+      <div class="evidence-bars" role="img" aria-label="${escapeHtml(chart.title)}">
+        ${rowsHtml}
+      </div>
       <p class="chart-source">${escapeHtml(chart.source)}</p>
     `;
   }
@@ -1478,24 +1526,36 @@ function initSmokeCanvas() {
 function initDocModal() {
   const modal = document.getElementById("docModal");
   const closeBtn = document.getElementById("modalCloseBtn");
+  const fontBtn = document.getElementById("modalFontBtn");
+  const prevBtn = document.getElementById("modalPrevBtn");
+  const nextBtn = document.getElementById("modalNextBtn");
   const kickerEl = document.getElementById("modalKicker");
   const metaEl = document.getElementById("modalMeta");
   const titleEl = document.getElementById("modalTitle");
   const bodyEl = document.getElementById("modalBody");
   const ghLink = document.getElementById("modalGithubLink");
 
+  let currentDocIdx = -1;
+
   function openDocByPath(docPath) {
     const doc = SIS_DOCS[docPath];
     if (!doc) return;
-    const archiveMeta = ARCHIVE_DOCS.find((d) => d.path === docPath);
+    currentDocIdx = ARCHIVE_DOCS.findIndex((d) => d.path === docPath);
+    const archiveMeta = currentDocIdx >= 0 ? ARCHIVE_DOCS[currentDocIdx] : null;
     kickerEl.textContent = archiveMeta ? archiveMeta.tag : "Monografi";
     metaEl.textContent = `${formatTR(doc.words)} kelime · ~${doc.readMin} dk okuma`;
     titleEl.textContent = doc.title;
     bodyEl.innerHTML = renderMarkdown(doc.content, docPath);
     ghLink.href = `${REPO_BLOB_BASE}${docPath}`;
+
+    prevBtn.disabled = currentDocIdx <= 0;
+    nextBtn.disabled = currentDocIdx < 0 || currentDocIdx >= ARCHIVE_DOCS.length - 1;
+
     modal.hidden = false;
     modal.setAttribute("aria-hidden", "false");
-    bodyEl.scrollTop = 0;
+    document.body.style.overflow = "hidden";
+    const dialog = modal.querySelector(".modal-dialog");
+    if (dialog) dialog.scrollTop = 0;
     closeBtn.focus();
   }
 
@@ -1504,7 +1564,23 @@ function initDocModal() {
   function closeModal() {
     modal.hidden = true;
     modal.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
   }
+
+  fontBtn.addEventListener("click", () => {
+    const isLarge = bodyEl.classList.toggle("large-text");
+    fontBtn.textContent = isLarge ? "Aa-" : "Aa+";
+  });
+
+  prevBtn.addEventListener("click", () => {
+    if (currentDocIdx > 0) openDocByPath(ARCHIVE_DOCS[currentDocIdx - 1].path);
+  });
+
+  nextBtn.addEventListener("click", () => {
+    if (currentDocIdx >= 0 && currentDocIdx < ARCHIVE_DOCS.length - 1) {
+      openDocByPath(ARCHIVE_DOCS[currentDocIdx + 1].path);
+    }
+  });
 
   document.querySelectorAll("[data-pillar]").forEach((card) => {
     card.addEventListener("click", (e) => {
@@ -1605,8 +1681,11 @@ function initGlossary() {
   const countEl = document.getElementById("glossaryCount");
   const filtersWrap = document.getElementById("glossaryFilters");
   const grid = document.getElementById("glossaryGrid");
+  const moreBtn = document.getElementById("glossaryMoreBtn");
   const btns = filtersWrap.querySelectorAll(".chip");
   let activeCat = "all";
+  let showAll = false;
+  const INITIAL_LIMIT = 12;
 
   function render() {
     const q = (searchInput.value || "").trim().toLocaleLowerCase("tr-TR");
@@ -1618,13 +1697,23 @@ function initGlossary() {
       return hay.includes(q);
     });
 
+    const isFiltered = activeCat !== "all" || Boolean(q);
+    const visibleItems = isFiltered || showAll ? items : items.slice(0, INITIAL_LIMIT);
+
     countEl.textContent = `${items.length} kavram`;
+    if (!isFiltered && items.length > INITIAL_LIMIT) {
+      moreBtn.hidden = false;
+      moreBtn.textContent = showAll ? "Daha Az Göster ↑" : `Tümünü Göster (${items.length} Kavram) ↓`;
+    } else {
+      moreBtn.hidden = true;
+    }
+
     if (items.length === 0) {
       grid.innerHTML = `<p class="muted">Aramanızla eşleşen kavram bulunamadı.</p>`;
       return;
     }
 
-    grid.innerHTML = items
+    grid.innerHTML = visibleItems
       .map(
         (item) => `
       <article class="glossary-card">
@@ -1638,6 +1727,11 @@ function initGlossary() {
       )
       .join("");
   }
+
+  moreBtn.addEventListener("click", () => {
+    showAll = !showAll;
+    render();
+  });
 
   grid.addEventListener("click", (e) => {
     if (e.ctrlKey || e.metaKey || e.shiftKey) return;
@@ -1684,6 +1778,7 @@ function initCommandPalette() {
   function openPalette() {
     modal.hidden = false;
     modal.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
     input.value = "";
     renderResults("");
     setTimeout(() => input.focus(), 20);
@@ -1692,6 +1787,7 @@ function initCommandPalette() {
   function closePalette() {
     modal.hidden = true;
     modal.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
   }
 
   function renderResults(rawQ) {
@@ -1781,6 +1877,44 @@ function initCommandPalette() {
   });
 }
 
+function initMobileAndShare() {
+  const bottomSearchBtn = document.getElementById("bottomSearchBtn");
+  const cmdOpenBtn = document.getElementById("cmdOpenBtn");
+  const shareBtn = document.getElementById("sharePortalBtn");
+
+  bottomSearchBtn.addEventListener("click", () => {
+    cmdOpenBtn.click();
+  });
+
+  shareBtn.addEventListener("click", async () => {
+    const shareData = {
+      title: "Sis Perdesi — Tütün ve Sigaranın Çok Disiplinli Anatomisi",
+      text: "7 disiplinli açık kaynak tütün araştırması, 60 çoğulcu alıntı ve bırakma portalı:",
+      url: window.location.href
+    };
+    if (navigator.share) {
+      try {
+        await navigator.share(shareData);
+        return;
+      } catch {
+        // Kullanıcı iptal ettiyse veya desteklenmiyorsa panoya kopyalamaya geç
+      }
+    }
+    try {
+      await navigator.clipboard.writeText(window.location.href);
+      shareBtn.textContent = "✓ Bağlantı Kopyalandı";
+      setTimeout(() => {
+        shareBtn.textContent = "📤 Paylaş";
+      }, 1600);
+    } catch {
+      shareBtn.textContent = "Bağlantıyı kopyalayın";
+      setTimeout(() => {
+        shareBtn.textContent = "📤 Paylaş";
+      }, 1600);
+    }
+  });
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   initThemeAndNav();
   initSmokeCanvas();
@@ -1802,4 +1936,5 @@ document.addEventListener("DOMContentLoaded", () => {
   initGlossary();
   initArchive();
   initCommandPalette();
+  initMobileAndShare();
 });
