@@ -56,7 +56,17 @@ Kronik nikotin maruziyeti beyinde yapısal bir değişikliğe yol açar:
 
 ---
 
-## 4. Saf Nikotin Araştırmaları ile Sigara Arasındaki Fark
+## 4. Sigara Neden Nikotin Bandından Çok Daha Bağımlılık Yapıcıdır? (MAO-B, İnsula ve Allostaz)
+
+Birçok kişi *"Nikotin bandı da nikotin veriyor ama neden sigara kadar bağımlılık yapmıyor?"* diye sorar. Nörobilim bu farkı üç temel mekanizmayla açıklar:
+
+1. **MAO-B Enziminin Baskılanması (Fowler ve ark., *Nature*, 1996):** PET beyin taramaları, sigara dumanındaki beta-karbolin bileşiklerinin (harman, norharman) beyinde dopamini parçalayan **monoamin oksidaz B (MAO-B)** enzimini %30–40 oranında inhibe ettiğini göstermiştir. Sonuçta dopamin sinaps aralığında çok daha uzun süre kalır; sigara aynı anda hem nikotinik uyarım hem de hafif bir antidepresan-benzeri enzim blokajı üretir.
+2. **İnsula Korteksi ve Bedensel Farkındalık (Naqvi ve ark., *Science*, 2007):** İnme sonrası beynin **insula korteksinde** hasar gelişen ağır tiryakilerin, herhangi bir yoksunluk acısı çekmeden sigara arzusunu neredeyse anında kaybettiği gözlenmiştir. İnsula, bedendeki içsel duyumları (nefes, boğaz hissi, stres) bilinçli arzuya dönüştüren merkezdir. Bu bulgu, nefes egzersizlerinin ve *dürtü sörfü* tekniğinin neden işe yaradığını biyolojik olarak açıklar.
+3. **Stres Sistemi ve Allostaz (George Koob Modeli) & Genetik Yatkınlık:** Kronik nikotin maruziyeti amigdala ve kortikotropin salıcı faktör (CRF) stres eksenini aşırı duyarlı hale getirir. Birey artık haz için değil, düşen bazal stres eşiğini dengelemek için içer. Ayrıca 15. kromozomdaki ***CHRNA5–CHRNA3–CHRNB4*** reseptör gen kümesindeki varyasyonlar, bazı bireylerde bağımlılık şiddetini ve akciğer kanseri duyarlılığını artırabilmektedir.
+
+---
+
+## 5. Saf Nikotin Araştırmaları ile Sigara Arasındaki Fark
 
 Zaman zaman popüler medyada *"Nikotin Parkinson veya odaklanmaya iyi geliyormuş"* gibi yanıltıcı başlıklar görülür. Bilimsel gerçek şudur:
 
@@ -65,7 +75,7 @@ Zaman zaman popüler medyada *"Nikotin Parkinson veya odaklanmaya iyi geliyormu�
 
 ---
 
-## 5. Davranışsal ve Psikolojik Koşullanma (Tetikleyiciler)
+## 6. Davranışsal ve Psikolojik Koşullanma (Tetikleyiciler)
 
 Bağımlılık yalnızca kimyasal değil, aynı zamanda **Pavlovian (klasik) koşullanma** ağıdır:
 

@@ -47,17 +47,23 @@ Tütün 15. yüzyılda keşfedilmiş olmasına rağmen, 19. yüzyılın sonuna k
 
 1950'lerde İngiliz epidemiyologlar **Richard Doll** ve **Austin Bradford Hill** (*British Medical Journal*) sigara ile akciğer kanseri arasındaki kesin nedensellik bağını kanıtladığında tütün endüstrisi iki temel strateji izledi:
 
-1. **"Şüphe Üretme" Stratejisi:** Endüstri, kendi finanse ettiği sözde araştırma enstitüleri aracılığıyla *"henüz kesin kanıt yok"* algısını yaklaşık 40 yıl boyunca canlı tuttu. 1969 tarihli ve sonradan mahkeme kararıyla kamuoyuna sızan ünlü **Brown & Williamson** iç yazışması bu stratejiyi tüm çıplaklığıyla belgeledi:
+1. **1953 Plaza Hotel Zirvesi ve *"A Frank Statement"* (1954):** Richard Doll ve Ernst Wynder'in kanser bulgularının basına yansıması üzerine ABD'nin en büyük tütün şirketlerinin CEO'ları New York Plaza Otel'de gizlice toplandı ve ünlü PR şirketi *Hill & Knowlton*'ın rehberliğinde 400'den fazla gazetede *"A Frank Statement to Cigarette Smokers"* başlıklı tam sayfa ilan yayımladı. Görünürde *"halk sağlığını araştırıyoruz"* mesajı verilirken, perde arkasında Tütün Endüstrisi Araştırma Komitesi (TIRC) bilimsel şüphe üretme makinesine dönüştürüldü.
+2. **"Şüphe Üretme" Stratejisi (1954–1994):** Endüstri, yaklaşık 40 yıl boyunca *"henüz kesin kanıt yok"* algısını canlı tuttu. 1964'te ilk **ABD Surgeon General Raporu**'nun (Dr. Luther Terry) akciğer kanseri bağını resmen ilan etmesine rağmen, şirketler 1969 tarihli **Brown & Williamson** iç yazışmasında görüldüğü üzere kamuoyunu manipüle etmeyi sürdürdü:
 
 > *"Şüphe bizim ürünümüzdür; çünkü halkın zihninde var olan 'gerçekler bütünü' ile rekabet etmenin en iyi yolu budur. Aynı zamanda bir tartışma ortamı yaratmanın da aracıdır."*
 > — **Brown & Williamson Tobacco Corp.**, gizli iç belge (*Smoking and Health Proposal*, 1969)
 
-Tarihçi **Allan M. Brandt**, 20. yüzyıldaki bu büyük endüstriyel mühendisliği şu sözle özetler:
+3. **1994 Kongre İfadeleri ve 1998 *Master Settlement Agreement* (MSA):** 1994 yılında ABD'nin en büyük 7 tütün şirketinin yöneticileri Kongre önünde yemin ederek *"nikotinin bağımlılık yapmadığına inandıklarını"* beyan etti. Ancak hemen ardından sızdırılan milyonlarca sayfa şirket içi belge (*Truth Tobacco Industry Documents*), şirketlerin nikotin bağımlılığını on yıllardır bildiğini ve mühendisliğini yaptığını kanıtladı. 1998'de tütün devleri 46 ABD eyaletiyle 25 yılda **206 milyar dolar** ödemeyi öngören *Master Settlement Agreement* anlaşmasını imzalamaya zorlandı.
+
+Tarihçi **Allan M. Brandt** ve bilim tarihçisi **Robert N. Proctor**, 20. yüzyıldaki bu büyük endüstriyel mühendisliği şu sözlerle özetler:
 
 > *"Sigara 20. yüzyılda kendiliğinden yayılan bir salgın değildi; modern reklamcılık, bilimsel şüphe üretimi ve siyasal lobicilikle adım adım tasarlanmış bir salgındı."*
 > — **Allan M. Brandt**, *The Cigarette Century* (2007)
 
-2. **Yeni Nesil Nikotin Ürünleri (21. Yüzyıl):** Geleneksel sigara tüketimi gelişmiş ülkelerde yasal düzenlemelerle gerilerken, endüstri genç kitleyi hedefleyen **elektronik sigara (vape)**, **ısıtılmış tütün (HTP)** ve **nikotin keseleri** üzerinden bağımlılık döngüsünü aromalı ve "daha modern" bir ambalajla sürdürmektedir.
+> *"Sigara yalnızca bireysel bir ölüm nedeni değil; tarihin en kârlı ticari ürünü uğruna bilimsel gerçeğin on yıllarca sistematik olarak gizlendiği, insan eliyle üretilmiş en büyük endüstriyel felakettir."*
+> — **Robert N. Proctor**, *Golden Holocaust* (2011, kavramsal özet)
+
+4. **Yeni Nesil Nikotin Ürünleri (21. Yüzyıl):** Geleneksel sigara tüketimi gelişmiş ülkelerde yasal düzenlemelerle gerilerken, endüstri genç kitleyi hedefleyen **elektronik sigara (vape)**, **ısıtılmış tütün (HTP)** ve **nikotin keseleri** üzerinden bağımlılık döngüsünü aromalı ve "daha modern" bir ambalajla sürdürmektedir.
 
 ---
 

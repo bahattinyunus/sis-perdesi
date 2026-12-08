@@ -44,12 +44,31 @@ Sigara yalnızca akciğeri değil, kan dolaşımının ulaştığı **tüm organ
 
 - **Kardiyovasküler Sistem:** Endotel (damar iç yüzeyi) fonksiyonunu bozar, LDL kolesterolün oksidasyonunu hızlandırır, kanın pıhtılaşma eğilimini (tromboz) artırır. Koroner kalp hastalığı ve inme riskini 2–4 kat yükseltir.
 - **Solunum Sistemi:** Elastik doku yıkımı (amfizem) ve kronik hava yolu iltihabı (kronik bronşit) birleşerek **KOAH** tablosunu oluşturur. Akciğer kanseri vakalarının yaklaşık %80–85'i doğrudan tütün dumanıyla ilişkilidir.
-- **DNA ve Epigenetik Hasar:** Araştırmalar, günde 1 paket sigara içen bir kişinin her yıl akciğer hücrelerinde ortalama **150 kalıcı DNA mutasyonu** biriktirdiğini göstermektedir.
+- **DNA ve Epigenetik Hasar:** Alexandrov ve ark. (*Science*, 2016) genomik mutasyon çalışmasına göre, günde 1 paket sigara içen bir kişide her yıl **akciğer hücrelerinde ortalama 150**, gırtlakta **97**, yutakta **39** ve mesanede **18** kalıcı somatik DNA mutasyonu birikmektedir. Benzo[a]piren (BPDE) molekülü DNA'ya kovalent bağlanarak tümör baskılayıcı ***TP53* geninde** karakteristik `G→T` mutasyon imzaları bırakır.
 - **Pasif (İkinci El) ve Üçüncü El Duman:** Yanan sigaranın ucundan ortama yayılan *yan akım dumanı*, filtreden geçmediği için bazı kanserojenleri ana akım dumanından daha yüksek konsantrasyonda içerir. Duvarlara, kıyafetlere ve koltuklara sinen kimyasal kalıntılar (*üçüncü el duman*) ise özellikle çocuklar için uzun süreli toksik maruziyet oluşturur.
 
 ---
 
-## 4. "Light", "Slim" veya "Doğal Tütün" Yanılgısı
+## 4. Endüstriyel Katkı Kimyası (Bağımlılık Mühendisliği)
+
+Modern sigara yalnızca kurutulmuş tütün yaprağı değildir; bağımlılığı hızlandırmak için tasarlanmış yüzlerce kimyasal katkı maddesi içerir:
+
+| Katkı Maddesi | Kimyasal ve Biyolojik İşlevi | Bağımlılığa Etkisi |
+| :--- | :--- | :--- |
+| **Amonyak Bileşikleri** | Dumanın pH değerini yükselterek nikotini **serbest baz (*free-base*)** formuna çevirir. | Nikotinin akciğerden emilimini ve beyne ulaşma hızını dramatik biçimde artırır. |
+| **Şekerler ve Kakao** | Yanma sırasında **asetaldehit** ve bronş genişletici bileşikler açığa çıkarır. | Asetaldehit nikotinle sinerjik etki yaparak dopamin bağımlılık gücünü katlar. |
+| **Mentol** | Solunum yollarındaki **TRPM8** soğuk reseptörlerini uyarır. | Boğaz yanmasını ve öksürük refleksini baskılayarak dumanın daha derine çekilmesini kolaylaştırır. |
+
+---
+
+## 5. Ömür Beklentisi: 50 Yıllık *British Doctors Study* ve Güncel Bulgular
+
+- **Richard Doll ve ark. (*BMJ*, 2004):** 34.439 İngiliz doktorun 50 yıl boyunca takip edildiği bu dev çalışma, ömür boyu sigara içenlerin yarısının sigara kaynaklı öldüğünü ve ortalama yaşam sürelerinden **yaklaşık 10 yıl** kaybettiğini kanıtladı. Ancak 30 yaşında bırakanlar bu kaybın neredeyse tamamını, 40 yaşında bırakanlar ~9 yılını, 50 yaşında bırakanlar ise ~6 yılını geri kazanmaktadır.
+- **Jackson ve ark. (*Addiction*, 2024):** Güncel ölüm verileriyle yapılan yeniden analiz, içilmeye devam edilen her bir tekil sigaranın yaşam süresinden ortalama **yaklaşık 20 dakika** (erkeklerde ~17 dk, kadınlarda ~22 dk) eksilttiğini ortaya koymuştur.
+
+---
+
+## 6. "Light", "Slim" veya "Doğal Tütün" Yanılgısı
 
 - **Filtre ve "Light" İllüzyonu:** Düşük katranlı olarak pazarlanan sigaraların filtrelerinde mikroskobik havalandırma delikleri bulunur. Ancak içici, alışık olduğu nikotin dozunu almak için farkında olmadan daha derin ve daha sık nefes çeker (*telafi edici içim*), parmaklarıyla bu delikleri kapatır ve sonuçta benzer düzeyde toksine maruz kalır.
 - **Sarma / "Organik" Tütün:** Katkısız veya elde sarılmış tütün de yandığında katran, karbonmonoksit, PAH ve nitrozamin üretir. Zararı oluşturan ana etken yalnızca fabrikasyon katkı maddeleri değil, **bitkisel materyalin yanması (yanma/piroliz)** ve tütünün kendi alkaloidleridir.

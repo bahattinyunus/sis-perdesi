@@ -10,6 +10,21 @@ const QUOTES = [
   },
   {
     category: "bilim",
+    text: "Günde bir paket sigara içmek, sigara dumanına doğrudan maruz kalan dokularda her yıl yüzlerce somatik DNA mutasyonu biriktirir; yalnızca akciğer hücrelerinde yılda ortalama 150 kalıcı mutasyon ortaya çıkar.",
+    author: "Ludmil B. Alexandrov ve ark. — Science (2016)"
+  },
+  {
+    category: "bilim",
+    text: "Tütün dumanı yalnızca nikotin sağlamaz; insan beynindeki monoamin oksidaz B (MAO-B) enzimini yaklaşık %40 oranında baskılayarak dopaminin parçalanmasını yavaşlatır.",
+    author: "Dr. Joanna S. Fowler ve ark. — Nature (1996)"
+  },
+  {
+    category: "bilim",
+    text: "Sigara içmeye devam eden bir birey için her bir tekil sigara, yaşam beklentisinden ortalama yaklaşık 20 dakika eksiltmektedir.",
+    author: "Sarah E. Jackson, Martin J. Jarvis & Robert West — Addiction (2024)"
+  },
+  {
+    category: "bilim",
     text: "Sigara sizin içinizdeki bir boşluğu doldurmaz; o boşluğu bizzat kendisi yaratır.",
     author: "Allen Carr — Sigarayı Bırakmanın Kolay Yolu"
   },
@@ -25,8 +40,28 @@ const QUOTES = [
   },
   {
     category: "tarih",
+    text: "Göze iğrenç, buruna nefret verici, beyne zararlı, akciğere tehlikeli bir alışkanlık... O kara ve pis dumanı cehennemin dipsiz çukurundan yükselen buhara benzer.",
+    author: "İngiltere Kralı I. James — A Counterblaste to Tobacco (1604)"
+  },
+  {
+    category: "tarih",
     text: "Şüphe bizim ürünümüzdür; çünkü halkın zihninde var olan 'gerçekler bütünü' ile rekabet etmenin en iyi yolu budur.",
     author: "Brown & Williamson Tobacco Corp. — Gizli İç Belge (1969)"
+  },
+  {
+    category: "tarih",
+    text: "Sigara 20. yüzyılda kendiliğinden yayılan bir salgın değildi; modern reklamcılık, bilimsel şüphe üretimi ve siyasal lobicilikle adım adım tasarlanmış bir salgındı.",
+    author: "Allan M. Brandt — The Cigarette Century (2007)"
+  },
+  {
+    category: "tarih",
+    text: "Sigara yalnızca bireysel bir ölüm nedeni değil; tarihin en kârlı ticari ürünü uğruna bilimsel gerçeğin on yıllarca gizlendiği endüstriyel bir felakettir.",
+    author: "Robert N. Proctor — Golden Holocaust (2011)"
+  },
+  {
+    category: "tarih",
+    text: "Ne belâdır ki kokuşmuş bir dumanı zevk sanıp akçeni ateşe verir, temiz nefesini ve vaktini havaya savurursun.",
+    author: "Yûsuf Nâbî — Hayriyye"
   },
   {
     category: "ekoloji",
@@ -37,6 +72,26 @@ const QUOTES = [
     category: "ekoloji",
     text: "Tütün kullanımının yol açtığı ekonomik yük, endüstrinin ödediği toplam vergi gelirlerini katbekat aşmaktadır.",
     author: "WHO & U.S. National Cancer Institute — Monograph 21"
+  },
+  {
+    category: "ekoloji",
+    text: "Yeni nesil nikotin ürünleri agresif biçimde gençlere pazarlanmaktadır; e-sigaralar etkili bir bırakma aracı değil, yeni bir bağımlılık dalgasıdır.",
+    author: "Dünya Sağlık Örgütü (WHO) — Call to Action on E-Cigarettes (2023)"
+  },
+  {
+    category: "ekoloji",
+    text: "Bir kişinin sigarayı bırakması eşinin bırakma olasılığını %67, yakın arkadaşınınkini %36 ve iş arkadaşınınkini %34 artırmaktadır.",
+    author: "Nicholas A. Christakis & James H. Fowler — NEJM (2008)"
+  },
+  {
+    category: "ekoloji",
+    text: "Alışkanlıklar yok edilemez, yalnızca dönüştürülebilirler; aynı ipucunu koruyup rutini değiştirerek gerçek rahatlamayı zehir olmadan elde edersiniz.",
+    author: "Charles Duhigg — The Power of Habit"
+  },
+  {
+    category: "ekoloji",
+    text: "Uyaran ile tepki arasında bir boşluk vardır; o boşlukta kendi tepkimizi seçme gücümüz ve özgürlüğümüz yatar.",
+    author: "Viktor E. Frankl"
   },
   {
     category: "maneviyat",
@@ -52,6 +107,21 @@ const QUOTES = [
     category: "maneviyat",
     text: "Alem, Rahmân'ın nefesiyle (Nefes-i Rahmânî) varlık bulur ve her an o nefesle hayatla tazelenir.",
     author: "Muhyiddîn İbnü'l-Arabî — el-Fütûhâtü'l-Mekkiyye"
+  },
+  {
+    category: "maneviyat",
+    text: "Şüphesiz ki bedenin senin üzerinde hakkı vardır.",
+    author: "Hz. Muhammed (s.a.v.) — Buhârî, Savm, 51"
+  },
+  {
+    category: "maneviyat",
+    text: "Zarar izâle olunur. Kötülüklerin defedilmesi, menfaatlerin celbedilmesinden önceliklidir.",
+    author: "Mecelle-i Ahkâm-ı Adliyye — Madde 20 & 30"
+  },
+  {
+    category: "maneviyat",
+    text: "Nefis bir ejderhadır; başta küçük bir yılan gibi görünür, onu küçük görüp besledikçe büyür ve sonunda sahibini yutar.",
+    author: "Mevlânâ Celâleddîn-i Rûmî — Mesnevî"
   }
 ];
 

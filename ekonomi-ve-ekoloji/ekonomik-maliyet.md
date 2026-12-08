@@ -67,12 +67,23 @@ Sigara harcaması günlük küçük tutarlar halinde yapıldığı için beyin t
 
 Ekonomi literatüründe **dışlama etkisi**, bağımlılık harcamalarının ailenin temel ihtiyaçlarını bütçeden itmesini ifade eder:
 
-- Dar gelirli hanelerde tütüne ayrılan bütçe; çocukların eğitimi, dengeli beslenme (protein/meyve tüketimi), barınma kalitesi ve koruyucu sağlık harcamalarından doğrudan kesinti yapılması anlamına gelir.
+- **Dar gelirli hanelerde** tütüne ayrılan bütçe; çocukların eğitimi, dengeli beslenme (protein/meyve tüketimi), barınma kalitesi ve koruyucu sağlık harcamalarından doğrudan kesinti yapılması anlamına gelir.
 - Üstelik bağımlılığın ürettiği kronik hastalıklar ileri yaşlarda aileyi ikinci kez (tedavi ve iş gücü kaybı yoluyla) vurarak kuşaklar arası yoksulluk döngüsünü pekiştirir.
 
 ---
 
-## 5. İktisat Ahlakı ve Fıkhi Perspektif: *Tebzîr* ve *Hıfzu'l-Mâl*
+## 5. Küresel ve Ulusal Epidemiyolojik Bilanço
+
+| Ölçek | Gösterge / Bulgular | Kaynak Bağlamı |
+| :--- | :--- | :--- |
+| **20. Yüzyıl Kaybı** | ~100 milyon tütün kaynaklı erken ölüm | Peto & Lopez / WHO |
+| **Yıllık Küresel Ölüm** | **8+ milyon kişi / yıl** (~7 milyon doğrudan kullanım + ~1,3 milyon pasif içicilik) | WHO Tobacco Fact Sheet |
+| **21. Yüzyıl Projeksiyonu** | Mevcut eğilimler değişmezse yüzyıl boyunca ~1 milyar erken ölüm riski | WHO / BMJ (Peto & Doll) |
+| **Türkiye Bağlamı** | Yetişkin nüfusun yaklaşık dörtte biri-üçte biri bandında yaygınlık; gençlerde ise düz paket ve 4207 sayılı Kanun'a rağmen elektronik sigara/nargile yönelimleri yakından izlenmektedir. | T.C. Sağlık Bakanlığı / WHO GATS |
+
+---
+
+## 6. İktisat Ahlakı ve Fıkhi Perspektif: *Tebzîr* ve *Hıfzu'l-Mâl*
 
 Ekonomik analiz, İslam hukukunun malı koruma (*hıfzu'l-mâl*) ilkesiyle birebir örtüşür:
 

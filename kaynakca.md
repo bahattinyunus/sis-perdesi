@@ -17,6 +17,7 @@ Bu depoda yer alan tarihsel, tıbbi, biyokimyasal, ekonomik, ekolojik, psikoloji
 - **Edward Bernays**, *Propaganda*, Horace Liveright, 1928. (Kitle psikolojisi ve 1929 *Torches of Freedom* kampanyası).
 - **Brown & Williamson Tobacco Corp.**, *Smoking and Health Proposal* (1969, kamuya açık tütün arşivi belgesi — *"Doubt is our product"*).
 - **Allan M. Brandt**, *The Cigarette Century: The Rise, Fall, and Deadly Persistence of the Product That Defined America*, Basic Books, 2007.
+- **Robert N. Proctor**, *Golden Holocaust: Origins of the Cigarette Catastrophe and the Case for Abolition*, University of California Press, 2011.
 - **Jordan Goodman**, *Tobacco in History: The Cultures of Dependence*, Routledge, 1993.
 - **TDV İslâm Ansiklopedisi**, "Tütün" ve "Kahvehane" maddeleri.
 
@@ -25,12 +26,18 @@ Bu depoda yer alan tarihsel, tıbbi, biyokimyasal, ekonomik, ekolojik, psikoloji
 ## 🔬 2. Tıp, Toksikoloji ve Nörobilim Kaynakları
 
 - **İbn Sînâ**, *el-Kânûn fi't-Tıb* (Hava temizliği ve solunum hijyeni bahisleri).
-- **Richard Doll & Austin Bradford Hill**, "Smoking and Carcinoma of the Lung", *British Medical Journal (BMJ)*, 1950; ve *British Doctors Study*, 1954.
+- **Richard Doll & Austin Bradford Hill**, "Smoking and Carcinoma of the Lung", *British Medical Journal (BMJ)*, 1950; ve **Richard Doll, Richard Peto ve ark.**, "Mortality in relation to smoking: 50 years' observations on male British doctors", *BMJ*, 2004; 328:1519.
+- **Richard Peto & Alan D. Lopez**, *Mortality from Smoking in Developed Countries* (küresel tütün ölüm projeksiyonları).
+- **U.S. Surgeon General (Dr. Luther Terry)**, *Smoking and Health: Report of the Advisory Committee*, 1964.
 - **Dünya Sağlık Örgütü (WHO)**, *WHO Report on the Global Tobacco Epidemic* ve *Tobacco Fact Sheets*.
 - **Dünya Sağlık Örgütü (WHO)**, *Call to Action on E-Cigarettes* (2023) ve ısıtılmış tütün ürünleri (HTP) bilgi notları.
 - **Uluslararası Kanser Araştırma Ajansı (IARC)**, *IARC Monographs on the Evaluation of Carcinogenic Risks to Humans: Tobacco Smoke and Involuntary Smoking* (Vol. 83 & Vol. 100E).
 - **U.S. Department of Health and Human Services (CDC / Surgeon General)**, *How Tobacco Smoke Causes Disease: The Biology and Behavioral Basis for Smoking-Attributable Disease* (2010), *E-Cigarette Use Among Youth and Young Adults* (2016) ve *Smoking Cessation: A Report of the Surgeon General* (2020).
 - **Centers for Disease Control and Prevention (CDC)**, *Outbreak of Lung Injury Associated with the Use of E-Cigarette, or Vaping, Products (EVALI)* raporları (2019–2020).
+- **Ludmil B. Alexandrov ve ark.**, "Mutational signatures associated with tobacco smoking in human cancer", *Science*, 2016; 354(6312):618–622.
+- **Joanna S. Fowler ve ark.**, "Inhibition of monoamine oxidase B in the brains of smokers", *Nature*, 1996; 379:733–736.
+- **Nasir H. Naqvi, David Rudrauf, Hanna Damasio & Antoine Bechara**, "Damage to the Insula Disrupts Addiction to Cigarette Smoking", *Science*, 2007; 315(5811):531–534.
+- **George F. Koob & Michel Le Moal**, "Addiction and the Brain Antireward System", *Annual Review of Psychology*, 2008.
 - **Neal L. Benowitz**, "Nicotine Addiction", *The New England Journal of Medicine (NEJM)*, 2010; 362:2295–2303.
 - **Sarah E. Jackson, Martin J. Jarvis & Robert West**, "The price of a cigarette: 20 minutes of life?", *Addiction*, 2024.
 - **Türk Toraks Derneği**, *Tütün Kontrolü ve Sigara Bırakma Rehberleri*.
@@ -51,6 +58,8 @@ Bu depoda yer alan tarihsel, tıbbi, biyokimyasal, ekonomik, ekolojik, psikoloji
 ## 🧩 4. Bağımlılık Psikolojisi ve Sosyal Ağ Kaynakları
 
 - **Todd F. Heatherton, Lynn T. Kozlowski, Richard C. Frecker & Karl-Olov Fagerström**, "The Fagerström Test for Nicotine Dependence: a revision of the Fagerström Tolerance Questionnaire", *British Journal of Addiction*, 1991; 86(9):1119–1127.
+- **James O. Prochaska & Carlo C. DiClemente**, "Stages and processes of self-change of smoking: Toward an integrative model of change", *Journal of Consulting and Clinical Psychology*, 1983.
+- **Albert Bandura**, *Self-Efficacy: The Exercise of Control*, W. H. Freeman, 1997.
 - **Nicholas A. Christakis & James H. Fowler**, "The Collective Dynamics of Smoking in a Large Social Network", *The New England Journal of Medicine (NEJM)*, 2008; 358:2249–2258.
 - **Judson Brewer**, *The Craving Mind: From Cigarettes to Smartphones to Love*, Yale University Press, 2017.
 - **Charles Duhigg**, *The Power of Habit* (*Alışkanlıkların Gücü*), Random House, 2012.
@@ -62,7 +71,8 @@ Bu depoda yer alan tarihsel, tıbbi, biyokimyasal, ekonomik, ekolojik, psikoloji
 ## 🕌 5. İslam Hukuku (Fıkıh), Kelam, Tasavvuf ve Felsefe Kaynakları
 
 - **Kur'an-ı Kerim** (Bakara 2/195; Nisâ 4/29; A'râf 7/31, 157; İbrâhîm 14/22; Hicr 15/27–29; İsrâ 17/27; Rûm 30/41; Sebe' 34/14; Duhân 44/10; Rahmân 55/15).
-- **Hadis Kaynakları:** Buhârî (*Ezân*, 160; *Savm*, 51), Müslim (*Tahâret*, 1; *Mesâcid*, 74; *Sıyâm*, 183), Tirmizî (*Fiten*, 73), İbn Mâce (*Ahkâm*, 17), Mâlik (*Muvatta*, *Akdiye*, 31).
+- **Hadis Kaynakları:** Buhârî (*Ezân*, 160; *Savm*, 51; *Rikâk*, 1), Müslim (*Tahâret*, 1; *Mesâcid*, 74; *Sıyâm*, 183), Tirmizî (*Fiten*, 73; *Zühd*, 1), İbn Mâce (*Ahkâm*, 17), Mâlik (*Muvatta*, *Akdiye*, 31).
+- **Mecelle-i Ahkâm-ı Adliyye** (Küllî Kaide Maddeleri: 20, 30).
 - **Diyanet İşleri Başkanlığı Din İşleri Yüksek Kurulu**, *Sigara İçmenin Dini Hükmü* karar ve fetvaları.
 - **İmam Şâtıbî**, *el-Muvâfakât* (*Makâsıdü'ş-Şerîa*).
 - **İbn Âbidîn**, *Reddü'l-Muhtâr ale'd-Dürri'l-Muhtâr*.
@@ -70,5 +80,7 @@ Bu depoda yer alan tarihsel, tıbbi, biyokimyasal, ekonomik, ekolojik, psikoloji
 - **Muhyiddîn İbnü'l-Arabî**, *el-Fütûhâtü'l-Mekkiyye* ve *Fusûsu'l-Hikem*.
 - **İmam Gazâlî**, *İhyâü Ulûmi'd-Dîn* (*Kitâbü Şerhi Acâibi'l-Kalb*).
 - **Mevlânâ Celâleddîn-i Rûmî**, *Mesnevî-i Ma'nevî*.
+- **Şeyh Sâdî-i Şîrâzî**, *Bostan* ve *Gülistan*.
+- **Yûsuf Nâbî**, *Hayriyye*.
 - **Yunus Emre**, *Dîvân*; **Muhibbî (Kanuni Sultan Süleyman)**, *Dîvân*.
 - **René Guénon**, *The Reign of Quantity and the Signs of the Times* (*Niceliğin Egemenliği ve Çağın Alametleri*).

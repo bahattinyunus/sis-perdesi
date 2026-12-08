@@ -1,112 +1,120 @@
-# 🖋️ Seçme Alıntılar Antolojisi: Tarih, Bilim, Fıkıh ve Hikmet
+# 🖋️ Seçme Alıntılar Antolojisi: Tarih, Bilim, Psikoloji, Fıkıh ve Hikmet
 
-> [← Ana Sayfaya Dön](README.md) | [Kaynakça →](kaynakca.md)
+> [← Ana Sayfaya Dön](README.md) | [Kronoloji →](kronoloji.md) | [Kaynakça →](kaynakca.md)
 
-Bu antoloji; tütün, duman, bağımlılık, nefes, sıhhat ve irade üzerine beş yüzyıllık tarihsel tanıklıkları, modern tıp ve nörobilim raporlarını, İslam hukuku ilkelerini ve tasavvuf/felsefe metinlerinden seçme sözleri bir araya getirir.
+Bu antoloji; tütün, duman, bağımlılık, nefes, sıhhat, ekoloji ve irade üzerine beş yüzyıllık tarihsel tanıklıkları, moleküler tıp ve nörobilim bulgularını, psikoloji kuramlarını, Kur'an ve Sünnet referanslarını, fıkıh kaidelerini ve tasavvuf/edebiyat hikmetlerini sekiz kapsamlı bölümde bir araya getirir.
 
 ---
 
-## 📜 1. Tarihten ve Vakanüvislerden Tanıklıklar
+## 📜 1. Tarihten, Vakanüvislerden ve Klasik Edebiyattan Tanıklıklar
 
-> *"Yerliler, 'tütün' dedikleri kurutulmuş otları bir yaprağın içine sarıp bir ucunu yakıyor, diğer ucundan nefesleriyle içlerine çekiyorlar; bunun kendilerini uyuşturduğunu ve yorgunluklarını aldığını söylüyorlardı."*
-> — **Bartolomé de las Casas**, *Historia de las Indias* (1492 Seyir Defteri aktarımı)
+> *"Yerliler, 'tütün' (tabaco) dedikleri kurutulmuş otları bir yaprağın içine sarıp bir ucunu yakıyor, diğer ucundan nefesleriyle içlerine çekiyorlar; bunun kendilerini uyuşturduğunu ve yorgunluklarını aldığını söylüyorlardı. Bu garip âdeti gören bizim İspanyollar ise bunda ne lezzet bulduklarını bir türlü anlayamıyorlardı."*
+> — **Bartolomé de las Casas**, *Historia de las Indias* (Kolomb'un 1492 Seyir Defteri'nden aktarım)
 
 > *"Göze iğrenç, buruna nefret verici, beyne zararlı, akciğere tehlikeli bir alışkanlık... O kara ve pis dumanı, cehennemin dipsiz çukurundan yükselen korkunç Kara Styx buharına en çok benzeyen şeydir."*
 > — **İngiltere Kralı I. James**, *A Counterblaste to Tobacco* (1604)
 
-> *"Öyle bir hale geldi ki kahvehanelerde o murdar dumanın kesafetinden insanlar birbirini göremez oldu. Sokaklarda ve pazarlarda dahi ellerinden çubukları düşmez, birbirlerinin yüzüne o pis dumanı üfler, evlerinin içini ve üstlerini başlarını kokuturlardı."*
-> — **Peçevi İbrahim Efendi**, *Peçevi Tarihi* (17. yüzyıl)
+> *"Aynı tek bir duman nasıl olur da hem soğuk mizaçlıya hem sıcak mizaçlıya, hem baş ağrısına hem mideye iyi gelebilir? Bu, bütün akıl sahiplerinin gözünde açık bir safsatadır."*
+> — **İngiltere Kralı I. James**, *A Counterblaste to Tobacco* (1604)
 
-> *"Merhum Sultan Murad Han zamanında bu uğurda nice başlar kesildiği halde halkın hevesi kırılmadı; zira insan tabiatı yasaklanana düşkündür (*el-insânu harîsun alâ mâ muni'a*). Akıl sahiplerine düşen, zararı nizam ve bilinçle tedricen azaltmaktır."*
-> — **Kâtip Çelebi**, *Mîzânü'l-Hak fî İhtiyâri'l-Ahak* (1656)
+> *"İngiliz kâfirleri, Hicri 1009 senesinde tütün denilen o kerih otu memleketimize getirdiler. Öyle bir hale geldi ki kahvehanelerde o murdar dumanın kesafetinden insanlar birbirini göremez oldu. Sokaklarda ve pazarlarda dahi ellerinden çubukları düşmez, birbirlerinin yüzüne o pis dumanı üfler, evlerinin içini ve üstlerini başlarını kokuturlardı."*
+> — **Peçevi İbrahim Efendi**, *Peçevi Tarihi* (17. yüzyıl, sadeleştirilmiş aktarım)
 
-> *"Şüphe bizim ürünümüzdür; çünkü halkın zihninde var olan 'gerçekler bütünü' ile rekabet etmenin en iyi yolu budur."*
+> *"Bu duman, bedenin doğal dengesini bozan, ağızda ve elbisede ağır bir koku bırakan, malı beyhude yere yakıp havaya savuran ve insanı kendisine esir eden yeni bir beladır."*
+> — **Ahmed er-Rûmî el-Akhisârî**, *Risâle fi'd-Duhân* (17. yüzyıl, kavramsal özet)
+
+> *"Padişahın kahvehaneleri yıktırıp tütünü kat'i surette yasaklaması ve yakalananlara aman vermemesi üzerine şehirde büyük bir korku hâsıl oldu. Gel gör ki müptela olanlar, ölüm korkusuna rağmen izbe köşelerde, hatta helâlarda bile gizlice tütün içmekten vazgeçemediler."*
+> — **Naima Mustafa Efendi**, *Târih-i Naîmâ* (17. yüzyıl, sadeleştirilmiş aktarım)
+
+> *"Merhum Sultan Murad Han zamanında bu uğurda nice başlar kesildiği halde halkın hevesi kırılmadı; zira insan tabiatı yasaklanana düşkündür (el-insânu harîsun alâ mâ muni'a). Akıl sahiplerine düşen, kılıç zoruyla önüne geçilemeyen bu işi nizam ve bilinçle tedricen azaltmaktır."*
+> — **Kâtip Çelebi**, *Mîzânü'l-Hak fî İhtiyâri'l-Ahak* (1656, sadeleştirilmiş aktarım)
+
+> *"Yasak devrinde tütün müptelaları korkudan bacalardan duman çıkmasın diye küp ve kuyu diplerinde gizlenir, canları pahasına o acı dumanı çekmekten geri durmazlardı."*
+> — **Evliya Çelebi**, *Seyahatnâme* (17. yüzyıl İstanbul gözlemleri özeti)
+
+> *"Bana bu savaşı kazanmak için neye ihtiyacımız olduğunu soruyorsunuz. Cevabım şudur: Mermi kadar tütüne de ihtiyacımız var. Tütün, gündelik tayın kadar vazgeçilmezdir."*
+> — **General John J. Pershing**, ABD Seferi Kuvvetleri Komutanı (1917)
+
+> *"Kitlelerin örgütlü alışkanlıklarının ve kanaatlerinin bilinçli ve zekice manipüle edilmesi, demokratik toplumun önemli bir unsurudur. Toplumun bu görünmez mekanizmasını yönlendirenler, ülkemizin gerçek yönetici gücü olan görünmez bir hükümet oluştururlar."*
+> — **Edward Bernays**, *Propaganda* (1928)
+
+> *"Şüphe bizim ürünümüzdür; çünkü halkın zihninde var olan 'gerçekler bütünü' ile rekabet etmenin en iyi yolu budur. Aynı zamanda bir tartışma ortamı yaratmanın da aracıdır."*
 > — **Brown & Williamson Tobacco Corp.**, gizli iç yazışma (*Smoking and Health Proposal*, 1969)
 
 > *"Sigara 20. yüzyılda kendiliğinden yayılan bir salgın değildi; modern reklamcılık, bilimsel şüphe üretimi ve siyasal lobicilikle adım adım tasarlanmış bir salgındı."*
 > — **Allan M. Brandt**, *The Cigarette Century* (2007)
 
+> *"Sigara yalnızca bireysel bir ölüm nedeni değil; tarihin en kârlı ticari ürünü uğruna bilimsel gerçeğin on yıllarca sistematik olarak gizlendiği, insan eliyle üretilmiş en büyük endüstriyel felakettir."*
+> — **Robert N. Proctor**, *Golden Holocaust: Origins of the Cigarette Catastrophe* (2011, kavramsal özet)
+
 ---
 
-## 🔬 2. Tıp, Nörobilim ve Psikolojiden Alıntılar
+## 🔬 2. Tıp, Moleküler Biyoloji ve Epidemiyoloji Raporları
 
 > *"Sıhhatin korunmasında en birinci şart, solunan havanın temizliği ve dengesidir. Zira kalbe ve ruha en hızlı ulaşan unsur havadır; hava bozulduğunda bedenin mizacı da bozulur."*
-> — **İbn Sînâ**, *el-Kânûn fi't-Tıb*
+> — **İbn Sînâ**, *el-Kânûn fi't-Tıb* (solunum ve hava hijyeni ilkesi)
 
-> *"Tütün, kullanım talimatına birebir uyulduğunda dahi kullanıcılarının yarısını öldüren yegâne yasal tüketim ürünüdür."*
+> *"Sigara içmek, akciğer karsinomunun gelişiminde doğrudan ve güçlü bir nedensel etkendir; tüketilen günlük tütün miktarı arttıkça hastalığa yakalanma riski de basamaklı biçimde yükselmektedir."*
+> — **Richard Doll & Austin Bradford Hill**, *British Medical Journal* ("Smoking and Carcinoma of the Lung", 1950, özet bulgu)
+
+> *"Yarım asırlık takip göstermiştir ki yaşam boyu sigara içen erkeklerin yaklaşık yarısı bu alışkanlık yüzünden ölmekte ve ortalama yaşam sürelerinden yaklaşık 10 yıl kaybetmektedirler; buna karşılık 30 veya 40 yaşında bırakmak bu kaybın çok büyük kısmını geri kazandırır."*
+> — **Richard Doll, Richard Peto ve ark.**, *British Doctors Study* 50 Yıllık Raporu (*BMJ*, 2004, özet)
+
+> *"Sigara içmek, ABD'de akciğer kanserinin başlıca nedenidir ve kronik bronşit açısından en önemli risk faktörüdür; halk sağlığı açısından acil ve kararlı eylem gerektirmektedir."*
+> — **Dr. Luther Terry (U.S. Surgeon General)**, *Smoking and Health: Report of the Advisory Committee* (1964)
+
+> *"Tütün, kullanım talimatına birebir uyulduğunda dahi kullanıcılarının yarısını öldüren yegâne yasal tüketim ürünüdür. Dünya genelinde her yıl 8 milyondan fazla insan tütün kaynaklı hastalıklar nedeniyle hayatını kaybetmektedir."*
 > — **Dünya Sağlık Örgütü (WHO)**, *Tobacco Fact Sheet*
 
-> *"Tütün dumanına maruziyetin güvenli bir düzeyi yoktur. Tek bir sigaradan alınan duman bile kan damarlarının iç yüzeyine anında zarar verir."*
+> *"Tütün dumanına maruziyetin güvenli bir düzeyi yoktur. Tek bir sigaradan alınan duman bile kan damarlarının iç yüzeyine anında zarar verir ve DNA üzerinde kansere giden zinciri başlatabilecek kimyasal bir iz bırakır."*
 > — **U.S. Surgeon General Raporu**, *How Tobacco Smoke Causes Disease* (2010)
 
-> *"Nikotin bağımlılığı, basit bir alışkanlık değil; beynin ödül devrelerinin nöroadaptasyonu, reseptör çoğalması ve öğrenilmiş çevresel tetikleyicilerin birleşimiyle oluşan kronik ve nüksedici bir beyin sürecidir."*
-> — **Dr. Neal L. Benowitz**, *The New England Journal of Medicine* (2010)
+> *"Tütünün 'doğal', 'katkısız' veya 'hafif' olarak etiketlenmesi, yanma sonucu ortaya çıkan 70'ten fazla kanserojenin biyolojik gerçekliğini değiştirmez; yalnızca risk algısını maskeler."*
+> — **Uluslararası Kanser Araştırma Ajansı (IARC)**, *Monographs Vol. 100E* (kavramsal özet)
 
-> *"Sigara sizin içinizdeki bir boşluğu doldurmaz; o boşluğu bizzat kendisi yaratır."*
-> — **Allen Carr**, *Sigarayı Bırakmanın Kolay Yolu*
+> *"Günde bir paket sigara içmek, sigara dumanına doğrudan maruz kalan dokularda her yıl yüzlerce somatik DNA mutasyonu biriktirir; yalnızca akciğer hücrelerinde yılda ortalama 150 kalıcı mutasyon ortaya çıkar."*
+> — **Ludmil B. Alexandrov ve ark.**, *Science* ("Mutational signatures associated with tobacco smoking in human cancer", 2016, özet bulgu)
+
+> *"Sigara içmeye devam eden bir birey için her bir tekil sigara, yaşam beklentisinden ortalama yaklaşık 20 dakika eksiltmektedir."*
+> — **Sarah E. Jackson, Martin J. Jarvis & Robert West**, *Addiction* ("The price of a cigarette: 20 minutes of life?", 2024)
+
+---
+
+## 🧠 3. Nörobilim ve Bağımlılık Psikolojisinden Alıntılar
+
+> *"Nikotin bağımlılığı, basit bir alışkanlık değil; beynin ödül devrelerinin nöroadaptasyonu, reseptör çoğalması ve öğrenilmiş çevresel tetikleyicilerin birleşimiyle oluşan kronik ve nüksedici bir beyin sürecidir."*
+> — **Dr. Neal L. Benowitz**, *The New England Journal of Medicine* ("Nicotine Addiction", 2010)
+
+> *"Tütün dumanı yalnızca nikotin sağlamaz; aynı zamanda insan beynindeki monoamin oksidaz B (MAO-B) enzimini yaklaşık %40 oranında baskılayarak dopaminin parçalanmasını yavaşlatır ve bağımlılık döngüsünü saf nikotinden çok daha güçlü hale getirir."*
+> — **Dr. Joanna S. Fowler ve ark.**, *Nature* ("Inhibition of monoamine oxidase B in the brains of smokers", 1996, özet bulgu)
+
+> *"Beynin insula korteksinde hasar gelişen sigara tiryakilerinin, büyük bir çaba harcamaksızın sigara içme dürtüsünü neredeyse anında kaybetmeleri; bilinçli bedensel farkındalık devrelerinin bağımlılığı sürdürmedeki kilit rolünü ortaya koymaktadır."*
+> — **Dr. Nasir H. Naqvi ve ark.**, *Science* ("Damage to the Insula Disrupts Addiction to Cigarette Smoking", 2007, özet)
+
+> *"Bağımlılık yalnızca haz arayışından ibaret değildir; kronik kullanım beynin stres sistemlerini aşırı duyarlı hale getirir ve birey artık keyif almak için değil, içmediğinde hissettiği derin huzursuzluğu dindirmek için maddeye yönelir."*
+> — **Dr. George F. Koob**, *Neuropsychopharmacology* (bağımlılığın allostaz ve negatif pekiştirme modeli özeti)
+
+> *"Sigara sizin içinizdeki bir boşluğu doldurmaz; o boşluğu bizzat kendisi yaratır. Sigara içen birinin hissettiği o 'rahatlama', sigara içmeyen bir insanın hayatının her anında zaten doğal olarak sahip olduğu normal huzur halidir."*
+> — **Allen Carr**, *Sigarayı Bırakmanın Kolay Yolu* (kavramsal aktarım)
 
 > *"Uyaran ile tepki arasında bir boşluk vardır. O boşlukta kendi tepkimizi seçme gücümüz yatar. Büyümemiz ve özgürlüğümüz işte o seçimin içindedir."*
-> — **Viktor E. Frankl**
+> — **Viktor E. Frankl**, *İnsanın Anlam Arayışı* geleneğinden psikoloji ilkesi
+
+> *"Merak, bilimin olduğu kadar alışkanlığın da anahtarıdır. Dürtüye direnmek ya da ona teslim olmak yerine, bedende o an gerçekte ne hissettiğinizi yargılamadan gözlemlediğinizde, zihnin otomatik döngüsü çözülmeye başlar."*
+> — **Dr. Judson Brewer**, *The Craving Mind* (kavramsal özet)
+
+> *"Alışkanlıklar yok edilemez, yalnızca dönüştürülebilirler. Aynı ipucunu koruyup rutini değiştirdiğinizde, zihnin aradığı gerçek rahatlamayı zehir olmadan da elde edersiniz."*
+> — **Charles Duhigg**, *The Power of Habit* (alışkanlık döngüsü ilkesi)
 
 > *"Sigarayı bırakmak dünyanın en kolay işidir; bunu çok iyi biliyorum çünkü tam bin kez bıraktım."*
 > — **Mark Twain**
 
 ---
 
-## 🕌 3. Vahiy, Sünnet ve İslam Hukukundan Temel Metinler
-
-> *"Kendi ellerinizle kendinizi tehlikeye atmayın."*
-> — **Kur'an-ı Kerim**, Bakara Suresi, 2/195
-
-> *"Kendinizi öldürmeyin. Şüphesiz Allah size karşı çok merhametlidir."*
-> — **Kur'an-ı Kerim**, Nisâ Suresi, 4/29
-
-> *"O peygamber onlara temiz ve hoş şeyleri helal, pis ve zararlı şeyleri (*habâis*) haram kılar."*
-> — **Kur'an-ı Kerim**, A'râf Suresi, 7/157
-
-> *"İnsanların kendi elleriyle yapıp ettikleri yüzünden karada ve denizde fesat ortaya çıktı."*
-> — **Kur'an-ı Kerim**, Rûm Suresi, 30/41
-
-> *"İslam'da zarar vermek de zarara zararla karşılık vermek de yoktur (*Lâ darara ve lâ dırâr*)."*
-> — **Hz. Muhammed (s.a.v.)** (İbn Mâce, *Ahkâm*, 17; Muvatta, *Akdiye*, 31)
-
-> *"Şüphesiz ki bedenin senin üzerinde hakkı vardır."*
-> — **Hz. Muhammed (s.a.v.)** (Buhârî, *Savm*, 51)
-
-> *"Melekler de insanoğlunun rahatsız olduğu (kötü kokulu) şeylerden rahatsız olurlar."*
-> — **Hz. Muhammed (s.a.v.)** (Buhârî, *Ezân*, 160; Müslim, *Mesâcid*, 74)
-
-> *"Sigara içmek, insan sağlığına ciddi ve kesin zararlar vermesi, canı ve malı tehlikeye atması ve israfa yol açması sebebiyle dinen haramdır."*
-> — **Diyanet İşleri Başkanlığı Din İşleri Yüksek Kurulu**
-
----
-
-## 🌌 4. Tasavvuf, İrade ve Metafizik Hikmetler
-
-> *"Olmaya devlet cihanda bir nefes sıhhat gibi."*
-> — **Muhibbî (Kanuni Sultan Süleyman)**
-
-> *"Alem, Rahmân'ın nefesiyle (*Nefes-i Rahmânî*) varlık bulur ve her an o nefesle hayatla tazelenir."*
-> — **Muhyiddîn İbnü'l-Arabî**, *el-Fütûhâtü'l-Mekkiyye*
-
-> *"Kalp bir kale gibidir; şeytan ise bu kaleye girmek isteyen bir düşmandır. Düşman, ancak senin nefsinde açık bıraktığın kapılardan içeri sızabilir."*
-> — **İmam Gazâlî**, *İhyâü Ulûmi'd-Dîn*
-
-> *"Nefis bir ejderhadır; başta küçük bir yılan gibi görünür, onu küçük görüp besledikçe büyür ve sonunda sahibini yutar."*
-> — **Mevlânâ Celâleddîn-i Rûmî**, *Mesnevî*
-
-> *"Zaten benim sizin üzerinizde hiçbir zorlayıcı gücüm yoktu; ben sadece sizi çağırdım, siz de bana hemen icabet ettiniz. O halde beni kınamayın, kendinizi kınayın!"*
-> — **Kur'an-ı Kerim**, İbrâhîm Suresi, 14/22
-
-> *"Modern dünya, hakikatin merkezinden uzaklaştıkça her şey giderek daha istikrarsız, dağınık ve geçici bir forma sürüklenir."*
-> — **René Guénon**, *Niceliğin Egemenliği ve Çağın Alametleri*
-
----
-
-## 🌍 5. Ekonomi, İsraf ve Ekoloji Üzerine
+## 🌍 4. Ekonomi, Ekoloji ve Toplumsal Ağlar Üzerine
 
 > *"Tütün kullanımının yol açtığı ekonomik yük, endüstrinin ödediği toplam vergi gelirlerini katbekat aşmaktadır. Tütünle mücadele yalnızca bir sağlık politikası değil, aynı zamanda akılcı bir iktisadi kalkınma stratejisidir."*
-> — **Dünya Sağlık Örgütü (WHO)** & **U.S. National Cancer Institute**, *The Economics of Tobacco and Tobacco Control*
+> — **Dünya Sağlık Örgütü (WHO)** & **U.S. National Cancer Institute**, *The Economics of Tobacco and Tobacco Control* (Monograph 21, kavramsal özet)
 
 > *"Tütün yalnızca insan sağlığını değil, üzerinde yaşadığımız gezegenin tüm ekosistemini zehirlemektedir. Her yıl milyonlarca hektar orman yok edilirken, trilyonlarca zehirli izmarit toprağa ve denizlere karışmaktadır."*
 > — **Dünya Sağlık Örgütü (WHO)**, *Tobacco: Poisoning Our Planet* (2022)
@@ -114,18 +122,114 @@ Bu antoloji; tütün, duman, bağımlılık, nefes, sıhhat ve irade üzerine be
 > *"Yeni nesil nikotin ürünleri agresif biçimde çocuklara ve gençlere pazarlanmaktadır. Elektronik sigaralar etkili bir sigara bırakma aracı olarak kanıtlanmamıştır; aksine gençler arasında yeni bir nikotin bağımlılığı dalgası başlatmaktadır."*
 > — **Dünya Sağlık Örgütü (WHO)**, *Call to Action on E-Cigarettes* (2023)
 
-> *"Saçıp savuranlar (mübezzirler) şeytanların kardeşleridir. Şeytan ise Rabbine karşı çok nankördür."*
-> — **Kur'an-ı Kerim**, İsrâ Suresi, 17/27
+> *"Çocuklar ve ergenler yalnızca akranlarının baskısıyla değil, onlarca yıl boyunca özenle örülmüş kültürel imgelerin —sinema kahramanlarının, asi sembollerin ve dijital vitrinlerin— çekimiyle ilk nefeslerini alırlar."*
+> — **U.S. Surgeon General Raporu**, *Preventing Tobacco Use Among Youth and Young Adults* (kavramsal özet)
+
+> *"Sigara bırakma kararı bireysel bir ada değildir; sosyal ağ analizi göstermektedir ki bir kişinin sigarayı bırakması eşinin bırakma olasılığını %67, yakın arkadaşınınkini %36 ve iş arkadaşınınkini %34 artırmaktadır."*
+> — **Nicholas A. Christakis & James H. Fowler**, *The New England Journal of Medicine* (2008, özet bulgu)
 
 ---
 
-## 🧩 6. Bağımlılık Psikolojisi ve Toplumsal İyileşme Üzerine
+## 📖 5. Kur'an-ı Kerim'den Temel İlkeler ve Ayetler
 
-> *"Merak, bilimin olduğu kadar alışkanlığın da anahtarıdır. Dürtüye direnmek ya da ona teslim olmak yerine, bedende o an gerçekte ne hissettiğinizi yargılamadan gözlemlediğinizde, zihnin otomatik döngüsü çözülmeye başlar."*
-> — **Dr. Judson Brewer**, *The Craving Mind* (farkındalık temelli yaklaşım özeti)
+> *"Kendi ellerinizle kendinizi tehlikeye atmayın."*
+> — **Kur'an-ı Kerim**, Bakara Suresi, 2/195
 
-> *"Çocuklar ve ergenler yalnızca akranlarının baskısıyla değil, onlarca yıl boyunca özenle örülmüş kültürel imgelerin —sinema kahramanlarının, asi sembollerin ve dijital vitrinlerin— çekimiyle ilk nefeslerini alırlar."*
-> — **U.S. Surgeon General Raporu**, *Preventing Tobacco Use Among Youth and Young Adults*
+> *"Kendinizi öldürmeyin. Şüphesiz Allah size karşı çok merhametlidir."*
+> — **Kur'an-ı Kerim**, Nisâ Suresi, 4/29
 
-> *"Alışkanlıklar yok edilemez, yalnızca dönüştürülebilirler. Aynı ipucunu koruyup rutini değiştirdiğinizde, zihnin aradığı gerçek rahatlamayı zehir olmadan da elde edersiniz."*
-> — **Charles Duhigg**, *The Power of Habit* (alışkanlık döngüsü ilkesi)
+> *"Yiyin, için fakat israf etmeyin. Çünkü Allah israf edenleri sevmez."*
+> — **Kur'an-ı Kerim**, A'râf Suresi, 7/31
+
+> *"O peygamber onlara temiz ve hoş şeyleri (tayyibât) helal, pis ve zararlı şeyleri (habâis) haram kılar."*
+> — **Kur'an-ı Kerim**, A'râf Suresi, 7/157
+
+> *"Zaten benim sizin üzerinizde hiçbir zorlayıcı gücüm yoktu; ben sadece sizi çağırdım, siz de bana hemen icabet ettiniz. O halde beni kınamayın, kendinizi kınayın!"*
+> — **Kur'an-ı Kerim**, İbrâhîm Suresi, 14/22
+
+> *"Onu şekillendirip içine kendi ruhumdan üflediğim zaman, onun için hemen secdeye kapanın."*
+> — **Kur'an-ı Kerim**, Hicr Suresi, 15/29
+
+> *"Saçıp savuranlar (mübezzirler) şeytanların kardeşleridir. Şeytan ise Rabbine karşı çok nankördür."*
+> — **Kur'an-ı Kerim**, İsrâ Suresi, 17/27
+
+> *"İnsanların kendi elleriyle yapıp ettikleri yüzünden karada ve denizde fesat (bozulma) ortaya çıktı."*
+> — **Kur'an-ı Kerim**, Rûm Suresi, 30/41
+
+> *"Öyleyse göğün, insanları bürüyecek açık bir duman (duhân) çıkaracağı günü bekle."*
+> — **Kur'an-ı Kerim**, Duhân Suresi, 44/10
+
+> *"Cinleri de öz (dumansız) ateşten yarattı."*
+> — **Kur'an-ı Kerim**, Rahmân Suresi, 55/15
+
+---
+
+## ☪️ 6. Hadis-i Şeriflerden Sağlık, Koku, Zarar ve Sabır İlkeleri
+
+> *"İslam'da zarar vermek de zarara zararla karşılık vermek de yoktur (Lâ darara ve lâ dırâr)."*
+> — **Hz. Muhammed (s.a.v.)** (İbn Mâce, *Ahkâm*, 17; Muvatta, *Akdiye*, 31)
+
+> *"Şüphesiz ki bedenin senin üzerinde hakkı vardır."*
+> — **Hz. Muhammed (s.a.v.)** (Buhârî, *Savm*, 51; Müslim, *Sıyâm*, 183)
+
+> *"İki nimet vardır ki insanların çoğu bunlar hususunda aldanmıştır: sıhhat (sağlık) ve boş vakit."*
+> — **Hz. Muhammed (s.a.v.)** (Buhârî, *Rikâk*, 1; Tirmizî, *Zühd*, 1)
+
+> *"Temizlik imanın yarısıdır."*
+> — **Hz. Muhammed (s.a.v.)** (Müslim, *Tahâret*, 1)
+
+> *"Kim sarımsak veya soğan yerse mescidimize yaklaşmasın, evinde otursun. Çünkü melekler de insanoğlunun rahatsız olduğu (kötü kokulu) şeylerden rahatsız olurlar."*
+> — **Hz. Muhammed (s.a.v.)** (Buhârî, *Ezân*, 160; Müslim, *Mesâcid*, 74)
+
+> *"Öyle bir zaman gelecek ki dini üzere sabreden kimse, elinde kor ateş tutan kimse gibi olacaktır."*
+> — **Hz. Muhammed (s.a.v.)** (Tirmizî, *Fiten*, 73)
+
+---
+
+## ⚖️ 7. Klasik ve Çağdaş İslam Hukuku (Fıkıh) Metinleri
+
+> *"Şeriatın bütün hükümleri kulların dünya ve ahiret maslahatlarını (can, akıl, din, nesil ve malın korunmasını) temin etmek ve zararları defetmek üzere vaz' edilmiştir."*
+> — **İmam Şâtıbî**, *el-Muvâfakât* (*Makâsıdü'ş-Şerîa* temel ilkesi)
+
+> *"Tütünün sarhoş edici olmadığı bilinse bile, şayet bir kimsenin bedenine veya aklına zarar verdiği tıbben sabit olursa o kişi için kesinlikle haram olur."*
+> — **İbn Âbidîn**, *Reddü'l-Muhtâr ale'd-Dürri'l-Muhtâr* (19. yüzyıl Hanefi fıkhı, kavramsal aktarım)
+
+> *"Zarar izâle olunur (giderilir). Kötülüklerin defedilmesi, menfaatlerin celbedilmesinden önceliklidir (Def'-i mefâsid celb-i menâfiden evlâdır)."*
+> — **Mecelle-i Ahkâm-ı Adliyye** (Madde 20 ve Madde 30 küllî fıkıh kaideleri)
+
+> *"Sigara içmek, insan sağlığına ciddi ve kesin zararlar vermesi, canı ve malı tehlikeye atması, başkasının hakkına (pasif içicilik yoluyla) tecavüz oluşturması ve israfa yol açması sebebiyle dinen haramdır; bir Müslümanın bu zararlı alışkanlıktan uzak durması gerekir."*
+> — **Diyanet İşleri Başkanlığı Din İşleri Yüksek Kurulu**, *Sigaranın Dini Hükmü Kararı* (özet metin)
+
+> *"Modern tıbbın kesin bulgularıyla ölümcül zararları sabit olan tütün ve sigaranın kullanımı, canı ve malı koruma emri gereği dinen haramdır."*
+> — **Ezher Fetva Kurulu & Uluslararası İslam Fıkıh Akademisi** (çağdaş fıkıh kurulları ortak çizgisi, kavramsal özet)
+
+---
+
+## 🌌 8. Tasavvuf, İrfan, Klasik Şiir ve Metafizik Hikmetler
+
+> *"Olmaya devlet cihanda bir nefes sıhhat gibi."*
+> — **Muhibbî (Kanuni Sultan Süleyman)**, *Dîvân*
+
+> *"Bir dem gelir İsa gibi ölmüşleri diri kılar / Bir dem girer kibr evine Firavn ile Hâman olur."*
+> — **Yunus Emre**, *Dîvân*
+
+> *"Alem, Rahmân'ın nefesiyle (Nefes-i Rahmânî) varlık bulur ve her an o nefesle hayatla tazelenir. Nefes, ruhun bedendeki en latif tezahürüdür."*
+> — **Muhyiddîn İbnü'l-Arabî**, *el-Fütûhâtü'l-Mekkiyye* / *Fusûsu'l-Hikem* (kavramsal sentez)
+
+> *"Kalp bir kale gibidir; şeytan ise bu kaleye girmek isteyen bir düşmandır. Düşman, ancak senin nefsinde açık bıraktığın kapılardan —şehvet, öfke, acelecilik ve nefsin esaretinden— içeri sızabilir."*
+> — **İmam Gazâlî**, *İhyâü Ulûmi'd-Dîn* (*Kitâbü Şerhi Acâibi'l-Kalb*, kavramsal aktarım)
+
+> *"Nefis bir ejderhadır; başta küçük bir yılan gibi görünür, onu küçük görüp besledikçe büyür ve sonunda sahibini yutar."*
+> — **Mevlânâ Celâleddîn-i Rûmî**, *Mesnevî-i Ma'nevî* (hikmetli aktarım)
+
+> *"Ey nefsine uyan! Seni bağlayan zincir demirden değil, her gün kendi ellerinle ördüğün alışkanlıklarındandır; alışkanlık zincirini kırmadan hürriyete eremezsin."*
+> — **Mevlânâ Celâleddîn-i Rûmî**, *Mesnevî* geleneğinden hikmetli aktarım
+
+> *"İnsanın en çetin düşmanı kendi içinde taşıdığı hevâsıdır; dışarıdaki düşmanla kılıçla savaşılır, içerideki düşman ancak sabır ve iradeyle terbiye edilir."*
+> — **Şeyh Sâdî-i Şîrâzî**, *Bostan ve Gülistan* geleneğinden hikmetli aktarım
+
+> *"Ne belâdır ki kokuşmuş bir dumanı zevk sanıp akçeni ateşe verir, temiz nefesini ve vaktini havaya savurursun."*
+> — **Yûsuf Nâbî**, *Hayriyye* (17. yüzyıl Osmanlı hikemî şiirinden tütün/duhan uyarısının sadeleştirilmiş özeti)
+
+> *"Modern dünya, hakikatin merkezinden uzaklaştıkça her şey giderek daha istikrarsız, dağınık ve geçici bir forma sürüklenir; insan, kalıcı olanın yerine gelip geçici yanılsamaların peşinde ömrünü tüketir."*
+> — **René Guénon**, *Niceliğin Egemenliği ve Çağın Alametleri* (kavramsal sentez)

@@ -50,7 +50,23 @@ Birçok tiryaki sigarayı **duygusal bir tampon** olarak kullanır:
 
 ---
 
-## 4. Kendini Ölç: Fagerström Nikotin Bağımlılık Testi (FTND)
+## 4. Değişimin Beş Evresi (Prochaska & DiClemente Modeli) ve Öz-Yeterlilik
+
+Klinik psikolojide davranış değişikliği tek bir "ani karar" değil, **beş aşamalı bir süreçtir** (*Transtheoretical Model*):
+
+| Evre | Zihinsel Durum | Bu Evrede Yapılması Gereken En Doğru Adım |
+| :--- | :--- | :--- |
+| **1. Düşünmeme (*Precontemplation*)** | *"Sorun görmüyorum, keyfimden içiyorum."* | Zorlamak yerine tarafsız bilgi (ekonomik/kimyasal gerçekler) ile farkındalık oluşturmak. |
+| **2. Düşünme (*Contemplation*)** | *"Bırakmalıyım ama stresle nasıl baş ederim bilmiyorum."* | Maliyet-fayda listesi yapmak, bilişsel bahaneleri tanımak. |
+| **3. Hazırlık (*Preparation*)** | *"Önümüzdeki 2 hafta içinde bir gün belirleyeceğim."* | Tarih seçmek, tetikleyicileri temizlemek, gerekirse hekim / ALO 171 randevusu almak. |
+| **4. Eylem (*Action*)** | İlk günler, haftalar ve 6 aylık aktif bırakma dönemi. | 5D protokolü, 4-4-6 nefes egzersizi ve 21 günlük günlük takibi. |
+| **5. Sürdürme (*Maintenance*)** | 6 ay sonrası; yeni kimliğin yerleşmesi. | "Sadece bir tane" tuzağına karşı tetikte kalmak ve sosyal çevreyi korumak. |
+
+**Öz-Yeterlilik (Albert Bandura) ve "Ya Hep Ya Hiç" Hatası:** Nüks araştırmaları, tek bir sigara içildiğinde kişinin kendisine *"Zaten başarısız oldum, iradesizim"* demesinin (*Abstinence Violation Effect*) tam geri dönüşe yol açan asıl psikolojik tuzak olduğunu gösterir. Tek bir kayma bir başarısızlık değil, yalnızca haritada düzeltilmesi gereken bir tetikleyici verisidir.
+
+---
+
+## 5. Kendini Ölç: Fagerström Nikotin Bağımlılık Testi (FTND)
 
 Klinik psikoloji ve göğüs hastalıkları polikliniklerinde fiziksel nikotin bağımlılığının şiddetini ölçmek için dünya genelinde standart kabul edilen **Fagerström Testi** (Heatherton, Kozlowski, Frecker & Fagerström, 1991) kullanılır:
 

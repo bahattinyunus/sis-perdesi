@@ -7,55 +7,84 @@
 [![Lisans: MIT](https://img.shields.io/badge/Lisans-MIT-blue.svg)](LICENSE)
 [![Dil: Türkçe](https://img.shields.io/badge/Dil-T%C3%BCrk%C3%A7e-red.svg)](#)
 [![Etkileşimli Araçlar](https://img.shields.io/badge/Web%20Ara%C3%A7lar%C4%B1-GitHub%20Pages-teal.svg)](docs/index.html)
-[![Alıntılar Antolojisi](https://img.shields.io/badge/Al%C4%B1nt%C4%B1lar-Antoloji-amber.svg)](alintilar.md)
+[![Alıntılar Antolojisi](https://img.shields.io/badge/Al%C4%B1nt%C4%B1lar-55%2B%20Se%C3%A7ki-amber.svg)](alintilar.md)
 [![Kronoloji](https://img.shields.io/badge/Kronoloji-M%C3%96%206000%E2%80%932026-purple.svg)](kronoloji.md)
 [![Durum: Aktif Araştırma](https://img.shields.io/badge/Durum-Aktif%20Ara%C5%9Ft%C4%B1rma-brightgreen.svg)](#)
 
 ![Sis Perdesi — Dumanın Aralanıp Temiz Nefese Açılması](assets/images/sis-perdesi-hero.jpg)
 
-`sis-perdesi`; Amerika kıtasının şamanik ritüellerinden 19. yüzyılın sanayi devrimine, modern tıbbın ortaya koyduğu biyokimyasal tahribattan küresel ekonomi ve ekoloji yıkımına, bağımlılık psikolojisinden İslam fıkhına, kelami analizlere ve tasavvufi/metafizik *"duman, nefes ve ahir zaman"* okumalarına kadar tütün olgusunu **altı disiplin ekseninde** ele alan açık kaynaklı bir araştırma, farkındalık ve uygulama deposudur.
+`sis-perdesi`; Amerika kıtasının şamanik ritüellerinden 19. yüzyılın sanayi devrimine, moleküler biyoloji ve nörobilimin ortaya koyduğu biyokimyasal tahribattan küresel ekonomi ve ekoloji yıkımına, bağımlılık psikolojisinden İslam fıkhına, kelami analizlere ve tasavvufi/metafizik *"duman, nefes ve ahir zaman"* okumalarına kadar tütün olgusunu **altı disiplin ekseninde** inceleyen açık kaynaklı bir araştırma, antoloji ve uygulama deposudur.
 
 ---
 
-## 🧭 Hızlı Başlangıç: Nereden Başlamalı?
+## 📊 Yönetici Özeti: Küresel Bilanço Panosu
+
+Tütün olgusunu tek bir cümleyle özetleyen temel ampirik göstergeler:
+
+| Boyut | Temel Gösterge | Bilimsel / Kurumsal Dayanak |
+| :--- | :--- | :--- |
+| **Küresel Ölüm** | Yılda **8+ milyon** erken ölüm (~7M doğrudan, ~1,3M pasif içicilik); 20. yüzyılda **~100 milyon** kayıp | WHO *Tobacco Fact Sheet*, Peto & Lopez |
+| **Ömür Maliyeti** | Ömür boyu içenlerin yarısı tütün nedeniyle ölür; her sigara ortalama **~20 dk** ömür eksiltir | *BMJ* (Doll ve ark., 2004), *Addiction* (Jackson ve ark., 2024) |
+| **Kimyasal Yük** | Yanma ucunda 800–900 °C; **7.000+ bileşik**, en az **70 IARC kanserojeni** | IARC *Monographs*, U.S. Surgeon General (2010) |
+| **Genetik Hasar** | Günde 1 paketle yılda akciğerde **~150 kalıcı DNA mutasyonu**, *TP53* gen kırılmaları | *Science* (Alexandrov ve ark., 2016) |
+| **Nörokimyasal Hız** | Nikotinin kan-beyin bariyerini geçmesi **~7–10 sn**; dumanın **MAO-B** enzimini %30–40 baskılaması | Benowitz (*NEJM*, 2010), Fowler (*Nature*, 1996) |
+| **Ekonomik Fatura** | Küresel ekonomiye yılda **1,4+ trilyon USD** yük (küresel GSYH'nin ~%1,8'i) | WHO & NCI *Monograph 21*, *Tobacco Control* |
+| **Ekolojik Yıkım** | Yılda **600 milyon ağaç**, **22 milyar ton su**, **84M ton $\text{CO}_2\text{e}$**, **4,5 trilyon** plastik izmarit | WHO *Tobacco: Poisoning Our Planet* (2022) |
+| **Sosyal Bulaşma** | Yetişkin içicilerin **~%85–90'ı** 18 yaş öncesi başlar; bırakma eşin bırakma ihtimalini **%67** artırır | WHO, CDC, Christakis & Fowler (*NEJM*, 2008) |
+
+---
+
+## 🧭 Hızlı Başlangıç: Okuyucu Profiline Göre İnceleme Rotası
 
 | Okuyucu Profili | Önerilen Başlangıç Rotası |
 | :--- | :--- |
 | **🔬 Bilim ve Tarih Araştırmacısı** | [Mezoamerika → Avrupa](tarihce/mezoamerika-avrupa.md) · [Kapsamlı Kronoloji](kronoloji.md) · [Duman Analizi](biyokimya/duman-analizi.md) · [Kaynakça](kaynakca.md) |
 | **🌱 Bırakma Sürecindeki Birey** | [Etkileşimli Hesaplayıcı & Kriz Söndürücü](docs/index.html) · [Bilimsel Bırakma Rehberi](biyokimya/birakma-rehberi.md) · [21 Günlük Günlük Şablonu](birakma-gunlugu-sablonu.md) |
 | **💨 E-Sigara / Nargile Meraklısı** | [Yeni Nesil Nikotin Tuzağı](ekonomi-ve-ekoloji/yeni-nesil-urunler.md) · [Sıkça Sorulan Sorular (SSS)](sss.md) |
+| **🧠 Psikoloji ve Bağımlılık Analizi** | [Bağımlılık Psikolojisi & Fagerström](psikoloji-ve-sosyoloji/bagimlilik-psikolojisi.md) · [Kültür, Sinema ve Gençlik](psikoloji-ve-sosyoloji/kultur-sinema-ve-genclik.md) |
 | **🕌 Fıkhi ve Manevi İnceleme** | [Tarihi & Çağdaş Fetvalar](maneviyat/fikih-ve-fetvalar.md) · [Cinler, Koku ve İrade](maneviyat/cinler-koku-ve-irade.md) · [Metafizik Okuma](maneviyat/metafizik-okuma.md) |
+| **🖋️ Alıntılar ve Kavramlar** | [55+ Seçme Alıntılar Antolojisi](alintilar.md) · [Çok Disiplinli Kavramlar Sözlüğü](sozluk.md) |
 
 ---
 
 ## 📑 İçindekiler
 
-1. [Neden "Sis Perdesi"?](#-1-neden-sis-perdesi)
+1. [Neden "Sis Perdesi"? ve Metodoloji](#-1-neden-sis-perdesi-ve-metodoloji)
 2. [Köken ve Tarihsel Süreç](#-2-köken-ve-tarihsel-süreç)
-3. [Bilimsel ve Biyokimyasal Analiz](#-3-bilimsel-ve-biyokimyasal-analiz)
+3. [Bilimsel, Moleküler ve Nörobiyolojik Analiz](#-3-bilimsel-moleküler-ve-nörobiyolojik-analiz)
 4. [Ekonomi, Ekoloji ve Yeni Nesil Nikotin Ürünleri](#-4-ekonomi-ekoloji-ve-yeni-nesil-nikotin-ürünleri)
 5. [Bağımlılık Psikolojisi, Kültür ve Tütün Kontrolü](#-5-bağımlılık-psikolojisi-kültür-ve-tütün-kontrolü)
 6. [İslami ve Fıkhi Perspektif](#-6-islami-ve-fıkhi-perspektif)
 7. [Spiritüel Boyut: Cinler, Koku ve İrade İlişkisi](#-7-spiritüel-boyut-cinler-koku-ve-irade-ilişkisi)
 8. [Metafizik Okuma: Nefes-i Rahmânî ve Ahir Zaman](#-8-metafizik-okuma-nefes-i-rahmânî-ve-ahir-zaman)
-9. [Etkileşimli Web Uygulaması ve Uygulama Araçları](#-9-etkileşimli-web-uygulaması-ve-uygulama-araçları)
-10. [Depo Mimarisi ve İnceleme Rehberi](#-10-depo-mimarisi-ve-inceleme-rehberi)
-11. [Kaynakça, Katkı ve Lisans](#-11-kaynakça-katkı-ve-lisans)
+9. [Disiplinlerarası Sentez: Sis Perdesini Aralamak İçin 5 Katmanlı Çıkış](#-9-disiplinlerarası-sentez-sis-perdesini-aralamak-için-5-katmanlı-çıkış)
+10. [Seçme Alıntılar Vitrini](#-10-seçme-alıntılar-vitrini)
+11. [Etkileşimli Web Uygulaması ve Uygulama Araçları](#-11-etkileşimli-web-uygulaması-ve-uygulama-araçları)
+12. [Depo Mimarisi ve İnceleme Rehberi](#-12-depo-mimarisi-ve-inceleme-rehberi)
+13. [Kaynakça, Katkı ve Lisans](#-13-kaynakça-katkı-ve-lisans)
 
 ---
 
-## 🎯 1. Neden "Sis Perdesi"?
+## 🎯 1. Neden "Sis Perdesi"? ve Metodoloji
 
-Sigara ve tütün tüketimi çoğunlukla yalnızca bir **sağlık** veya **bütçe** sorunu olarak ele alınır. Oysa olguya bütüncül bir mercekten bakıldığında altı ayrı eksenin kesişiminde durduğu görülür:
+Sigara ve tütün tüketimi çoğunlukla yalnızca bir **akciğer hastalığı** ya da **aylık bütçe kalemi** olarak ele alınır. Oysa olguya bütüncül bir mercekten bakıldığında altı ayrı eksenin kesişiminde durduğu görülür:
 
-- **Tarihsel & Coğrafi Eksen:** Yalnızca Amerika kıtasına özgü bir bitkinin 500 yıl içinde küresel bir endüstriye ve toplumsal mühendislik aracına dönüşmesi.
-- **Biyokimyasal & Nörolojik Eksen:** 7.000'den fazla kimyasalın yanması ve nikotinin beyindeki dopamin devrelerini ele geçirerek *"rahatlama illüzyonu"* üretmesi.
+- **Tarihsel & Coğrafi Eksen:** 1492'ye kadar yalnızca Amerika kıtasına özgü yerel bir ritüel bitkisinin 500 yıl içinde sömürge tarımı, savaş ekonomisi ve PR mühendisliğiyle küresel bir salgına dönüşmesi.
+- **Biyokimyasal & Nörolojik Eksen:** 7.000'den fazla kimyasalın pirolizi, DNA mutasyon imzaları, MAO-B blokajı ve nikotinin beyindeki $\alpha4\beta2$ reseptörlerini çoğaltarak *"rahatlama illüzyonu"* üretmesi.
 - **Ekonomik & Ekolojik Eksen:** Yılda 1,4 trilyon dolarlık küresel sağlık-verimlilik kaybı, 600 milyon kesilen ağaç, 4,5 trilyon plastik izmarit ve e-sigara/HTP ambalajıyla yenilenen pazar stratejisi.
-- **Psikolojik & Sosyolojik Eksen:** Bilişsel çelişki bahaneleri, sinema ve akran bulaşması üzerinden genç beyinlerin hedeflenmesi.
-- **Fıkhi & Ahlaki Eksen:** Eski dönem *mekruh* tartışmalarından modern tıbbın kesin bulgularıyla şekillenen *haram* hükmüne uzanan içtihat çizgisi.
-- **Metafizik & Tasavvufi Eksen:** Toprak tabiatlı insanın ateş ve dumanla rezonansa girmesi, ilahi emanet olan **nefesin** perdelenmesi ve ahir zaman atmosferinde basiretin bulanıklaşması.
+- **Psikolojik & Sosyolojik Eksen:** Bilişsel çelişki rasyonalizasyonları, sinema ve dijital kültür üzerinden 18 yaş altı ergen beyinlerinin hedeflenmesi.
+- **Fıkhi & Ahlaki Eksen:** Tıbbi bilginin yokluğundaki eski dönem *mekruh* tartışmalarından modern tıbbın kesin kanıtlarıyla şekillenen *haram* hükmüne uzanan usûl-i fıkıh çizgisi.
+- **Metafizik & Tasavvufi Eksen:** Toprak tabiatlı insanın ateş ve dumanla rezonansa girmesi, ilahi emanet olan **nefesin** (*Nefes-i Rahmânî*) perdelenmesi ve ahir zaman atmosferinde basiretin bulanıklaşması.
 
-Bu depo, tütünün hem bedende hem zihinde hem de manevi ve ekolojik atmosferde oluşturduğu **sis perdesini** belge, veri ve kavramsal çözümlemelerle aralamayı hedefler.
+### Epistemolojik Sınırlar: Dört Bilgi Katmanı
+Bu depo, bilimsel gerçekler ile tarihsel gözlemleri, fıkhi hükümleri ve tasavvufi/felsefi yorumları birbirine karıştırmadan ayrı epistemolojik katmanlarda inceler:
+
+| Bilgi Katmanı | Yöntem ve Kaynak Standardı | Örnek Konular |
+| :--- | :--- | :--- |
+| **1. Ampirik Bilim & Tıp** | Hakemli dergiler (*BMJ, NEJM, Science*), WHO, IARC, CDC | 7.000+ kimyasal, *TP53* mutasyonu, MAO-B, NRT |
+| **2. Tarih & Ekonomi-Ekoloji** | Vakanüvisler, arşiv belgeleri, makroekonomi ve yaşam döngüsü analizleri | 1633 Yangını, Reji kolcuları, 1954 Frank Statement, 4,5T izmarit |
+| **3. Kesin Nass & Fıkıh Usûlü** | Kur'an, sahih Sünnet, *Makâsıdü'ş-Şerîa*, Mecelle kaideleri, fetva kurulları | *Lâ darar*, *hıfzu'n-nefs*, *habâis*, *tebzîr*, haram hükmü |
+| **4. Tasavvuf & Metafizik Okuma** | Klasik irfan metinleri, sembolik kozmoloji, kelam içi mantık | *Anâsır-ı Erbaa*, *Nefes-i Rahmânî*, *Duhân*, *tezyîn* |
 
 ---
 
@@ -63,64 +92,85 @@ Bu depo, tütünün hem bedende hem zihinde hem de manevi ve ekolojik atmosferde
 
 ![Tütünün 500 Yıllık Tarihsel Yolculuğu](assets/images/tarihce-zaman-tuneli.jpg)
 
-Tütün (*Nicotiana tabacum*), 15. yüzyılın sonuna kadar yalnızca Amerika kıtasında bilinen yerel bir bitkiydi. Küresel bir salgına dönüşmesi coğrafi keşifler, sömürge ticareti, makineleşme ve 20. yüzyıl propaganda mühendisliğinin doğrudan sonucudur.
+Tütün (*Nicotiana tabacum* ve *Nicotiana rustica*), 15. yüzyılın sonuna kadar yalnızca Amerika kıtasında bilinen yerel bir bitkiydi. Küresel bir salgına dönüşmesi coğrafi keşifler, sömürge ticareti, makineleşme ve 20. yüzyıl propaganda mühendisliğinin doğrudan sonucudur.
 
 ```mermaid
 flowchart LR
     A["MÖ 1. yy<br/>Mezoamerika Ritüelleri"] --> B["1492<br/>Kolomb & Avrupa'ya Taşınma"]
     B --> C["1560<br/>Jean Nicot & Tıbbi İllüzyon"]
-    C --> D["1600'ler<br/>Osmanlı'ya Giriş & IV. Murad Yasakları"]
-    D --> E["1880<br/>Bonsack Makinesi & Seri Üretim"]
-    E --> F["20–21. yy<br/>Savaşlar, PR Mühendisliği & Yeni Nesil Ürünler"]
+    C --> D["1600'ler<br/>Osmanlı'ya Giriş & IV. Murad"]
+    D --> E["1880–1883<br/>Bonsack Makinesi & Reji"]
+    E --> F["1914–1998<br/>Savaşlar, PR & MSA Uzlaşısı"]
+    F --> G["2003–2026<br/>FCTC, 4207 & Yeni Nesil Dalga"]
 ```
 
 | Dönem | Dönüm Noktası | Kısa Özet |
 | :--- | :--- | :--- |
-| **MÖ 1. Yüzyıl** | Mezoamerika Ritüelleri | Mayalar ve Aztekler tütünü gündelik keyif maddesi olarak değil; şamanik ayinlerde trans ve yara tedavisi için kullandı. |
-| **1492** | Kıtalar Arası Geçiş | Kristof Kolomb'un Amerika'ya ulaşmasıyla tütün yaprakları denizciler aracılığıyla Avrupa limanlarına taşındı. |
-| **1560** | Nikotin Adının Doğuşu | Fransa'nın Portekiz elçisi **Jean Nicot**, tütünü Kraliçe Catherine de' Medici'ye migren ilacı olarak sundu (*Nicotiana* / **Nikotin**). |
-| **1600'ler** | Osmanlı Coğrafyası | İngiliz ve Venedikli tüccarlarla giren tütün, **IV. Murad** döneminde yangınlar ve kahvehane muhalefeti nedeniyle ağır yasaklarla karşılaştı. |
-| **1880** | Endüstriyel Dönüşüm | **James Bonsack**'in dakikada 200 sigara saran makinesi, tütünü pahalı bir lüksten küresel kitle bağımlılığına dönüştürdü. |
-| **1914–1950** | Propaganda ve Savaşlar | Dünya savaşlarında askerlere ücretsiz dağıtım ve Edward Bernays'ın PR kampanyaları tüketimi toplumun tüm katmanlarına yaydı. |
+| **MÖ 1. Yüzyıl** | Mezoamerika Ritüelleri | Mayalar ve Aztekler tütünü gündelik keyif maddesi değil; şamanik trans, yara tedavisi ve barış çubuğu ayinlerinde kullandı. |
+| **1492** | Kıtalar Arası Geçiş | Kristof Kolomb'un Amerika'ya ulaşmasıyla tütün yaprakları denizciler aracılığıyla Avrupa limanlarına taşındı (*Bartolomé de las Casas*). |
+| **1560** | Nikotin Adının Doğuşu | Portekiz elçisi **Jean Nicot**, tütünü Kraliçe Catherine de' Medici'ye migren ilacı olarak sundu; 1828'de izole edilen alkaloide **Nikotin** adı verildi. |
+| **1600–1656** | Osmanlı Coğrafyası | İngiliz ve Venedikli tüccarlarla giren tütün, 1633 Cibali Yangını ve Kadızadeliler baskısıyla **IV. Murad**'ın ağır yasaklarına konu oldu; **Kâtip Çelebi** sert ceza yerine nizam ve tedrici bilinç önerdi. |
+| **1880–1883** | Seri Üretim & Reji | **James Bonsack**'in dakikada 200 sigara saran makinesi kitle bağımlılığını başlattı; Osmanlı'da ise **Tütün Rejisi** ve silahlı "kolcular" dönemi derin toplumsal yaralar açtı. |
+| **1914–1954** | Savaşlar, PR ve Şüphe | Dünya savaşlarında ücretsiz askeri tayın, 1929'da **Edward Bernays**'ın *Torches of Freedom* kampanyası ve 1954 *A Frank Statement* bilimsel gerçeği perdeledi. |
+| **1998–2026** | Tazminat & Yeni Nesil | 1998'de ABD'de 206 milyar dolarlık *Master Settlement Agreement*, 2003'te WHO FCTC ve 2016 sonrası aromalı vape/HTP dalgası yaşandı. |
+
+> *"Göze iğrenç, buruna nefret verici, beyne zararlı, akciğere tehlikeli bir alışkanlık... O kara ve pis dumanı, cehennemin dipsiz çukurundan yükselen korkunç Kara Styx buharına en çok benzeyen şeydir."*
+> — **İngiltere Kralı I. James**, *A Counterblaste to Tobacco* (1604)
+
+> *"Merhum Sultan Murad Han zamanında bu uğurda nice başlar kesildiği halde halkın hevesi kırılmadı; zira insan tabiatı yasaklanana düşkündür. Akıl sahiplerine düşen, zararı nizam ve bilinçle tedricen azaltmaktır."*
+> — **Kâtip Çelebi**, *Mîzânü'l-Hak fî İhtiyâri'l-Ahak* (1656, sadeleştirilmiş aktarım)
+
+> *"Şüphe bizim ürünümüzdür; çünkü halkın zihninde var olan 'gerçekler bütünü' ile rekabet etmenin en iyi yolu budur."*
+> — **Brown & Williamson Tobacco Corp.**, gizli iç yazışma (1969)
 
 > 📖 **Detaylı İncelemeler:**
 > - [Mezoamerika Ritüelleri ve Avrupa'ya Giriş](tarihce/mezoamerika-avrupa.md)
-> - [Osmanlı'da Tütün, Kahvehane Kültürü ve IV. Murad Yasakları](tarihce/osmanli-yasaklari.md)
-> - [Endüstriyel Yayılım, Savaşlar ve Reklam Mühendisliği](tarihce/endustriyel-yayilim.md)
+> - [Osmanlı'da Tütün, Kahvehane Kültürü, IV. Murad ve Reji Kolcuları](tarihce/osmanli-yasaklari.md)
+> - [Endüstriyel Yayılım, 1954 Plaza Zirvesi, PR ve 1998 MSA](tarihce/endustriyel-yayilim.md)
 > - [Kapsamlı Tütün Tarihi Kronolojisi (MÖ 6000 – 2026)](kronoloji.md)
 
 ---
 
-## 🔬 3. Bilimsel ve Biyokimyasal Analiz
+## 🔬 3. Bilimsel, Moleküler ve Nörobiyolojik Analiz
 
 ![Akciğer ve Beyinde Nikotin-Oksijen Dönüşümü](assets/images/biyokimya-nefes-ve-beyin.jpg)
 
-### Dumanın Kimyası
-Yanan bir sigaranın ucunda (yaklaşık 800–900 °C) gerçekleşen piroliz ve yanma reaksiyonları sonucunda **7.000'den fazla kimyasal bileşik** açığa çıkar. Bunların yüzlercesi toksik, en az **70'i** ise Uluslararası Kanser Araştırma Ajansı (IARC) tarafından doğrudan kanserojen olarak sınıflandırılmıştır.
+### Dumanın Kimyası ve Moleküler Mutasyon İmzaları
+Yanan bir sigaranın ucunda (800–900 °C) gerçekleşen piroliz ve pirosentez reaksiyonları sonucunda **7.000'den fazla kimyasal bileşik** açığa çıkar. Bunların yüzlercesi toksik, en az **70'i** ise IARC tarafından doğrudan kanserojen olarak sınıflandırılmıştır:
 
-| Bileşen | Biyolojik Mekanizma | Temel Tahribat |
+| Bileşen / Mekanizma | Biyolojik ve Moleküler Etki | Temel Klinik Tahribat |
 | :--- | :--- | :--- |
-| **Nikotin** | ~10 saniyede kan-beyin bariyerini aşarak α4β2 asetilkolin reseptörlerini uyarır. | Güçlü nörolojik/fiziksel bağımlılık, damar daralması, kalp hızında artış. |
-| **Katran (Zift)** | Solunum yollarındaki silleri felç eder, alveol çeperlerini kaplar. | Kronik bronşit, KOAH, amfizem, akciğer ve gırtlak kanseri. |
-| **Karbonmonoksit (CO)** | Hemoglobine oksijenden ~200–250 kat daha güçlü bağlanır (karboksihemoglobin). | Doku hipoksisi, damar endotel hasarı, kalp krizi ve inme riski. |
-| **Ağır Metaller & Radyoaktif İzotoplar** | Kadmiyum, kurşun, arsenik, Polonyum-210 birikimi. | DNA mutasyonları, böbrek hasarı, sistemik kanser riski. |
+| **Nikotin + Amonyak + Şeker** | Amonyak duman pH'ını yükselterek serbest baz nikotini hızlandırır (~7–10 sn'de beyne ulaşır); şekerler yanınca **asetaldehit** üretir. | $\alpha4\beta2$ reseptör uyarımı, reseptör çoğalması (*upregulation*), damar daralması. |
+| **MAO-B İnhibisyonu** | Dumanındaki beta-karbolinler beyindeki monoamin oksidaz B enzimini **%30–40** baskılar (Fowler, *Nature*, 1996). | Dopamin sinapsta daha uzun kalır; sigara nikotin bandından çok daha bağımlılık yapıcı hale gelir. |
+| **Katran, Benzo[a]piren & TSNA** | Solunum sillerini felç eder; BPDE molekülü DNA'ya bağlanıp ***TP53* geninde** `G→T` mutasyonları oluşturur (yılda ~150 akciğer mutasyonu). | Kronik bronşit, KOAH, amfizem, akciğer, gırtlak ve mesane kanserleri. |
+| **Karbonmonoksit (CO)** | Hemoglobine oksijenden **~200–250 kat** güçlü bağlanarak karboksihemoglobin oluşturur. | Kronik doku hipoksisi, damar endotel hasarı, kalp krizi ve inme. |
+| **Ağır Metaller & Polonyum-210** | Kadmiyum, kurşun, arsenik ve fosfat gübresinden gelen alfa yayıcı $^{210}\text{Po}$ izotopu birikimi. | Yerel bronş radyasyon hasarı, böbrek ve kemik iliği toksisitesi. |
 
-### "Rahatlama" İllüzyonu ve Yoksunluk Döngüsü
-Tıbbi literatürde sigara içmenin kanıtlanmış **hiçbir faydası yoktur**. Kullanıcının hissettiği "stres azalması" veya "odaklanma artışı", sigaranın iyileştirici etkisinden değil; bir önceki sigaranın beyinde oluşturduğu **nikotin yoksunluğu krizini geçici olarak bastırmasından** kaynaklanır.
+### "Rahatlama" İllüzyonu, İnsula Korteksi ve İyileşme Kapasitesi
+Tıbbi literatürde sigara içmenin kanıtlanmış **hiçbir faydası yoktur**. Kullanıcının hissettiği "stres azalması", sigaranın iyileştirici etkisinden değil; bir önceki sigaranın beyinde oluşturduğu **nikotin yoksunluğu krizini geçici olarak bastırmasından** kaynaklanır. Öte yandan insan bedeni olağanüstü bir nöroplastisiteye sahiptir: son sigaradan **20 dakika** sonra nabız düşmeye başlar, **72 saatte** serbest nikotin atılır, **4–12 haftada** fazla reseptörler normale döner ve **1 yılda** kalp hastalığı riski yarıya iner.
 
 ```mermaid
 flowchart TD
-    A["Sigara İçimi"] --> B["10 sn içinde Beyinde<br/>Yapay Dopamin Artışı"]
+    A["Sigara İçimi"] --> B["7–10 sn içinde Beyinde<br/>Dopamin & MAO-B Etkisi"]
     B --> C["Geçici 'Rahatlama'<br/>İllüzyonu"]
-    C --> D["30-60 dk sonra Nikotin Düşüşü<br/>& Yoksunluk Huzursuzluğu"]
-    D --> E["Stres / Gerginlik Hissi"]
+    C --> D["30–60 dk sonra Nikotin Düşüşü<br/>& CRF Stres Huzursuzluğu"]
+    D --> E["Gerginlik / Odak Kaybı"]
     E --> A
 ```
 
+> *"Sıhhatin korunmasında en birinci şart, solunan havanın temizliği ve dengesidir. Zira kalbe ve ruha en hızlı ulaşan unsur havadır; hava bozulduğunda bedenin mizacı da bozulur."*
+> — **İbn Sînâ**, *el-Kânûn fi't-Tıb*
+
+> *"Tütün, kullanım talimatına birebir uyulduğunda dahi kullanıcılarının yarısını öldüren yegâne yasal tüketim ürünüdür."*
+> — **Dünya Sağlık Örgütü (WHO)**, *Tobacco Fact Sheet*
+
+> *"Günde bir paket sigara içmek, sigara dumanına doğrudan maruz kalan dokularda her yıl yüzlerce somatik DNA mutasyonu biriktirir; yalnızca akciğer hücrelerinde yılda ortalama 150 kalıcı mutasyon ortaya çıkar."*
+> — **Ludmil B. Alexandrov ve ark.**, *Science* (2016)
+
 > 📖 **Detaylı İncelemeler:**
-> - [Dumanın Kimyasal Analizi ve Toksikoloji](biyokimya/duman-analizi.md)
-> - [Nikotin Reseptörleri, Dopamin Döngüsü ve Yoksunluk İllüzyonu](biyokimya/dopamin-dongusu.md)
-> - [Bilimsel Bırakma Rehberi ve İyileşme Takvimi](biyokimya/birakma-rehberi.md)
+> - [Dumanın Kimyasal Analizi, DNA Mutasyonları ve Katkı Kimyası](biyokimya/duman-analizi.md)
+> - [Nikotin Reseptörleri, MAO-B İnhibisyonu, İnsula ve Dopamin Döngüsü](biyokimya/dopamin-dongusu.md)
+> - [Bilimsel Bırakma Rehberi, 5D Protokolü ve İyileşme Takvimi](biyokimya/birakma-rehberi.md)
 
 ---
 
@@ -130,13 +180,28 @@ flowchart TD
 
 Tütün yalnızca bireysel bir sağlık krizi değil; devasa bir **küresel maliyet**, **ekolojik yıkım** ve **yeni nesil ürün dönüşümü** meselesidir:
 
-- **Ekonomik Fatura:** WHO verilerine göre tütünün küresel ekonomiye yıllık maliyeti **1,4 trilyon ABD dolarını** (küresel GSYH'nin ~%1,8'i) aşmaktadır. Bireysel düzeyde günde 1 paket sigara içmek, 20–30 yıl içinde doğrudan ve fırsat maliyeti açısından servet düzeyinde kaynak erimesine yol açar.
-- **Gezegenin Zehirlenmesi:** Her yıl **600 milyon ağaç** tütün tarımı ve yaprak kurutma için kesilmekte, **22 milyar ton su** tüketilmekte ve çevreye atılan **4,5 trilyon plastik (selüloz asetat) izmarit** deniz ve kıyı atıklarında 1. sırayı almaktadır.
-- **Yeni Nesil Tuzaklar:** E-sigara (vape) buharı su buharı değil, ağır metal ve aldehit içeren bir **aerosol**dür. Isıtılmış tütün (HTP) kısmi piroliz üretir; tek bir nargile seansı ise ~100 sigara hacminde duman ve yüksek karbonmonoksit yükü taşır.
+- **Makro ve Mikro Ekonomik Fatura:** WHO verilerine göre tütünün küresel ekonomiye yıllık maliyeti **1,4 trilyon ABD dolarını** (doğrudan sağlık giderleri + erken ölüm kaynaklı üretkenlik kaybı) aşmaktadır. Tütün vergisi gelirleri bu faturayı karşılamaz; dar gelirli hanelerde ise temel gıda ve eğitim bütçesini daraltan **dışlama etkisi (*crowding-out*)** yaratır.
+- **Gezegenin Zehirlenmesi:** WHO *Tobacco: Poisoning Our Planet* (2022) raporuna göre her yıl **600 milyon ağaç** tarım ve yaprak kurutma için kesilmekte, **22 milyar ton su** tüketilmekte, **84 milyon ton $\text{CO}_2\text{e}$** salınmakta ve çevreye atılan **4,5 trilyon plastik (selüloz asetat) izmarit** denizlerde 1. sıradaki çöpü oluşturmaktadır. Tarım işçileri ve çocuklar ise yaş yapraklardan deri yoluyla emilen nikotin nedeniyle **Yeşil Tütün Hastalığı (GTS)** ile yüzleşmektedir.
+
+### Geleneksel Sigara vs. Yeni Nesil Ürünler Karşılaştırması
+
+| Ürün | Mekanizma / Isı | Yaygın Yanılgı | Bilimsel Gerçek |
+| :--- | :--- | :--- | :--- |
+| **Klasik / Sarma Sigara** | 800–900 °C piroliz | "Katkısız veya light daha az zararlıdır." | Telafi edici içim ve bitkisel yanma sonucu benzer kanserojen yükü. |
+| **E-Sigara (Vape)** | 150–300 °C aerosol | "Çıkan şey sadece zararsız su buharıdır." | Propilen glikol, formaldehit, akrolein, nikel/kurşun partikülleri, EVALI riski. |
+| **Isıtılmış Tütün (HTP)** | 300–350 °C kısmi piroliz | "Yanma olmadığı için zararsızdır." | TSNA ve aldehit içerir; bağımsız uzun dönem zarar azalması kanıtlanmamıştır. |
+| **Nargile** | Kömür + su haznesi | "Su haznesi dumanı süzer ve temizler." | Su yalnızca soğutur; 1 seans ≈ **100 sigara hacminde** duman ve çok yüksek CO yükü. |
+| **Nikotin Keseleri** | Mukoza emilimi | "Dumansız olduğu için tamamen masumdur." | Yüksek doz nikotin bağımlılığı, diş eti çekilmesi ve damar sertliği riski. |
+
+> *"Tütün kullanımının yol açtığı ekonomik yük, endüstrinin ödediği toplam vergi gelirlerini katbekat aşmaktadır. Tütünle mücadele yalnızca bir sağlık politikası değil, aynı zamanda akılcı bir iktisadi kalkınma stratejisidir."*
+> — **WHO & U.S. National Cancer Institute**, *Monograph 21*
+
+> *"Tütün yalnızca insan sağlığını değil, üzerinde yaşadığımız gezegenin tüm ekosistemini zehirlemektedir. Her yıl milyonlarca hektar orman yok edilirken, trilyonlarca zehirli izmarit toprağa ve denizlere karışmaktadır."*
+> — **Dünya Sağlık Örgütü (WHO)**, *Tobacco: Poisoning Our Planet* (2022)
 
 > 📖 **Detaylı İncelemeler:**
 > - [Tütün Ekonomisi, Küresel Sağlık Faturası ve Bireysel İsraf](ekonomi-ve-ekoloji/ekonomik-maliyet.md)
-> - [Ekolojik Tahribat: İzmarit Kirliliği ve Ormansızlaşma](ekonomi-ve-ekoloji/ekolojik-tahribat.md)
+> - [Ekolojik Tahribat: İzmarit Kirliliği, Ormansızlaşma ve GTS](ekonomi-ve-ekoloji/ekolojik-tahribat.md)
 > - [Yeni Nesil Nikotin Tuzağı: E-Sigara, HTP, Nargile ve Nikotin Keseleri](ekonomi-ve-ekoloji/yeni-nesil-urunler.md)
 
 ---
@@ -145,25 +210,37 @@ Tütün yalnızca bireysel bir sağlık krizi değil; devasa bir **küresel mali
 
 Bağımlılığın sürmesi yalnızca reseptörlerden değil; zihnin ürettiği **bilişsel çarpıtmalardan** ve kültürel kodlamalardan beslenir:
 
-- **Bilişsel Çelişki ve Alışkanlık Döngüsü:** İçici, zararı bildiği halde devam etmek için *"stres azaltıyor", "tek sigaradan bir şey olmaz"* gibi savunmalar üretir. Dürtü sörfü (*urge surfing*) ve 5D protokolü bu döngüyü kırmak için kullanılır.
-- **Sinema ve Genç Beyin:** Yetişkin sigara kullanıcılarının büyük çoğunluğu prefrontal korteksin henüz olgunlaşmadığı 18 yaş öncesinde başlar. Sinema ve dijital vitrinler yıllarca bu başlangıcı "özgürlük/karizma" olarak kodlamıştır.
-- **Küresel Mücadele:** **WHO FCTC**, **MPOWER** stratejisi ve Türkiye'deki **4207 sayılı Kanun** (2008–2009 dumansız hava sahası, 2019 düz paket) toplumsal normu kökten dönüştürmüştür.
+- **Bilişsel Çelişki ve Alışkanlık Döngüsü:** İçici, zararı bildiği halde devam etmek için 7 klasik rasyonalizasyona sığınır (*"stres azaltıyor", "tek sigaradan bir şey olmaz", "dedem 90 yıl yaşadı"*). **Prochaska & DiClemente'nin 5 Evresi**, **dürtü sörfü (*urge surfing*)** ve **Fagerström Bağımlılık Testi (FTND)** kişinin nerede durduğunu nesnel biçimde görmesini sağlar.
+- **Sinema ve Ergen Beyni:** İnsan beyninde dürtü kontrolünden sorumlu prefrontal korteks **~25 yaşına kadar** gelişir; yetişkin içicilerin %85–90'ı ilk nefesini 18 yaşından önce alır. Sinema ve aromalı dijital pazarlama yıllarca bu kırılgan eşiği hedeflemiştir.
+- **Küresel Mücadele ve Sosyal Ağ Etkisi:** **WHO FCTC**, **MPOWER** stratejisi ve Türkiye'deki **4207 sayılı Kanun** (2008–2009 dumansız hava sahası, 2019 düz paket) toplumsal normu kökten değiştirmiştir. Üstelik bir kişinin bırakması, eşinin bırakma olasılığını **%67**, yakın arkadaşınınkini **%36** artırmaktadır (*NEJM*, 2008).
+
+> *"Merak, bilimin olduğu kadar alışkanlığın da anahtarıdır. Dürtüye direnmek ya da ona teslim olmak yerine, bedende o an gerçekte ne hissettiğinizi yargılamadan gözlemlediğinizde, zihnin otomatik döngüsü çözülmeye başlar."*
+> — **Dr. Judson Brewer**, *The Craving Mind*
+
+> *"Uyaran ile tepki arasında bir boşluk vardır. O boşlukta kendi tepkimizi seçme gücümüz yatar. Büyümemiz ve özgürlüğümüz işte o seçimin içindedir."*
+> — **Viktor E. Frankl**
 
 > 📖 **Detaylı İncelemeler:**
-> - [Bağımlılık Psikolojisi, Bilişsel Çarpıtmalar ve Fagerström Testi](psikoloji-ve-sosyoloji/bagimlilik-psikolojisi.md)
+> - [Bağımlılık Psikolojisi, Değişimin 5 Evresi ve Fagerström Testi](psikoloji-ve-sosyoloji/bagimlilik-psikolojisi.md)
 > - [Sinema, Sosyal Bulaşma, Gençlik ve Küresel Tütün Kontrolü](psikoloji-ve-sosyoloji/kultur-sinema-ve-genclik.md)
 
 ---
 
 ## 🕌 6. İslami ve Fıkhi Perspektif
 
-Tütün, Asr-ı Saadet'ten yaklaşık on asır sonra Eski Dünya'ya ulaştığı için Kur'an ve Sünnet'te ismiyle geçmez. İslam hukukçuları hükmü **kıyas**, **makâsıdü'ş-şerîa** (canın ve malın korunması) ve **zararın izâlesi** ilkeleriyle belirlemiştir:
+Tütün, Asr-ı Saadet'ten yaklaşık on asır sonra Eski Dünya'ya ulaştığı için Kur'an ve Sünnet'te ismiyle geçmez. İslam hukukçuları hükmü **"El-hükmü ale'ş-şey'i fer'un an tasavvurihî"** (*hüküm, şeyin mahiyetini doğru bilmeye bağlıdır*) ilkesi gereği **kıyas**, **makâsıdü'ş-şerîa** ve **Mecelle kaideleriyle** belirlemiştir:
 
-1. **Tarihsel Dönem (17.–19. Yüzyıl — Tartışma ve *Tahrimen Mekruh*):** Tütünün kanserojen ve ölümcül etkilerinin tıbben henüz ispatlanmadığı ilk dönemde alimlerin bir kısmı *mubah*, önemli bir kısmı ise kötü koku (soğan-sarımsak kıyası) ve israf gerekçesiyle **tahrimen mekruh** (harama yakın mekruh) hükmünü vermiştir.
-2. **Çağdaş İslam Hukuku (20.–21. Yüzyıl — *Haram* İcmâına Yakın Görüş):** Tütünün kansere, kronik organ yetmezliğine ve erken ölüme doğrudan yol açtığının kesin tıbbi verilerle kanıtlanması üzerine Diyanet İşleri Başkanlığı Din İşleri Yüksek Kurulu, Ezher Fetva Kurulu ve İslam Fıkıh Akademisi dahil çağdaş alimlerin büyük çoğunluğu sigaranın **haram** olduğu hükmünde birleşmiştir.
-   - **Temel Dayanaklar:** *"Kendi ellerinizle kendinizi tehlikeye atmayın."* (Bakara, 2/195), *"Kendinizi öldürmeyin..."* (Nisâ, 4/29), *"Pis/zararlı şeyleri haram kılar."* (A'râf, 7/157) ve *"Zarar vermek de zarara zararla karşılık vermek de yoktur (Lâ darara ve lâ dırâr)."* hadisi.
+1. **Tarihsel Dönem (17.–19. Yüzyıl — Tartışma ve *Tahrimen Mekruh*):** Tütünün kanserojen ve ölümcül etkilerinin tıbben henüz ispatlanmadığı ilk dönemde alimlerin bir kısmı *istishâb* (eşyada asıl olan ibahadır) kaidesiyle *mubah*, önemli bir kısmı ise kötü koku (soğan-sarımsak kıyası) ve israf gerekçesiyle **tahrimen mekruh** hükmünü vermiştir. Ancak İbn Âbidîn dahi *"kişiye zararı sabit olursa haram olur"* şartını koymuştur.
+2. **Çağdaş İslam Hukuku (20.–21. Yüzyıl — *Haram* Görüşünde Birleşme):** Tütünün kansere, kronik organ yetmezliğine ve erken ölüme doğrudan yol açtığının kesin tıbbi verilerle kanıtlanması üzerine **Diyanet İşleri Başkanlığı Din İşleri Yüksek Kurulu**, **Ezher Fetva Kurulu**, **İslam Fıkıh Akademisi** ve dört mezhebin çağdaş fakihleri **haram** hükmünde birleşmiştir.
+   - **Beş Temel Şer'î Dayanak:** Canın korunması (*Bakara 2/195*, *Nisâ 4/29*), *Lâ darar ve lâ dırâr* (pasif içicilikte kul hakkı), *habâis* kapsamı (*A'râf 7/157*), malın korunması ve *tebzîr* yasağı (*İsrâ 17/27*), emanet ve oruç/ibadet adabı.
 
-> 📖 **Detaylı İnceleme:** [Tarihi ve Çağdaş Fıkıh Fetvaları](maneviyat/fikih-ve-fetvalar.md)
+> *"Şeriatın bütün hükümleri kulların dünya ve ahiret maslahatlarını (can, akıl, din, nesil ve malın korunmasını) temin etmek ve zararları defetmek üzere vaz' edilmiştir."*
+> — **İmam Şâtıbî**, *el-Muvâfakât*
+
+> *"Zarar izâle olunur. Kötülüklerin defedilmesi, menfaatlerin celbedilmesinden önceliklidir (Def'-i mefâsid celb-i menâfiden evlâdır)."*
+> — **Mecelle-i Ahkâm-ı Adliyye**, Madde 20 & 30
+
+> 📖 **Detaylı İnceleme:** [Tarihi Mezhep Yaklaşımları ve Çağdaş Fıkıh Fetvaları](maneviyat/fikih-ve-fetvalar.md)
 
 ---
 
@@ -171,9 +248,15 @@ Tütün, Asr-ı Saadet'ten yaklaşık on asır sonra Eski Dünya'ya ulaştığı
 
 Havas literatürü, rukye tecrübeleri ve halk irfanında *"cinlerin sigara dumanını sevdiği ve sigara içen kişilere daha kolay yaklaştığı"* yönünde yaygın bir anlatı vardır. Bu konuda doğrudan *"sigara içene kesin cin musallat olur"* şeklinde sahih bir ayet veya hadis **bulunmamakla birlikte**, meselenin İslam kelamı ve tasavvuf içi mantığı şu temellere dayanır:
 
-- **Yaratılış Maddesi ve Rezonans:** Kur'an'da cinlerin *"dumansız ateşten" (nâr-ı semûm / mâricin min nâr)* yaratıldığı bildirilir (Hicr, 15/27; Rahmân, 55/15). Ateş ve duman unsuru, bu varlıkların tabiatıyla sembolik ve manevi bir yakınlık gösterir.
-- **Güzel Koku ve Manevi Koruma:** İslami kaynaklarda rahmet meleklerinin temizlik ve güzel kokulardan hoşlanıp ağır/pis kokulardan uzaklaştığı; buna karşılık habis (kötü niyetli) varlıkların pis koku, duman ve necaset ortamlarını tercih ettiği belirtilir.
-- **Bilgi Sınırı ve Araçsallaştırma ("Neden Daha Önce Öğretmediler?"):** İslam kelamına göre cinler gaybı ve tüm yeryüzü coğrafyasını mutlak biçimde bilen varlıklar değildir. Amerika kıtası keşfedilene kadar Eski Dünya'daki varlıkların da tütünden haberi yoktu. Ayrıca habis tesirlerin çalışma prensibi insanlığa yeni bitki keşfettirmek değil; insanın kendi elleriyle bulduğu zararlı alışkanlıkları **irade kırılması ve bağımlılık** üzerinden bir zaaf kapısı olarak araçsallaştırmaktır.
+- **Yaratılış Maddesi ve Rezonans:** Kur'an'da cinlerin *"dumansız/yakıcı ateşten" (nâr-ı semûm / mâricin min nâr)* yaratıldığı bildirilir (Hicr, 15/27; Rahmân, 55/15).
+- **Güzel Koku ve Manevi Koruma:** Sahih hadislere göre rahmet melekleri temizlik ve güzel kokudan hoşlanıp ağır/pis kokulardan rahatsız olurlar (*Buhârî, Ezân, 160; Müslim, Mesâcid, 74*). Ağır katran kokusu ve duman, manevi atmosferi ağırlaştırır.
+- **Bilgi Sınırı ve Araçsallaştırma ("1492'den Önce Neden Öğretmediler?"):** İslam kelamına göre cinler gaybı ve tüm yeryüzü coğrafyasını mutlak bilen varlıklar değildir (*Sebe', 34/14*). 1492'den önce Eski Dünya'daki varlıkların da tütünden haberi yoktu. Şeytani tesirlerin çalışma prensibi yeni bitki icat etmek değil; insanın kendi elleriyle bulduğu bağımlılıkları **irade kırılması ve *tezyîn* (kötüyü süslü gösterme)** üzerinden bir zaaf kapısı olarak araçsallaştırmaktır.
+
+> *"Kalp bir kale gibidir; şeytan ise bu kaleye girmek isteyen bir düşmandır. Düşman, ancak senin nefsinde açık bıraktığın kapılardan —şehvet, öfke, acelecilik ve nefsin esaretinden— içeri sızabilir."*
+> — **İmam Gazâlî**, *İhyâü Ulûmi'd-Dîn*
+
+> *"Zaten benim sizin üzerinizde hiçbir zorlayıcı gücüm yoktu; ben sadece sizi çağırdım, siz de bana hemen icabet ettiniz. O halde beni kınamayın, kendinizi kınayın!"*
+> — **Kur'an-ı Kerim**, İbrâhîm Suresi, 14/22
 
 > 📖 **Detaylı İnceleme:** [Cinler, Koku, İrade ve Bilgi Sınırı Analizi](maneviyat/cinler-koku-ve-irade.md)
 
@@ -185,20 +268,63 @@ Havas literatürü, rukye tecrübeleri ve halk irfanında *"cinlerin sigara duma
 
 Tütünün ve dumanın tam olarak insanlık tarihinin son evresinde (sanayi çağı / ahir zaman atmosferinde) küreselleşmesi, varlık felsefesi ve tasavvufi kozmoloji açısından dört temel katmanda okunabilir:
 
-1. **Elementler Ontolojisi (Topraktan Ateşe Kayış):** Klasik kozmolojide (*Anâsır-ı Erbaa*) insan **toprak ve su** merkezlidir; sükûneti ve köklenmeyi temsil eder. Şeytani tabiat ise **ateş ve dumandır**. İnsanın kendi rızasıyla ateş yakıp ciğerlerine duman çekmesi, toprak tabiatlı varlığın ateş tabiatıyla rezonansa girmesi; yani büyük kıyametten önce kendi bedeninde mikro bir yangın provası yapmasıdır.
-2. **Nefesin Perdelenmesi (*Nefes-i Rahmânî*):** Tasavvufta nefes sıradan bir biyolojik refleks değil, *"Ona kendi ruhumdan üfledim"* (Hicr, 15/29) sırrınca doğrudan **Ruh** ile kurulan hayat bağıdır. Temiz hava yerine zehirli dumanın solunması, bu kanala çekilen bir **sis perdesidir**.
-3. **Duman (*Duhân*) ve Serap Çağı:** Duman şekilsizdir, tutulamaz ve biriktirilemez. Milyarlarca insanın somut nimetini (parasını, zamanını ve sağlığını) yakıp havaya üflemesi, modern nihilizmin ve hakikat yerine serabın peşinden koşma halinin gündelik bir ritüele dönüşmüş biçimidir.
+1. **Elementler Ontolojisi (Topraktan Ateşe Kayış):** Klasik kozmolojide (*Anâsır-ı Erbaa*) insan **toprak ve su** merkezlidir; sükûneti ve köklenmeyi temsil eder. Şeytani tabiat ise **ateş ve dumandır**. İnsanın kendi rızasıyla ateş yakıp ciğerlerine duman çekmesi, toprak tabiatlı varlığın kendi özüne yabancılaşıp ateş tabiatıyla rezonansa girmesi; büyük kıyametten önce kendi bedeninde mikro bir yangın provası yapmasıdır.
+2. **Nefesin Perdelenmesi (*Nefes-i Rahmânî*):** Tasavvufta nefes sıradan bir biyolojik refleks değil, *"Ona kendi ruhumdan üfledim"* (Hicr, 15/29) sırrınca doğrudan **Ruh** ile kurulan hayat bağıdır. Tasavvuf terbiyesindeki ***hûş der-dem*** (her nefeste uyanıklık) disiplinine karşı, temiz hava yerine zehirli dumanın solunması bu ilahi kanala çekilen bir **sis perdesidir**.
+3. **Duman (*Duhân*) ve Serap Çağı:** Duman şekilsizdir, tutulamaz ve biriktirilemez. Milyarlarca insanın somut nimetini (parasını, ömrünü ve sağlığını) yakıp havaya üflemesi, modern nihilizmin ve hakikat yerine serabın peşinden koşma halinin gündelik bir ritüele dönüşmüş biçimidir.
 4. **Kolektif Atmosfer ve Basiret Perdelenmesi:** Tasavvufta duman *"basiretin kapanması"* anlamına gelir. Küresel ölçekte her gün milyarlarca sigaranın yakılması, yalnızca fiziksel havayı değil, çağın manevi ve psikolojik atmosferini de ağırlaştıran bir sis üretir.
+
+> *"Alem, Rahmân'ın nefesiyle (Nefes-i Rahmânî) varlık bulur ve her an o nefesle hayatla tazelenir. Nefes, ruhun bedendeki en latif tezahürüdür."*
+> — **Muhyiddîn İbnü'l-Arabî**, *el-Fütûhâtü'l-Mekkiyye* / *Fusûsu'l-Hikem*
+
+> *"Nefis bir ejderhadır; başta küçük bir yılan gibi görünür, onu küçük görüp besledikçe büyür ve sonunda sahibini yutar."*
+> — **Mevlânâ Celâleddîn-i Rûmî**, *Mesnevî-i Ma'nevî*
 
 > 📖 **Detaylı İnceleme:** [Metafizik Okuma: Elementler, Nefes-i Rahmânî ve Ahir Zaman](maneviyat/metafizik-okuma.md)
 
 ---
 
-## 🛠️ 9. Etkileşimli Web Uygulaması ve Uygulama Araçları
+## 🔓 9. Disiplinlerarası Sentez: Sis Perdesini Aralamak İçin 5 Katmanlı Çıkış
+
+Depodaki tüm incelemeler tek bir pratik sonuca ulaşır: Sigara bırakma süreci yalnızca "dişini sıkmak" değil, beş katmanda eşzamanlı bir **özgürleşme operasyonudur**:
+
+```mermaid
+flowchart LR
+    A["1. Biyolojik Katman<br/>72 Saat Nikotin Temizliği<br/>& Gerekirse NRT/Hekim"] --> B["2. Psikolojik Katman<br/>5D Protokolü, 4-4-6 Nefes<br/>& Dürtü Sörfü"]
+    B --> C["3. Sosyal Katman<br/>Tetikleyici Temizliği &<br/>ALO 171 / Yakın Destek"]
+    C --> D["4. İktisadi & Ekolojik Katman<br/>Kazanılan Bütçeyi Somut<br/>Hedefe Yönlendirme"]
+    D --> E["5. Manevi Katman<br/>Emanet Bilinci, Temiz Nefes<br/>& Şükür"]
+```
+
+| Çıkış Katmanı | Somut Eylem | Depodaki İlgili Rehber |
+| :--- | :--- | :--- |
+| **Biyolojik** | Fagerström testini çöz; skor ≥ 6 ise hekim kontrolünde NRT veya farmakolojik destek değerlendir. | [Bırakma Rehberi](biyokimya/birakma-rehberi.md) |
+| **Psikolojik** | 3–5 dakikalık kriz dalgasında 5D protokolünü ve 4-4-6 nefes egzersizini uygula; bahaneleri tanı. | [Bağımlılık Psikolojisi](psikoloji-ve-sosyoloji/bagimlilik-psikolojisi.md) |
+| **Sosyal & Pratik** | İlk 21 günü kayıt altına al; rutin tetikleyicileri değiştir, **ALO 171** hattından takip al. | [21 Günlük Günlük Şablonu](birakma-gunlugu-sablonu.md) |
+| **Ekonomik** | Yakılmayan paketlerin parasını ayrı bir birikim hesabına aktar ve somut hedef belirle. | [Ekonomik Maliyet](ekonomi-ve-ekoloji/ekonomik-maliyet.md) |
+| **Manevi** | Bedenin ve nefesin emanet olduğu bilinciyle temiz ortamlara ve dua/tefekküre yönel. | [Fıkıh ve Fetvalar](maneviyat/fikih-ve-fetvalar.md) |
+
+---
+
+## 🖋️ 10. Seçme Alıntılar Vitrini
+
+Tüm disiplinlerden **55+ kaynaklı söz ve metin** için [Seçme Alıntılar Antolojisi (alintilar.md)](alintilar.md) dosyasına göz atabilirsiniz:
+
+- **Vakanüvis:** *"Merhum Sultan Murad Han zamanında nice başlar kesildiği halde halkın hevesi kırılmadı; akıl sahiplerine düşen, zararı nizam ve bilinçle tedricen azaltmaktır."* — **Kâtip Çelebi** (1656)
+- **Endüstri İtirafı:** *"Şüphe bizim ürünümüzdür; çünkü halkın zihninde var olan 'gerçekler bütünü' ile rekabet etmenin en iyi yolu budur."* — **Brown & Williamson** (1969)
+- **Klasik Tıp:** *"Sıhhatin korunmasında en birinci şart, solunan havanın temizliği ve dengesidir."* — **İbn Sînâ**
+- **Modern Tıp:** *"Tütün dumanına maruziyetin güvenli bir düzeyi yoktur."* — **U.S. Surgeon General** (2010)
+- **Nörobilim:** *"Sigara sizin içinizdeki bir boşluğu doldurmaz; o boşluğu bizzat kendisi yaratır."* — **Allen Carr**
+- **Ekoloji:** *"Tütün yalnızca insan sağlığını değil, üzerinde yaşadığımız gezegenin tüm ekosistemini zehirlemektedir."* — **WHO** (2022)
+- **Nebevi İlke:** *"Şüphesiz ki bedenin senin üzerinde hakkı vardır."* — **Hz. Muhammed (s.a.v.)** (Buhârî, *Savm*, 51)
+- **Hikmet:** *"Ne belâdır ki kokuşmuş bir dumanı zevk sanıp akçeni ateşe verir, temiz nefesini ve vaktini havaya savurursun."* — **Yûsuf Nâbî**
+
+---
+
+## 🛠️ 11. Etkileşimli Web Uygulaması ve Uygulama Araçları
 
 Depo, okumaların yanında doğrudan karar ve bırakma sürecine destek olmak için sıfır bağımlılıklı bir web arayüzü ([docs/index.html](docs/index.html)) içerir:
 
-1. **💰 Maliyet, Sağlık ve Ekoloji Hesaplayıcı:** Günlük tüketim ve paket fiyatıyla 1–20 yıllık maddi kayıp, bileşik birikim, katran ve izmarit/su/ağaç ayak izi simülasyonu.
+1. **💰 Maliyet, Sağlık ve Ekoloji Hesaplayıcı:** Günlük tüketim ve paket fiyatıyla 1–20 yıllık maddi kayıp, bileşik birikim, tahmini ömür etkisi, katran ve izmarit/su/ağaç ayak izi simülasyonu.
 2. **🧪 Fagerström Bağımlılık Testi (FTND):** 6 soruluk anlık bağımlılık düzeyi ve klinik destek yönlendirmesi.
 3. **🌬️ 5D Kriz Söndürücü & 4-4-6 Nefes Egzersizi:** Canlı animasyonlu nefes rehberi ve 3 dakikalık istek dalgası sayacı.
 4. **⏱️ Etkileşimli İyileşme Takvimi:** 20 dakikadan 15 yıla kadar biyolojik yenilenme durakları.
@@ -208,12 +334,12 @@ Depo, okumaların yanında doğrudan karar ve bırakma sürecine destek olmak i�
 
 ---
 
-## 📁 10. Depo Mimarisi ve İnceleme Rehberi
+## 📁 12. Depo Mimarisi ve İnceleme Rehberi
 
 ```text
 sis-perdesi/
-├── README.md                          # Ana sentez metni ve genel bakış
-├── alintilar.md                       # Tarih, bilim, ekonomi, psikoloji, fıkıh ve hikmet antolojisi
+├── README.md                          # Ana monografi ve sentez metni
+├── alintilar.md                       # 8 bölüm, 55+ kaynaklı seçme alıntılar antolojisi
 ├── kronoloji.md                       # MÖ 6000'den 2026'ya tütün tarihi zaman çizelgesi
 ├── sozluk.md                          # Çok disiplinli kavramlar sözlüğü
 ├── sss.md                             # Sıkça sorulan sorular ve yaygın mitler
@@ -240,28 +366,28 @@ sis-perdesi/
 │   └── validate_repo.py               # Depo bütünlüğü, UTF-8 ve Markdown link denetleyicisi
 ├── tarihce/
 │   ├── mezoamerika-avrupa.md          # Kolomb öncesi ritüeller, Nicot ve Avrupa'ya giriş
-│   ├── osmanli-yasaklari.md           # IV. Murad fermanları, kahvehaneler ve Kâtip Çelebi
-│   └── endustriyel-yayilim.md         # Bonsack makinesi, savaşlar, PR ve modern dönüşüm
+│   ├── osmanli-yasaklari.md           # IV. Murad, Kadızadeliler, Kâtip Çelebi ve Reji kolcuları
+│   └── endustriyel-yayilim.md         # Bonsack, 1954 Plaza zirvesi, Bernays ve 1998 MSA
 ├── biyokimya/
-│   ├── duman-analizi.md               # 7.000+ kimyasal bileşen, toksikoloji ve organ hasarı
-│   ├── dopamin-dongusu.md             # Nikotin reseptörleri, tolerans ve yoksunluk illüzyonu
+│   ├── duman-analizi.md               # 7.000+ bileşen, TP53 mutasyonları ve katkı kimyası
+│   ├── dopamin-dongusu.md             # α4β2 reseptörleri, MAO-B, insula ve allostaz
 │   └── birakma-rehberi.md             # İyileşme takvimi, 5D protokolü ve kanıta dayalı yöntemler
 ├── ekonomi-ve-ekoloji/
-│   ├── ekonomik-maliyet.md            # Küresel 1,4 trilyon USD yük ve bireysel fırsat maliyeti
+│   ├── ekonomik-maliyet.md            # Küresel 1,4 trilyon USD yük, epidemiyoloji ve fırsat maliyeti
 │   ├── ekolojik-tahribat.md           # 600M ağaç, 4,5T plastik izmarit, su ve GTS analizi
 │   └── yeni-nesil-urunler.md          # E-sigara (vape), HTP, nargile ve nikotin keseleri
 ├── psikoloji-ve-sosyoloji/
-│   ├── bagimlilik-psikolojisi.md      # Bilişsel çelişki, alışkanlık döngüsü ve Fagerström testi
+│   ├── bagimlilik-psikolojisi.md      # Bilişsel çelişki, Prochaska 5 evre ve Fagerström testi
 │   └── kultur-sinema-ve-genclik.md    # Sinema, ergen beyni, WHO FCTC/MPOWER ve 4207 sayılı Kanun
 └── maneviyat/
-    ├── fikih-ve-fetvalar.md           # Tarihi mezhep yaklaşımları ve çağdaş fetva kurulları
+    ├── fikih-ve-fetvalar.md           # Dört mezhep matrisi, usûl-i fıkıh ve çağdaş fetva kurulları
     ├── cinler-koku-ve-irade.md        # Kelami sınırlar, koku/melek dengesi ve zaaf kapısı
     └── metafizik-okuma.md             # Anâsır-ı Erbaa, Nefes-i Rahmânî ve ahir zaman sembolizmi
 ```
 
 ---
 
-## 🤝 11. Kaynakça, Katkı ve Lisans
+## 🤝 13. Kaynakça, Katkı ve Lisans
 
 - **Referans Dosyaları:** [alintilar.md](alintilar.md) · [kronoloji.md](kronoloji.md) · [sozluk.md](sozluk.md) · [sss.md](sss.md) · [birakma-gunlugu-sablonu.md](birakma-gunlugu-sablonu.md) · [kaynakca.md](kaynakca.md)
 - **Katkıda Bulunma:** Tarihsel belgeler, hakemli tıbbi veriler, fıkhi metin referansları veya kavramsal düzeltmeler için [CONTRIBUTING.md](CONTRIBUTING.md) rehberini inceleyip Pull Request gönderebilir ya da Issue açabilirsiniz. Katkı öncesi `python scripts/validate_repo.py` ve `node --check docs/app.js` kontrollerini çalıştırabilirsiniz.

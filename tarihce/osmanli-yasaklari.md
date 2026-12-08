@@ -59,8 +59,20 @@ Osmanlı'nın büyük âlimi **Kâtip Çelebi**, 1656 yılında tamamladığı �
 17. yüzyılın ikinci yarısında (IV. Mehmed dönemi ve sonrası) yasaklar gevşedi; Şeyhülislam Bahâyî Efendi'nin 1650'lerdeki fetvasıyla yasak fiilen kalktı ve tütün vergilendirilen bir tarım ürününe dönüştü:
 
 - **1881 Muharrem Kararnamesi & 1883 Reji İdaresi:** Osmanlı'nın dış borçlarını ödemek amacıyla kurulan Düyûn-ı Umûmiye bünyesinde tütün üretimi ve satışı yabancı sermayeli **Tütün Rejisi** (*Memâlik-i Şâhâne Duhanları Müşterekü'l-Menfaa Reji Şirketi*) tekeline devredildi.
-- Bu süreç, tütünün Osmanlı ekonomisinde bir borç ödeme aracına dönüşmesine ve kaçakçılıkla mücadele adına ciddi toplumsal gerilimlere yol açtı.
+- **Reji "Kolcuları" ve Toplumsal Travma:** Reji İdaresi, kaçak tütün ekimini ve satışını engellemek amacıyla silahlı bir güvenlik birimi (**kolcular**) kurdu. Köylünün kendi tarlasında ürettiği tütünü ucuza alıp yüksek fiyata satan tekele karşı gelişen direniş sonucunda, Osmanlı'nın son 40 yılında kolcular ile köylüler arasında çıkan çatışmalarda **on binlerce insanın (tarihsel kayıtlarda yaklaşık 20.000 civarında)** hayatını kaybettiği değerlendirilmektedir. Bu trajedi Anadolu halk türkülerinde ve edebiyatında derin izler bırakmıştır.
 - **Cumhuriyet Dönemi (1925):** Türkiye Cumhuriyeti, Reji İdaresi'ni millileştirerek **Tekel** çatısı altına aldı.
+
+---
+
+## 5. Kadızadeliler – Sivâsîler Polemiği ve Osmanlı Şiirinde Tütün
+
+17. yüzyılda tütün yalnızca tıbbi veya güvenlik meselesi değil; aynı zamanda medrese, tekke ve saray arasındaki en hararetli entelektüel çatışma başlıklarından biriydi:
+
+- **Kadızadeliler ile Sivâsîler Tartışması:** Kadızade Mehmed Efendi öncülüğündeki katı ıslahatçı akım tütün ve kahveyi *bid'at* (sonradan çıkan zararlı yenilik) sayarak yasaklanmasını savunurken; Abdülmecid Sivâsî ve halifeleri meselenin sert infazlarla değil irşad ve tedricen çözülebileceğini savundu.
+- **Hikemî Şiirde Uyarı:** Dönemin önde gelen divan şairlerinden **Yûsuf Nâbî**, oğlu için yazdığı öğüt kitabı *Hayriyye*'de tütün ve benzeri dumanlı alışkanlıklara karşı şöyle uyarır:
+
+> *"Ne belâdır ki kokuşmuş bir dumanı zevk sanıp akçeni ateşe verir, temiz nefesini ve vaktini havaya savurursun."*
+> — **Yûsuf Nâbî**, *Hayriyye* (sadeleştirilmiş özet)
 
 ---
 
