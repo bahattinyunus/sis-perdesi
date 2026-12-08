@@ -10,7 +10,7 @@
 
 [![Lisans: MIT](https://img.shields.io/badge/Lisans-MIT-blue.svg)](LICENSE)
 [![Dil: Türkçe](https://img.shields.io/badge/Dil-T%C3%BCrk%C3%A7e-red.svg)](#)
-[![Etkileşimli Araçlar](https://img.shields.io/badge/Web%20Ara%C3%A7lar%C4%B1-GitHub%20Pages-teal.svg)](docs/index.html)
+[![Canlı Web Portalı](https://img.shields.io/badge/Canl%C4%B1%20Site-sis--perdesi.netlify.app-10b981.svg?logo=netlify)](https://sis-perdesi.netlify.app)
 [![Alıntılar Antolojisi](https://img.shields.io/badge/Al%C4%B1nt%C4%B1lar-90%2B%20%C3%87o%C4%9Fulcu%20Se%C3%A7ki-amber.svg)](alintilar.md)
 [![Açık Veri: JSON](https://img.shields.io/badge/A%C3%A7%C4%B1k%20Veri-JSON%20Kataloglar%C4%B1-indigo.svg)](data/quotes.json)
 [![7 Disiplin Sütunu](https://img.shields.io/badge/Disiplinler-7%20Ana%20S%C3%BCtun-slate.svg)](#)
@@ -20,6 +20,10 @@
 ![Sis Perdesi — Dumanın Aralanıp Temiz Nefese Açılması](assets/images/sis-perdesi-hero.jpg)
 
 `sis-perdesi`; Amerika kıtasının şamanik ritüellerinden 19. yüzyılın sanayi devrimine, moleküler biyoloji ve nörobilimin ortaya koyduğu biyokimyasal tahribattan küresel ekonomi ve ekoloji yıkımına, bağımlılık psikolojisinden uluslararası hukuk ve özgürlük-paternalizm tartışmalarına, İslam fıkhından kelami analizlere ve tasavvufi/metafizik *"duman, nefes ve ahir zaman"* okumalarına kadar tütün olgusunu **yedi disiplin ekseninde** inceleyen açık kaynaklı bir araştırma, açık veri ve uygulama deposudur.
+
+> 🌐 **Canlı Etkileşimli Web Portalı:** **[https://sis-perdesi.netlify.app](https://sis-perdesi.netlify.app)**
+>
+> Doğrudan tarayıcınızda keşfedin: [7 Disiplin Vitrini](https://sis-perdesi.netlify.app/#yedi-sutun) · [Dünya Kültürleri Atlası](https://sis-perdesi.netlify.app/#kultur-atlas) · [Aydınlar Alıntı Duvarı](https://sis-perdesi.netlify.app/#aydinlar-galerisi) · [Maliyet & Ekoloji Hesaplayıcı](https://sis-perdesi.netlify.app/#hesaplayici) · [Fagerström Testi](https://sis-perdesi.netlify.app/#fagerstrom) · [5D Kriz Söndürücü](https://sis-perdesi.netlify.app/#kriz-araci) · [38 Kavram Sözlüğü](https://sis-perdesi.netlify.app/#sozluk)
 
 ---
 
@@ -44,11 +48,12 @@ Tütün olgusunu tek bir cümleyle özetleyen temel ampirik göstergeler:
 
 | Okuyucu Profili | Önerilen Başlangıç Rotası |
 | :--- | :--- |
+| **🌐 Canlı Etkileşimli Web Portalı** | **[sis-perdesi.netlify.app](https://sis-perdesi.netlify.app)** ([Kültürler Atlası](https://sis-perdesi.netlify.app/#kultur-atlas) · [Alıntı Duvarı](https://sis-perdesi.netlify.app/#aydinlar-galerisi) · [Kavramlar Sözlüğü](https://sis-perdesi.netlify.app/#sozluk)) |
 | **🔬 Bilim ve Tarih Araştırmacısı** | [Mezoamerika → Avrupa](tarihce/mezoamerika-avrupa.md) · [Kapsamlı Kronoloji](kronoloji.md) · [Duman Analizi](biyokimya/duman-analizi.md) · [Kaynakça](kaynakca.md) |
 | **🌐 Dünya Kültürleri & Sanat** | [Farklı Kültürlerde Tütün](kulturler-ve-edebiyat/dunya-kulturlerinde-tutun.md) · [Aydınlar & Edebiyat (Çoğulcu)](kulturler-ve-edebiyat/aydinlar-ve-edebiyat.md) · [Resim, Sinema ve Müzik](kulturler-ve-edebiyat/sanat-muzik-ve-sinemada-tutun.md) |
 | **⚖️ Hukuk, Davalar & Özgürlük** | [Büyük Davalar, İhbarcılar & ISDS](hukuk-ve-politika/davalar-ve-lobicilik.md) · [Özgürlük vs. Paternalizm](hukuk-ve-politika/ozgurluk-ve-paternalizm.md) |
 | **🫀 Tıp ve Organ Sistemleri** | [Sistemik Organ Atlası](biyokimya/sistemik-etkiler-ve-ozel-gruplar.md) · [Duman Analizi](biyokimya/duman-analizi.md) · [Dopamin & MAO-B](biyokimya/dopamin-dongusu.md) |
-| **🌱 Bırakma Sürecindeki Birey** | [Etkileşimli Hesaplayıcı & Kriz Söndürücü](docs/index.html) · [Bilimsel Bırakma Rehberi](biyokimya/birakma-rehberi.md) · [21 Günlük Günlük Şablonu](birakma-gunlugu-sablonu.md) |
+| **🌱 Bırakma Sürecindeki Birey** | [Canlı Hesaplayıcı & Kriz Söndürücü](https://sis-perdesi.netlify.app/#kriz-araci) · [Bilimsel Bırakma Rehberi](biyokimya/birakma-rehberi.md) · [21 Günlük Günlük Şablonu](birakma-gunlugu-sablonu.md) |
 | **💨 E-Sigara / Nargile Meraklısı** | [Yeni Nesil Nikotin Tuzağı](ekonomi-ve-ekoloji/yeni-nesil-urunler.md) · [Sıkça Sorulan Sorular (SSS)](sss.md) |
 | **🧠 Psikoloji ve Bağımlılık Analizi** | [Bağımlılık Psikolojisi & Fagerström](psikoloji-ve-sosyoloji/bagimlilik-psikolojisi.md) · [Kültür, Sinema ve Gençlik](psikoloji-ve-sosyoloji/kultur-sinema-ve-genclik.md) |
 | **🕌 Fıkhi ve Manevi İnceleme** | [Tarihi & Çağdaş Fetvalar](maneviyat/fikih-ve-fetvalar.md) · [Cinler, Koku ve İrade](maneviyat/cinler-koku-ve-irade.md) · [Metafizik Okuma](maneviyat/metafizik-okuma.md) |
@@ -712,17 +717,17 @@ Araştırmacılar, öğrenciler ve yazılım geliştiriciler için deponun temel
 
 ## 🛠️ 14. Etkileşimli Web Portalı ve Uygulama Araçları
 
-Depo, okumaların yanında doğrudan karar, araştırma ve bırakma sürecine destek olmak için sıfır bağımlılıklı bir web portalı ([docs/index.html](docs/index.html)) içerir:
+Depo, okumaların yanında doğrudan karar, araştırma ve bırakma sürecine destek olmak için **[sis-perdesi.netlify.app](https://sis-perdesi.netlify.app)** adresinde canlı yayında olan sıfır bağımlılıklı bir web portalı ([docs/index.html](docs/index.html)) içerir:
 
-1. **💰 Maliyet, Sağlık ve Ekoloji Hesaplayıcı:** Günlük tüketim ve paket fiyatıyla (`localStorage` hafızalı) 1–20 yıllık maddi kayıp, bileşik birikim, tahmini ömür etkisi, katran ve izmarit/su/ağaç ayak izi simülasyonu.
-2. **🧪 Fagerström Bağımlılık Testi (FTND):** 6 soruluk anlık bağımlılık düzeyi ve klinik destek yönlendirmesi.
-3. **🌬️ 5D Kriz Söndürücü & 4-4-6 Nefes Egzersizi:** Canlı animasyonlu nefes rehberi ve 3 dakikalık istek dalgası sayacı.
-4. **🔬 Ürün Karşılaştırma Laboratuvarı:** İki nikotin/tütün ürününü sıcaklık, toksin profili, CO yükü, nikotin hızı ve mit/gerçek ekseninde yan yana kıyaslama aracı.
-5. **🎯 "Gerçek mi, Mit mi?" Bilgi Testi:** 8 soruluk anında açıklamalı etkileşimli mit-kırıcı quiz.
-6. **⏳ Etkileşimli Tarih Çizelgesi & 📓 21 Günlük İrade Takipçisi:** MÖ 6000–2022 arası filtrelenebilir kronoloji ile tarayıcıda saklanan ve tek tıkla Markdown raporu olarak indirilebilen 21 günlük takip defteri.
-7. **🌓 Koyu "Sis" / Aydınlık "Berrak" Tema, Mobil Menü & 📚 Canlı Arşiv Gezgini:** `localStorage` tema hafızalı duyarlı arayüz, anahtar kelime aramalı belge gezgini ve tutum filtreli/kopyalanabilir alıntı seçici.
+1. **🏛️ 7 Disiplin Bento Vitrini, Sayfa İçi Okuyucu & Dünya Kültürleri Atlası:** 12 özel editoryal görselle desteklenen 7 ana sütun kartları (tıklandığında sayfa içi özet okuyucuyu açar) ile *Chanupa*, Japon *Kiseru*, 1891 İran Tönbeki Boykotu ve 6 büyük inanç geleneği matrisi.
+2. **🖋️ 54+ Çoğulcu Alıntı Galerisi & ⚡ `Ctrl+K` Hızlı Arama Paleti:** Savunan, estetik, ironik/trajik, eleştirel, bilimsel ve manevi tutumlara göre filtrelenebilir söz duvarı ve tüm bölümler/kavramlar/belgeler içinde anlık klavye araması.
+3. **💰 Maliyet, Sağlık ve Ekoloji Hesaplayıcı + WHO Hız Projeksiyonu:** Günlük tüketim ve paket fiyatıyla (`localStorage` hafızalı) 1–20 yıllık maddi kayıp, bileşik birikim, tahmini ömür etkisi, katran ve izmarit/su/ağaç ayak izi simülasyonu.
+4. **🧪 Fagerström Bağımlılık Testi (FTND):** SVG göstergeli 6 soruluk anlık bağımlılık düzeyi ve klinik destek yönlendirmesi.
+5. **🌬️ 5D Kriz Söndürücü & 4-4-6 Nefes Egzersizi:** Canlı animasyonlu nefes rehberi ve 3 dakikalık istek dalgası sayacı.
+6. **🔬 Ürün Karşılaştırma Laboratuvarı & 🎯 "Gerçek mi, Mit mi?" Testi:** Altı nikotin/tütün ürününü yan yana kıyaslama laboratuvarı ve 8 soruluk anında açıklamalı mit-kırıcı quiz.
+7. **⏳ Etkileşimli Tarih Çizelgesi, 📓 Canlı Bırakma Sayacı & 📚 38 Kavram Sözlüğü:** Son sigara tarihine göre saniye saniye işleyen kişisel sayaç, Markdown çıktılı 21 günlük takip defteri, 38 kavramlık sözlük, 27 belgelik canlı arşiv gezgini ve koyu *"Sis"* / aydınlık *"Berrak"* tema desteği.
 
-> 💡 **GitHub Pages Etkinleştirme:** Depo ayarlarında (`Settings → Pages → Source: Deploy from a branch → main / docs`) seçildiğinde bu arayüz doğrudan canlı web uygulaması olarak yayınlanır. Yerelde görüntülemek için `docs/index.html` dosyasını tarayıcıda açabilirsiniz.
+> 🚀 **Canlı Yayın & Dağıtım:** Web portalı [netlify.toml](netlify.toml) yapılandırmasıyla **[https://sis-perdesi.netlify.app](https://sis-perdesi.netlify.app)** üzerinde yayındadır; ayrıca GitHub Pages (`main / docs`) üzerinden veya yerelde [docs/index.html](docs/index.html) dosyasını tarayıcıda açarak da çalıştırılabilir.
 
 ---
 
@@ -745,15 +750,18 @@ sis-perdesi/
 │   └── glossary.json
 ├── CONTRIBUTING.md                    # Katkı rehberi ve yazım ilkeleri
 ├── LICENSE                            # MIT Lisansı
+├── netlify.toml                       # Netlify canlı yayın yapılandırması (publish = docs)
+├── .gitignore                         # .netlify/ ve geçici dosya hariç tutma kuralları
 ├── .editorconfig                      # UTF-8 ve satır sonu standardizasyonu
 ├── .github/
 │   ├── ISSUE_TEMPLATE/                # Kaynak ekleme ve düzeltme bildirim şablonları
 │   ├── PULL_REQUEST_TEMPLATE.md       # Katkı kontrol listesi
 │   └── workflows/validate-docs.yml    # Otomatik UTF-8, bağlantı ve JS doğrulama CI iş akışı
-├── docs/                              # GitHub Pages etkileşimli web uygulaması
+├── docs/                              # Canlı web uygulaması (Netlify & GitHub Pages)
 │   ├── index.html
 │   ├── styles.css
-│   └── app.js
+│   ├── app.js
+│   └── assets/images/                 # Web yayını için kopyalanmış 12 editoryal görsel
 ├── assets/images/                     # Depo için üretilmiş 12 özel editoryal görsel
 │   ├── sis-perdesi-title-banner.jpg   # Ultra-geniş tepe başlık banner'ı (SİS PERDESİ)
 │   ├── sis-perdesi-hero.jpg           # Ana tema kapak görseli

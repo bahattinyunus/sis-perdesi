@@ -77,10 +77,11 @@ def validate_json_file(json_path: Path) -> list[str]:
 
 def main() -> int:
     errors: list[str] = []
+    ignored_dirs = {".git", ".netlify", "__pycache__"}
     all_files = [
         p
         for p in ROOT.rglob("*")
-        if p.is_file() and ".git" not in p.parts
+        if p.is_file() and not (ignored_dirs & set(p.parts))
     ]
 
     for path in sorted(all_files):
