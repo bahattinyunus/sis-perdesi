@@ -2,6 +2,8 @@
 
 > [← Ekonomik Maliyet](ekonomik-maliyet.md) | [Ana Sayfa](../README.md) | [Sonraki: Yeni Nesil Ürünler →](yeni-nesil-urunler.md)
 
+![Tütünün Gezegensel ve Ekolojik Ayak İzi](../assets/images/ekoloji-gezegen-ve-izmarit.jpg)
+
 Sigara genellikle yalnızca içicinin kendi akciğerine veya yakınındaki pasif içicilere zarar veren bireysel bir mesele sanılır. Oysa tütün; tohumdan izmarite kadar uzanan yaşam döngüsü boyunca ormanları, tatlı su kaynaklarını, toprağı, okyanusları ve tarım işçilerini tahrip eden **küresel bir ekolojik kriz** unsurudur.
 
 > *"Tütün yalnızca insan sağlığını değil, üzerinde yaşadığımız gezegenin tüm ekosistemini zehirlemektedir. Her yıl milyonlarca hektar orman yok edilirken, trilyonlarca zehirli izmarit toprağa ve denizlere karışmaktadır."*

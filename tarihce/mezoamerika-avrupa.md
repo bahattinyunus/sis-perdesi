@@ -2,6 +2,8 @@
 
 > [← Ana Sayfaya Dön](../README.md) | [Sonraki: Osmanlı Yasakları →](osmanli-yasaklari.md)
 
+![Tütünün Tarihsel Yolculuğu](../assets/images/tarihce-zaman-tuneli.jpg)
+
 Tütün (*Nicotiana tabacum* ve *Nicotiana rustica*), insanlık tarihinin büyük bölümünde yalnızca Amerika kıtasına özgü yerel bir bitki olarak kaldı. Modern çağda gündelik ve mekanik bir alışkanlığa dönüşmüş olsa da, kökeninde ritüel, şamanizm ve sömürge ticareti yer alır.
 
 ---

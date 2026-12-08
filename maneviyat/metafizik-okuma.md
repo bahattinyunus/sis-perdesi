@@ -2,6 +2,8 @@
 
 > [← Cinler, Koku ve İrade](cinler-koku-ve-irade.md) | [Ana Sayfa](../README.md) | [Sonraki: Kaynakça →](../kaynakca.md)
 
+![Elementler, Nefes-i Rahmânî ve Sis Perdesinin Aralanması](../assets/images/maneviyat-nefes-i-rahmani.jpg)
+
 Tütünün tarihsel olarak 15. yüzyılda keşfedilip 19. ve 20. yüzyıllarda —yani insanlık tarihinin modern/sanayi evresinde ve İslam eskatolojisinde *"ahir zaman"* atmosferiyle ilişkilendirilen dönemde— küreselleşmesi, yalnızca ekonomi-politik bir olgu değildir. Varlık felsefesi (ontoloji) ve tasavvufi kozmoloji açısından bakıldığında bu olgu, **dört derin metafizik katmanda** okunabilir.
 
 ---

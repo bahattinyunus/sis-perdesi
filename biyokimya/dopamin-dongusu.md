@@ -2,6 +2,8 @@
 
 > [← Duman Analizi](duman-analizi.md) | [Ana Sayfa](../README.md) | [Sonraki: Bırakma Rehberi →](birakma-rehberi.md)
 
+![Akciğer ve Beyinde Nikotin-Oksijen Dönüşümü](../assets/images/biyokimya-nefes-ve-beyin.jpg)
+
 Sigara içenlerin neredeyse tamamı tütünün zararlı olduğunu bilir. Buna rağmen tüketimin sürmesinin nedeni "iradesizlik" veya "zevk düşkünlüğü"nden önce, nikotinin insan beyninin **ödül, motivasyon ve stres devrelerini yeniden programlamasıdır**.
 
 > *"Sigarayı bırakmak dünyanın en kolay işidir; bunu çok iyi biliyorum çünkü tam bin kez bıraktım."*

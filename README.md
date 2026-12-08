@@ -11,6 +11,8 @@
 [![Kronoloji](https://img.shields.io/badge/Kronoloji-M%C3%96%206000%E2%80%932026-purple.svg)](kronoloji.md)
 [![Durum: Aktif Araştırma](https://img.shields.io/badge/Durum-Aktif%20Ara%C5%9Ft%C4%B1rma-brightgreen.svg)](#)
 
+![Sis Perdesi — Dumanın Aralanıp Temiz Nefese Açılması](assets/images/sis-perdesi-hero.jpg)
+
 `sis-perdesi`; Amerika kıtasının şamanik ritüellerinden 19. yüzyılın sanayi devrimine, modern tıbbın ortaya koyduğu biyokimyasal tahribattan küresel ekonomi ve ekoloji yıkımına, bağımlılık psikolojisinden İslam fıkhına, kelami analizlere ve tasavvufi/metafizik *"duman, nefes ve ahir zaman"* okumalarına kadar tütün olgusunu **altı disiplin ekseninde** ele alan açık kaynaklı bir araştırma, farkındalık ve uygulama deposudur.
 
 ---
@@ -59,6 +61,8 @@ Bu depo, tütünün hem bedende hem zihinde hem de manevi ve ekolojik atmosferde
 
 ## 📜 2. Köken ve Tarihsel Süreç
 
+![Tütünün 500 Yıllık Tarihsel Yolculuğu](assets/images/tarihce-zaman-tuneli.jpg)
+
 Tütün (*Nicotiana tabacum*), 15. yüzyılın sonuna kadar yalnızca Amerika kıtasında bilinen yerel bir bitkiydi. Küresel bir salgına dönüşmesi coğrafi keşifler, sömürge ticareti, makineleşme ve 20. yüzyıl propaganda mühendisliğinin doğrudan sonucudur.
 
 ```mermaid
@@ -88,6 +92,8 @@ flowchart LR
 ---
 
 ## 🔬 3. Bilimsel ve Biyokimyasal Analiz
+
+![Akciğer ve Beyinde Nikotin-Oksijen Dönüşümü](assets/images/biyokimya-nefes-ve-beyin.jpg)
 
 ### Dumanın Kimyası
 Yanan bir sigaranın ucunda (yaklaşık 800–900 °C) gerçekleşen piroliz ve yanma reaksiyonları sonucunda **7.000'den fazla kimyasal bileşik** açığa çıkar. Bunların yüzlercesi toksik, en az **70'i** ise Uluslararası Kanser Araştırma Ajansı (IARC) tarafından doğrudan kanserojen olarak sınıflandırılmıştır.
@@ -119,6 +125,8 @@ flowchart TD
 ---
 
 ## 🌍 4. Ekonomi, Ekoloji ve Yeni Nesil Nikotin Ürünleri
+
+![Tütünün Gezegensel ve Ekolojik Ayak İzi](assets/images/ekoloji-gezegen-ve-izmarit.jpg)
 
 Tütün yalnızca bireysel bir sağlık krizi değil; devasa bir **küresel maliyet**, **ekolojik yıkım** ve **yeni nesil ürün dönüşümü** meselesidir:
 
@@ -173,6 +181,8 @@ Havas literatürü, rukye tecrübeleri ve halk irfanında *"cinlerin sigara duma
 
 ## 🌌 8. Metafizik Okuma: Nefes-i Rahmânî ve Ahir Zaman
 
+![Elementler, Nefes-i Rahmânî ve Sis Perdesinin Aralanması](assets/images/maneviyat-nefes-i-rahmani.jpg)
+
 Tütünün ve dumanın tam olarak insanlık tarihinin son evresinde (sanayi çağı / ahir zaman atmosferinde) küreselleşmesi, varlık felsefesi ve tasavvufi kozmoloji açısından dört temel katmanda okunabilir:
 
 1. **Elementler Ontolojisi (Topraktan Ateşe Kayış):** Klasik kozmolojide (*Anâsır-ı Erbaa*) insan **toprak ve su** merkezlidir; sükûneti ve köklenmeyi temsil eder. Şeytani tabiat ise **ateş ve dumandır**. İnsanın kendi rızasıyla ateş yakıp ciğerlerine duman çekmesi, toprak tabiatlı varlığın ateş tabiatıyla rezonansa girmesi; yani büyük kıyametten önce kendi bedeninde mikro bir yangın provası yapmasıdır.
@@ -220,6 +230,12 @@ sis-perdesi/
 │   ├── index.html
 │   ├── styles.css
 │   └── app.js
+├── assets/images/                     # Depo için üretilmiş 5 özel editoryal görsel
+│   ├── sis-perdesi-hero.jpg
+│   ├── tarihce-zaman-tuneli.jpg
+│   ├── biyokimya-nefes-ve-beyin.jpg
+│   ├── ekoloji-gezegen-ve-izmarit.jpg
+│   └── maneviyat-nefes-i-rahmani.jpg
 ├── scripts/
 │   └── validate_repo.py               # Depo bütünlüğü, UTF-8 ve Markdown link denetleyicisi
 ├── tarihce/
