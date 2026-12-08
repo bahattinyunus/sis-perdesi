@@ -2,7 +2,7 @@
 
 > [← Dünya Kültürlerinde Tütün](dunya-kulturlerinde-tutun.md) | [Ana Sayfa](../README.md) | [Sonraki: Duman Analizi →](../biyokimya/duman-analizi.md)
 
-![Zihin Labirenti, Duman Zincirleri ve İrade Berraklığı](../assets/images/psikoloji-zihin-ve-irade.jpg)
+![Aydınlar, Edebiyat ve Çoğulcu Düşünce](../assets/images/aydinlar-ve-edebiyat-banner.jpg)
 
 > **Tarafsızlık ve Çoğulculuk İlkesi:** Modern tıp açısından tütün dumanının kanserojenliği ve ölümcüllüğü ampirik bir gerçektir. Bununla birlikte beş yüzyıllık düşünce, edebiyat ve felsefe tarihinde tütün yalnızca tıbbi bir başlık olarak değil; **estetik, haz, melankoli, varoluşsal özgürlük, ironi, trajedi ve ahlaki eleştiri** nesnesi olarak da tartışılmıştır. Bu belge, her görüşten aydının tanıklığını sansürsüz ve nesnel biçimde bir araya getirir.
 

@@ -141,6 +141,8 @@ flowchart LR
 
 ## 🌐 3. Farklı Kültürlerde Tütün ve Aydınların Çoğulcu Bakışı
 
+![Farklı Kültürlerde ve Medeniyetlerde Tütün](assets/images/kulturler-dunya-haritasi.jpg)
+
 Tütün yalnızca tıbbi veya fıkhi bir mesele değil; beş kıtada bambaşka ritüellere, yasaklara, edebî eserlere ve felsefi tartışmalara konu olmuş küresel bir olgudur:
 
 ### Dünya Kültürleri ve İnanç Geleneklerinden Kesitler
@@ -357,6 +359,8 @@ flowchart LR
 
 ## 🖋️ 11. Seçme Alıntılar Vitrini
 
+![Aydınlar, Edebiyat ve Çoğulcu Düşünce](assets/images/aydinlar-ve-edebiyat-banner.jpg)
+
 Tüm disiplinlerden ve dünya aydınlarından **90+ çoğulcu söz ve metin** için [Seçme Alıntılar Antolojisi (alintilar.md)](alintilar.md) dosyasına göz atabilirsiniz:
 
 - **Vakanüvis:** *"Merhum Sultan Murad Han zamanında nice başlar kesildiği halde halkın hevesi kırılmadı; akıl sahiplerine düşen, zararı nizam ve bilinçle tedricen azaltmaktır."* — **Kâtip Çelebi** (1656)
@@ -406,10 +410,12 @@ sis-perdesi/
 │   ├── index.html
 │   ├── styles.css
 │   └── app.js
-├── assets/images/                     # Depo için üretilmiş 10 özel editoryal görsel
-│   ├── sis-perdesi-title-banner.jpg   # Tepe başlık banner'ı (SİS PERDESİ)
+├── assets/images/                     # Depo için üretilmiş 12 özel editoryal görsel
+│   ├── sis-perdesi-title-banner.jpg   # Ultra-geniş tepe başlık banner'ı (SİS PERDESİ)
 │   ├── sis-perdesi-hero.jpg           # Ana tema kapak görseli
 │   ├── tarihce-zaman-tuneli.jpg       # 500 yıllık tarihsel kolaj
+│   ├── kulturler-dunya-haritasi.jpg   # Dünya kültürleri natürmort banner'ı
+│   ├── aydinlar-ve-edebiyat-banner.jpg # Aydınlar ve edebiyat Dark Academia banner'ı
 │   ├── biyokimya-nefes-ve-beyin.jpg   # Akciğer ve sinaptik dönüşüm
 │   ├── ekoloji-gezegen-ve-izmarit.jpg # Gezegen ve izmarit kirliliği panoraması
 │   ├── yeni-nesil-nikotin-tuzagi.jpg  # E-sigara, HTP ve nargile illüzyonu

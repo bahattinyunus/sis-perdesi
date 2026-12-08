@@ -2,7 +2,7 @@
 
 > [← Endüstriyel Yayılım](../tarihce/endustriyel-yayilim.md) | [Ana Sayfa](../README.md) | [Sonraki: Aydınlar ve Edebiyat →](aydinlar-ve-edebiyat.md)
 
-![Tütünün Tarihsel ve Kültürel Yolculuğu](../assets/images/tarihce-zaman-tuneli.jpg)
+![Farklı Kültürlerde ve Medeniyetlerde Tütün](../assets/images/kulturler-dunya-haritasi.jpg)
 
 Tütün her coğrafyaya ulaştığında yalnızca bir tarım ürünü olarak değil; girdiği toplumun dini, hukuku, estetiği ve siyasetiyle etkileşime giren **kültürel bir nesne** olarak yeniden şekillendi. Kimi toplumlarda kutsal bir barış ritüelinin parçası sayıldı, kimi imparatorluklarda ölüm cezasıyla yasaklandı, kimi yerlerde ise anti-emperyalist bir boykotun veya misafirperverliğin simgesine dönüştü.
 

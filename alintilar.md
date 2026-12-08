@@ -2,6 +2,8 @@
 
 > [← Ana Sayfaya Dön](README.md) | [Aydınlar ve Edebiyat →](kulturler-ve-edebiyat/aydinlar-ve-edebiyat.md) | [Kronoloji →](kronoloji.md) | [Kaynakça →](kaynakca.md)
 
+![Aydınlar, Edebiyat ve Çoğulcu Düşünce](assets/images/aydinlar-ve-edebiyat-banner.jpg)
+
 Bu antoloji; tütün, duman, bağımlılık, estetik, özgürlük, nefes, sıhhat, ekoloji ve irade üzerine beş yüzyıllık tarihsel tanıklıkları, moleküler tıp ve nörobilim bulgularını, Kur'an ve Sünnet referanslarını, fıkıh kaidelerini, tasavvuf hikmetlerini ve **dünya aydınları ile farklı medeniyetlerin birbirinden farklı —savunan, estetize eden, ironik, trajik ve eleştirel— seslerini** tarafsız bir derleme anlayışıyla on bir bölümde bir araya getirir.
 
 ---
