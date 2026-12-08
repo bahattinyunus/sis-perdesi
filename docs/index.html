@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sis Perdesi — Etkileşimli Farkındalık ve Bırakma Araçları</title>
-  <meta name="description" content="Tütün ve sigaranın tarihsel, biyokimyasal, ekonomik-ekolojik, psikolojik, fıkhi ve metafizik anatomisi için etkileşimli hesaplayıcı, Fagerström testi, 5D nefes aracı ve arşiv gezgini." />
-  <meta property="og:title" content="Sis Perdesi — Etkileşimli Farkındalık ve Bırakma Araçları" />
-  <meta property="og:description" content="Tütünün 500 yıllık tarihini, biyokimyasını, ekolojik faturasını ve bırakma araçlarını inceleyin." />
+  <title>Sis Perdesi — Etkileşimli Farkındalık, Araştırma ve Bırakma Portalı</title>
+  <meta name="description" content="Tütün ve sigaranın tarihsel, biyokimyasal, ekonomik-ekolojik, hukuki, kültürel, fıkhi ve metafizik anatomisi için etkileşimli hesaplayıcı, Fagerström testi, ürün karşılaştırıcı, mit testi, 5D nefes aracı ve arşiv gezgini." />
+  <meta property="og:title" content="Sis Perdesi — Etkileşimli Farkındalık ve Araştırma Portalı" />
+  <meta property="og:description" content="7 disiplinli açık kaynak araştırma, 90+ çoğulcu alıntı ve etkileşimli bırakma/karşılaştırma araçları." />
   <meta property="og:image" content="https://raw.githubusercontent.com/bahattinyunus/sis-perdesi/main/assets/images/sis-perdesi-title-banner.jpg" />
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -19,14 +19,16 @@
         <span class="brand-icon" aria-hidden="true">🌫️</span>
         <span>
           <strong>Sis Perdesi</strong>
-          <small>Bilim · Tarih · İrade · Nefes</small>
+          <small>Bilim · Tarih · Kültür · Hukuk · İrade</small>
         </span>
       </a>
       <nav class="main-nav" aria-label="Bölüm Gezinmesi">
         <a href="#hesaplayici">Hesaplayıcı</a>
         <a href="#fagerstrom">Bağımlılık Testi</a>
+        <a href="#karsilastirma">Karşılaştır</a>
+        <a href="#mit-testi">Mit Testi</a>
         <a href="#kriz-araci">5D &amp; Nefes</a>
-        <a href="#takvim">İyileşme Takvimi</a>
+        <a href="#takvim">Takvim</a>
         <a href="#arsiv">Arşiv</a>
       </nav>
       <a class="repo-btn" href="https://github.com/bahattinyunus/sis-perdesi" target="_blank" rel="noopener noreferrer">
@@ -39,16 +41,17 @@
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <span class="eyebrow">Açık Kaynak Çok Disiplinli Araştırma</span>
+          <span class="eyebrow">Açık Kaynak Çok Disiplinli Araştırma · 7 Ana Sütun</span>
           <h1>Sis Perdesini <span class="accent-mint">Aralayın</span>, Nefesinizi Geri Alın.</h1>
           <p class="lead">
             Tütünün 500 yıllık tarihini, 7.000+ kimyasallı dumanını, 1,4 trilyon dolarlık ekonomik-ekolojik faturasını,
-            bağımlılık psikolojisini ve fıkhi-tasavvufi boyutunu tek çatı altında inceleyin; aşağıdaki bilimsel araçlarla
-            kendi durumunuzu hemen ölçün.
+            uluslararası davaları, farklı dünya kültürlerini, her görüşten aydınların sözlerini ve fıkhi-tasavvufi
+            okumaları tek çatı altında inceleyin.
           </p>
           <div class="hero-actions">
             <a href="#hesaplayici" class="btn btn-primary">Maliyet &amp; Ekoloji Hesapla</a>
-            <a href="#kriz-araci" class="btn btn-secondary">3 Dakikalık Kriz Söndürücü</a>
+            <a href="#karsilastirma" class="btn btn-secondary">Ürünleri Karşılaştır</a>
+            <a href="#kriz-araci" class="btn btn-ghost">3 Dk Kriz Söndürücü</a>
           </div>
           <blockquote class="hero-quote">
             “Olmaya devlet cihanda bir nefes sıhhat gibi.”
@@ -58,19 +61,33 @@
 
         <aside class="quote-card" aria-label="Seçme Alıntı Göstergesi">
           <div class="quote-card-head">
-            <span class="badge">Hikmet &amp; Bilim Seçkisi</span>
-            <select id="quoteCategory" aria-label="Alıntı kategorisi seçin">
+            <span class="badge">Çoğulcu Alıntı Seçkisi</span>
+            <span id="quoteCountBadge" class="muted small-text">38 kayıt</span>
+          </div>
+          <div class="quote-filters">
+            <select id="quoteCategory" aria-label="Disiplin filtresi">
               <option value="all">Tüm Disiplinler</option>
-              <option value="aydinlar">Aydınlar &amp; Edebiyat (Çoğulcu)</option>
+              <option value="aydinlar">Aydınlar &amp; Edebiyat</option>
               <option value="bilim">Tıp &amp; Nörobilim</option>
-              <option value="tarih">Tarih &amp; Sosyoloji</option>
-              <option value="ekoloji">Ekonomi &amp; Ekoloji</option>
+              <option value="tarih">Tarih &amp; Medeniyetler</option>
+              <option value="ekoloji">Ekonomi, Hukuk &amp; Ekoloji</option>
               <option value="maneviyat">Fıkıh &amp; Tasavvuf</option>
+            </select>
+            <select id="quoteStance" aria-label="Görüş/tutum filtresi">
+              <option value="all">Tüm Tutumlar</option>
+              <option value="savunan_estetik">Savunan / Estetik</option>
+              <option value="ironik">İronik / Trajik</option>
+              <option value="elestirel">Eleştirel</option>
+              <option value="bilimsel">Bilimsel</option>
+              <option value="manevi">Manevi / Fıkhi</option>
             </select>
           </div>
           <blockquote id="quoteText" class="dynamic-quote"></blockquote>
           <p id="quoteAuthor" class="quote-author"></p>
-          <button id="nextQuoteBtn" type="button" class="btn btn-ghost">Yeni Alıntı Göster ↻</button>
+          <div class="quote-actions">
+            <button id="nextQuoteBtn" type="button" class="btn btn-ghost">Yeni Alıntı ↻</button>
+            <button id="copyQuoteBtn" type="button" class="btn btn-ghost">📋 Kopyala</button>
+          </div>
         </aside>
       </div>
     </section>
@@ -80,7 +97,7 @@
         <div class="section-head">
           <span class="section-tag">01 · Nicel Analiz</span>
           <h2>Maliyet, Sağlık ve Ekoloji Hesaplayıcı</h2>
-          <p>Günlük tüketiminiz ve sürenize göre maddi fırsat maliyetini, bedensel yükü ve gezegene bırakılan izmarit/su faturasını anlık hesaplayın.</p>
+          <p>Günlük tüketiminiz ve sürenize göre maddi fırsat maliyetini, bedensel yükü ve gezegene bırakılan izmarit/su faturasını anlık hesaplayın (tercihleriniz tarayıcınızda saklanır).</p>
         </div>
 
         <div class="calc-layout">
@@ -232,10 +249,61 @@
       </div>
     </section>
 
+    <section id="karsilastirma" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">03 · Toksikoloji Laboratuvarı</span>
+          <h2>Ürün Karşılaştırma Laboratuvarı</h2>
+          <p>Geleneksel ve yeni nesil nikotin ürünlerinden ikisini yan yana seçerek ısı, toksin, karbonmonoksit ve yaygın yanılgıları karşılaştırın.</p>
+        </div>
+
+        <div class="compare-controls card">
+          <div class="field-row">
+            <div class="field">
+              <label for="productA">1. Ürün Seçimi</label>
+              <select id="productA"></select>
+            </div>
+            <div class="field">
+              <label for="productB">2. Ürün Seçimi</label>
+              <select id="productB"></select>
+            </div>
+          </div>
+          <div id="compareGrid" class="compare-grid" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="mit-testi" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">04 · Bilgi ve Farkındalık</span>
+          <h2>“Gerçek mi, Mit mi?” (8 Soruluk Mini Test)</h2>
+          <p>Tütün, e-sigara, nargile ve tarih hakkında yaygın inançları test edin; her cevapta bilimsel veya tarihsel açıklamayı anında görün.</p>
+        </div>
+
+        <div class="card quiz-card">
+          <div class="quiz-header">
+            <span id="quizProgress" class="badge">Soru 1 / 8</span>
+            <span id="quizScoreLabel" class="muted">Doğru: 0</span>
+          </div>
+          <h3 id="quizQuestion" class="quiz-q"></h3>
+          <div class="quiz-btns">
+            <button id="quizTrueBtn" type="button" class="btn btn-primary">Gerçek (Doğru)</button>
+            <button id="quizMythBtn" type="button" class="btn btn-secondary">Mit (Yanılgı)</button>
+          </div>
+          <div id="quizFeedback" class="quiz-feedback" hidden></div>
+          <div class="quiz-footer">
+            <button id="quizNextBtn" type="button" class="btn btn-ghost" hidden>Sonraki Soru →</button>
+            <button id="quizRestartBtn" type="button" class="btn btn-ghost" hidden>Testi Yeniden Başlat ↻</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="kriz-araci" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="section-tag">03 · Akut Müdahale</span>
+          <span class="section-tag">05 · Akut Müdahale</span>
           <h2>5D Kriz Söndürücü &amp; 4-4-6 Nefes Egzersizi</h2>
           <p>Bir nikotin isteği dalgası fizyolojik olarak yalnızca 3–5 dakika sürer. Bu pencereyi nefes ve 5D protokolüyle aşın.</p>
         </div>
@@ -305,7 +373,7 @@
     <section id="takvim" class="section section-alt">
       <div class="container">
         <div class="section-head">
-          <span class="section-tag">04 · Biyolojik Onarım</span>
+          <span class="section-tag">06 · Biyolojik Onarım</span>
           <h2>Son Sigaradan Sonra Vücudun İyileşme Takvimi</h2>
           <p>Bir zaman durağı seçerek vücudunuzdaki fizyolojik yenilenmeyi inceleyin.</p>
         </div>
@@ -320,20 +388,24 @@
     <section id="arsiv" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="section-tag">05 · Çok Disiplinli Kütüphane</span>
-          <h2>Araştırma Arşivi Gezgini</h2>
-          <p>Depodaki tüm inceleme belgelerini disiplinlere göre filtreleyip doğrudan GitHub üzerinde okuyun.</p>
+          <span class="section-tag">07 · Çok Disiplinli Kütüphane</span>
+          <h2>Canlı Araştırma Arşivi Gezgini</h2>
+          <p>Depodaki 24 inceleme ve referans belgesini disiplinlere göre filtreleyin veya anahtar kelimeyle arayın.</p>
         </div>
 
-        <div class="filter-bar" role="group" aria-label="Modül Filtresi">
-          <button type="button" class="chip active" data-filter="all">Tümü</button>
-          <button type="button" class="chip" data-filter="tarih">Tarihçe</button>
-          <button type="button" class="chip" data-filter="kultur">Kültür &amp; Edebiyat</button>
-          <button type="button" class="chip" data-filter="biyokimya">Biyokimya</button>
-          <button type="button" class="chip" data-filter="ekoloji">Ekonomi &amp; Ekoloji</button>
-          <button type="button" class="chip" data-filter="psikoloji">Psikoloji &amp; Kültür</button>
-          <button type="button" class="chip" data-filter="maneviyat">Fıkıh &amp; Metafizik</button>
-          <button type="button" class="chip" data-filter="rehber">Referanslar</button>
+        <div class="archive-toolbar">
+          <input id="archiveSearch" type="search" placeholder="Arşivde ara (ör. Buerger, Mill, İran, Freud, Magritte, Fagerström)..." aria-label="Arşivde belge ara" />
+          <div class="filter-bar" role="group" aria-label="Modül Filtresi">
+            <button type="button" class="chip active" data-filter="all">Tümü</button>
+            <button type="button" class="chip" data-filter="tarih">Tarihçe</button>
+            <button type="button" class="chip" data-filter="kultur">Kültür &amp; Sanat</button>
+            <button type="button" class="chip" data-filter="biyokimya">Biyokimya &amp; Tıp</button>
+            <button type="button" class="chip" data-filter="ekoloji">Ekonomi &amp; Ekoloji</button>
+            <button type="button" class="chip" data-filter="psikoloji">Psikoloji</button>
+            <button type="button" class="chip" data-filter="hukuk">Hukuk &amp; Politika</button>
+            <button type="button" class="chip" data-filter="maneviyat">Fıkıh &amp; Metafizik</button>
+            <button type="button" class="chip" data-filter="rehber">Referanslar</button>
+          </div>
         </div>
 
         <div id="archiveGrid" class="archive-grid"></div>
@@ -349,9 +421,9 @@
       </p>
       <div class="footer-links">
         <a href="https://github.com/bahattinyunus/sis-perdesi/blob/main/README.md" target="_blank" rel="noopener noreferrer">README</a>
-        <a href="https://github.com/bahattinyunus/sis-perdesi/blob/main/kaynakca.md" target="_blank" rel="noopener noreferrer">Kaynakça</a>
+        <a href="https://github.com/bahattinyunus/sis-perdesi/blob/main/alintilar.md" target="_blank" rel="noopener noreferrer">97 Alıntı</a>
         <a href="https://github.com/bahattinyunus/sis-perdesi/blob/main/sss.md" target="_blank" rel="noopener noreferrer">SSS</a>
-        <a href="https://github.com/bahattinyunus/sis-perdesi/blob/main/birakma-gunlugu-sablonu.md" target="_blank" rel="noopener noreferrer">21 Günlük Günlük</a>
+        <a href="https://github.com/bahattinyunus/sis-perdesi/blob/main/data/quotes.json" target="_blank" rel="noopener noreferrer">JSON Veri</a>
       </div>
     </div>
   </footer>
