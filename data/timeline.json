@@ -1,0 +1,210 @@
+[
+  {
+    "year": "~MÖ 6000",
+    "era": "Kolomb Öncesi",
+    "region": "Amerika Kıtası",
+    "category": "kultur",
+    "title": "İlk Tütün Kültivasyonu",
+    "summary": "Nicotiana rustica ve Nicotiana tabacum And Dağları ve Mezoamerika'da yerel toplumlar tarafından kültüre alındı."
+  },
+  {
+    "year": "~MÖ 100",
+    "era": "Kolomb Öncesi",
+    "region": "Mezoamerika & Kuzey Amerika",
+    "category": "kultur",
+    "title": "Şamanik Ritüel ve Chanupa Geleneği",
+    "summary": "Mayalar, Aztekler ve Ova yerlileri tütünü şamanik trans, yara tedavisi ve barış çubuğu törenlerinde kullandı."
+  },
+  {
+    "year": "1492",
+    "era": "Coğrafi Keşifler",
+    "region": "Karayipler / İspanya",
+    "category": "tarih",
+    "title": "Kolomb ve Eski Dünya ile İlk Temas",
+    "summary": "Kristof Kolomb'a yerlilerin kurutulmuş tütün yaprakları sunması Bartolomé de las Casas tarafından kaydedildi."
+  },
+  {
+    "year": "1560",
+    "era": "Rönesans Avrupası",
+    "region": "Portekiz / Fransa",
+    "category": "tarih",
+    "title": "Jean Nicot ve Tıbbi İllüzyon",
+    "summary": "Portekiz elçisi Jean Nicot tütünü migren ilacı olarak Fransız sarayına sundu; bitki 'Nicotiana' adını aldı."
+  },
+  {
+    "year": "1600",
+    "era": "Erken Modern",
+    "region": "Osmanlı İmparatorluğu",
+    "category": "tarih",
+    "title": "Tütünün İstanbul'a Girişi",
+    "summary": "İngiliz ve Venedikli denizciler tütünü 'rutubetli hastalıklara şifa' iddiasıyla İstanbul'a getirdi (Peçevi Tarihi)."
+  },
+  {
+    "year": "1604",
+    "era": "Erken Modern",
+    "region": "İngiltere",
+    "category": "edebiyat",
+    "title": "Kral I. James — A Counterblaste to Tobacco",
+    "summary": "Tütünü akciğere ve beyne zararlı bularak kınayan ilk kapsamlı kraliyet risalesi yayımlandı."
+  },
+  {
+    "year": "1609",
+    "era": "Edo Dönemi",
+    "region": "Japonya",
+    "category": "kultur",
+    "title": "Tokugawa Şogunluğu Tütün Yasakları",
+    "summary": "Yangın ve tarım düzeni nedeniyle yasaklandı; ardından zarif kiseru ve tabako-bon kültürü gelişti."
+  },
+  {
+    "year": "1617",
+    "era": "Babür Dönemi",
+    "region": "Hindistan",
+    "category": "kultur",
+    "title": "İmparator Cihangir'in Tütün Yasağı",
+    "summary": "Babür İmparatoru Cihangir, mizaç bozucu etkisi gerekçesiyle tütünü yasaklayan ferman yayımladı."
+  },
+  {
+    "year": "1633",
+    "era": "Erken Modern",
+    "region": "Osmanlı İmparatorluğu",
+    "category": "hukuk",
+    "title": "Cibali Yangını ve IV. Murad Yasakları",
+    "summary": "İstanbul'un beşte birini yakan yangın sonrası kahvehaneler kapatıldı ve tütün ölüm cezasıyla yasaklandı."
+  },
+  {
+    "year": "1634",
+    "era": "Erken Modern",
+    "region": "Rusya",
+    "category": "hukuk",
+    "title": "Çar Mihail Romanov Yasağı",
+    "summary": "Moskova yangınları nedeniyle tütün sert bedensel cezalar ve Sibirya sürgünüyle yasaklandı."
+  },
+  {
+    "year": "1656",
+    "era": "Erken Modern",
+    "region": "Osmanlı İmparatorluğu",
+    "category": "felsefe",
+    "title": "Kâtip Çelebi — Mîzânü'l-Hak",
+    "summary": "Yasakların psikolojik olarak ters teptiğini belirterek vergi, nizam ve bilinçle tedrici azaltmayı önerdi."
+  },
+  {
+    "year": "1665",
+    "era": "Aydınlanma Öncesi",
+    "region": "Fransa",
+    "category": "edebiyat",
+    "title": "Molière — Don Juan",
+    "summary": "Sganarelle karakterinin ağzından tütüne dair Avrupa edebiyatının en ünlü övgü tiradı sahnelendi."
+  },
+  {
+    "year": "1697",
+    "era": "Erken Modern",
+    "region": "Rusya",
+    "category": "tarih",
+    "title": "Çar I. Petro'nun Yasallaştırması",
+    "summary": "Batılılaşma reformları ve donanma geliri amacıyla Rusya'da tütün yasağı kaldırıldı."
+  },
+  {
+    "year": "1828",
+    "era": "Modern Bilim",
+    "region": "Almanya",
+    "category": "bilim",
+    "title": "Nikotinin İzole Edilmesi",
+    "summary": "Kimyagerler Posselt ve Reimann tütünün ana alkaloidini ayırarak Jean Nicot'ya atfen 'Nikotin' adını verdi."
+  },
+  {
+    "year": "1880",
+    "era": "Sanayi Devrimi",
+    "region": "ABD",
+    "category": "tarih",
+    "title": "James Bonsack Sigara Sarma Makinesi",
+    "summary": "Dakikada 200 sigara saran makine icat edildi; sigara küresel kitle tüketim ürününe dönüştü."
+  },
+  {
+    "year": "1883",
+    "era": "Geç Osmanlı",
+    "region": "Osmanlı İmparatorluğu",
+    "category": "ekonomi",
+    "title": "Tütün Rejisi ve Kolcular Dönemi",
+    "summary": "Düyûn-ı Umûmiye kapsamında kurulan yabancı sermayeli tekel, Anadolu kırsalında ağır çatışmalara yol açtı."
+  },
+  {
+    "year": "1891",
+    "era": "Kaçar Dönemi",
+    "region": "İran",
+    "category": "kultur",
+    "title": "İran Tönbeki Boykotu",
+    "summary": "Mîrzâ Hasan Şîrâzî'nin fetvasıyla İngiliz tütün tekeline karşı ülke çapında boykot başarıya ulaştı."
+  },
+  {
+    "year": "1929",
+    "era": "Kitle İletişimi",
+    "region": "ABD",
+    "category": "psikoloji",
+    "title": "Edward Bernays — Torches of Freedom",
+    "summary": "PR kampanyasıyla kadınlar arasında sigara tüketimi 'özgürlük ve eşitlik' sembolüne kodlandı."
+  },
+  {
+    "year": "1950",
+    "era": "Modern Tıp",
+    "region": "Birleşik Krallık",
+    "category": "bilim",
+    "title": "Doll & Hill Akciğer Kanseri Çalışması",
+    "summary": "Sigara içme ile akciğer kanseri arasındaki doğrudan nedensellik ilk kez büyük vaka-kontrol verisiyle kanıtlandı."
+  },
+  {
+    "year": "1964",
+    "era": "Halk Sağlığı",
+    "region": "ABD",
+    "category": "bilim",
+    "title": "İlk ABD Surgeon General Raporu",
+    "summary": "Sigaranın akciğer kanseri ve kronik bronşite yol açtığı resmi devlet raporuyla ilan edildi."
+  },
+  {
+    "year": "1994",
+    "era": "Hukuk Kırılması",
+    "region": "ABD",
+    "category": "hukuk",
+    "title": "İhbarcılar ve Kongre Yeminli İfadeleri",
+    "summary": "Dr. Jeffrey Wigand ve sızan Brown & Williamson belgeleri amonyak temelli bağımlılık mühendisliğini ifşa etti."
+  },
+  {
+    "year": "1998",
+    "era": "Hukuk & Şeffaflık",
+    "region": "ABD",
+    "category": "hukuk",
+    "title": "Master Settlement Agreement (206 Milyar USD)",
+    "summary": "46 eyaletle dev tazminat uzlaşması imzalandı; şirketlerin gizli belgeleri kamu arşivine açıldı."
+  },
+  {
+    "year": "2003",
+    "era": "Küresel Politika",
+    "region": "Cenevre / Küresel",
+    "category": "hukuk",
+    "title": "WHO Tütün Kontrolü Çerçeve Sözleşmesi (FCTC)",
+    "summary": "Halk sağlığı tarihinin ilk bağlayıcı küresel antlaşması kabul edildi."
+  },
+  {
+    "year": "2008",
+    "era": "Ulusal Reform",
+    "region": "Türkiye",
+    "category": "hukuk",
+    "title": "4207/5727 Dumansız Hava Sahası",
+    "summary": "Tüm kapalı kamusal alanlarda sigara yasağı getirildi; ALO 171 Bırakma Hattı ve 2019'da düz paket uygulandı."
+  },
+  {
+    "year": "2016",
+    "era": "Uluslararası Tahkim",
+    "region": "Uruguay & Avustralya",
+    "category": "hukuk",
+    "title": "ISDS Tahkim Zaferleri & TP53 Mutasyon Haritası",
+    "summary": "Philip Morris'in tahkim davaları reddedildi; Science dergisinde yılda 150 akciğer DNA mutasyonu yayımlandı."
+  },
+  {
+    "year": "2022",
+    "era": "Güncel Dönem",
+    "region": "Küresel",
+    "category": "ekoloji",
+    "title": "Gezegen Krizi ve Yeni Nesil Nikotin Dalgası",
+    "summary": "WHO gezegensel yıkımı (4,5T izmarit, 600M ağaç) belgeledi; aromalı tek kullanımlık vape kısıtlamaları yayıldı."
+  }
+]

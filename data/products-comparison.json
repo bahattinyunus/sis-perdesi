@@ -1,0 +1,68 @@
+[
+  {
+    "id": "cigarette",
+    "name": "Klasik Fabrikasyon Sigara",
+    "temperature": "800–900 °C (Yanma / Piroliz)",
+    "mechanism": "Tütün yaprağı, kağıt ve katkıların tam yanması",
+    "toxins": "7.000+ kimyasal, 70+ IARC kanserojeni, katran, benzen, TSNA, Polonyum-210",
+    "coLoad": "Çok Yüksek (Hemoglobine O2'den ~200-250x güçlü bağlanır)",
+    "nicotineSpeed": "7–10 saniye (Amonyak ve şeker/asetaldehit katkılarıyla hızlandırılmış)",
+    "myth": "Filtre zararlı maddelerin çoğunu tutar.",
+    "reality": "Gaz fazındaki toksinler (~%92) ve ince partiküller filtreden geçer; kullanıcıların yarısı tütüne bağlı ölür."
+  },
+  {
+    "id": "rolling",
+    "name": "Elde Sarma / Katkısız Tütün",
+    "temperature": "800–900 °C (Yanma / Piroliz)",
+    "mechanism": "Katkısız dahi olsa bitkisel materyalin yüksek ısıda yanması",
+    "toxins": "Katran, karbonmonoksit, PAH, tütüne özgü nitrozaminler (NNK, NNN)",
+    "coLoad": "Çok Yüksek",
+    "nicotineSpeed": "7–10 saniye (Filtresiz içimde daha yüksek katran/nikotin alımı olabilir)",
+    "myth": "'Doğal ve katkısız' olduğu için zararsızdır.",
+    "reality": "Zararın ana kaynağı yanma (piroliz) reaksiyonudur; IARC'a göre kanserojen riski sürer."
+  },
+  {
+    "id": "vape",
+    "name": "Elektronik Sigara (Vape / Pod)",
+    "temperature": "150–300 °C (Sıvı Buharlaştırma)",
+    "mechanism": "PG/VG, nikotin tuzları ve aromaların metal bobinle aerosole dönüşmesi",
+    "toxins": "Formaldehit, akrolein, asetaldehit, bobinden sızan nikel/krom/kurşun, aroma kimyasalları",
+    "coLoad": "Düşük / İhmal Edilebilir",
+    "nicotineSpeed": "Hızlı (Özellikle nikotin tuzlarıyla boğaz yakmadan yüksek doz emilim)",
+    "myth": "Çıkan şey yalnızca masum su buharıdır.",
+    "reality": "Su buharı değil ultra ince kimyasal/metal aerosolüdür; genç beynini hassaslaştırır ve çift kullanımı tetikler."
+  },
+  {
+    "id": "htp",
+    "name": "Isıtılmış Tütün Ürünleri (HTP / IQOS)",
+    "temperature": "300–350 °C (Kontrollü Isıtma)",
+    "mechanism": "İşlenmiş tütün çubuğunun alevsiz kısmi pirolizi",
+    "toxins": "Tütüne özgü nitrozaminler (TSNA), formaldehit, akrolein, düşük düzey CO ve katran kalıntısı",
+    "coLoad": "Düşük–Orta (Yanmalı sigaradan düşük, sıfır değil)",
+    "nicotineSpeed": "Klasik sigaraya çok yakın (~10 saniye)",
+    "myth": "Yanma olmadığı için zararsızdır.",
+    "reality": "Kısmi piroliz gerçekleşir; WHO'ya göre uzun dönem hastalık azalması bağımsız kanıtla doğrulanmamıştır."
+  },
+  {
+    "id": "hookah",
+    "name": "Nargile",
+    "temperature": "Kömür Közü (~450–700 °C) + Su Haznesi",
+    "mechanism": "Tütün-melas karışımının kömür ısısıyla buharlaşıp sudan geçmesi",
+    "toxins": "Çok yüksek CO, benzen, ağır metaller, PAH, katran ve nikotin",
+    "coLoad": "Aşırı Yüksek (Kömür kaynaklı akut CO zehirlenmesi riski)",
+    "nicotineSpeed": "45–60 dakikalık seansta kümülatif yüksek yük (~100 sigara duman hacmi)",
+    "myth": "Su haznesi zehri süzer ve temizler.",
+    "reality": "Su yalnızca dumanı soğutarak daha derine çekilmesini sağlar; suda çözünmeyen kanserojenleri tutmaz."
+  },
+  {
+    "id": "pouch",
+    "name": "Nikotin Keseleri (Nicotine Pouches)",
+    "temperature": "Yanmasız (Oda Sıcaklığı)",
+    "mechanism": "Üst dudak ile diş eti arasından oral mukoza emilimi",
+    "toxins": "Yüksek konsantrasyonlu sentetik/saflaştırılmış nikotin, pH düzenleyiciler, tatlandırıcılar",
+    "coLoad": "Sıfır (Yanma yoktur)",
+    "nicotineSpeed": "Orta–Hızlı (Yüksek miligramlı ürünlerde kan nikotin zirvesi çok yüksektir)",
+    "myth": "Dumansız olduğu için tamamen güvenlidir.",
+    "reality": "Akciğer katranı içermese de şiddetli nikotin bağımlılığı, diş eti çekilmesi ve damar daralması yapar."
+  }
+]

@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
-"""Repository integrity, UTF-8 encoding, and Markdown link validator."""
+"""Repository integrity, UTF-8 encoding, JSON schema, and Markdown/HTML link validator."""
 
 from __future__ import annotations
 
+import json
 import re
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-CHECK_EXTENSIONS = {".md", ".html", ".css", ".js", ".yml", ".yaml", ".py"}
+CHECK_EXTENSIONS = {".md", ".html", ".css", ".js", ".yml", ".yaml", ".py", ".json"}
 LINK_PATTERN = re.compile(r"!?\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
+IMG_TAG_PATTERN = re.compile(r'<img\s+[^>]*src=["\']([^"\']+)["\']', re.IGNORECASE)
 FENCE_PATTERN = re.compile(r"```.*?```", re.DOTALL)
 
 
@@ -35,6 +37,7 @@ def strip_fenced_code(text: str) -> str:
 def validate_markdown_links(md_path: Path) -> list[str]:
     errors: list[str] = []
     content = strip_fenced_code(md_path.read_text(encoding="utf-8"))
+
     for match in LINK_PATTERN.finditer(content):
         target = match.group(1)
         if target.startswith(("http://", "https://", "mailto:", "#")):
@@ -47,6 +50,28 @@ def validate_markdown_links(md_path: Path) -> list[str]:
             errors.append(
                 f"{md_path.relative_to(ROOT)}: Broken link target '{target}'."
             )
+
+    for match in IMG_TAG_PATTERN.finditer(content):
+        target = match.group(1)
+        if target.startswith(("http://", "https://", "data:")):
+            continue
+        resolved = (md_path.parent / target).resolve()
+        if not resolved.exists():
+            errors.append(
+                f"{md_path.relative_to(ROOT)}: Broken <img> src target '{target}'."
+            )
+
+    return errors
+
+
+def validate_json_file(json_path: Path) -> list[str]:
+    errors: list[str] = []
+    try:
+        data = json.loads(json_path.read_text(encoding="utf-8"))
+        if not isinstance(data, (list, dict)) or len(data) == 0:
+            errors.append(f"{json_path.relative_to(ROOT)}: JSON must be a non-empty list or object.")
+    except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+        errors.append(f"{json_path.relative_to(ROOT)}: Invalid JSON ({exc}).")
     return errors
 
 
@@ -61,6 +86,10 @@ def main() -> int:
     for path in sorted(all_files):
         if path.suffix.lower() in CHECK_EXTENSIONS or path.name == ".editorconfig":
             errors.extend(check_utf8_no_bom(path))
+
+    json_files = [p for p in all_files if p.suffix.lower() == ".json"]
+    for jf in sorted(json_files):
+        errors.extend(validate_json_file(jf))
 
     md_files = [
         p
@@ -92,6 +121,13 @@ def main() -> int:
                     f"README.md: Document '{rel_posix}' is not referenced in README.md."
                 )
 
+    for jf in sorted(json_files):
+        rel_posix = jf.relative_to(ROOT).as_posix()
+        if rel_posix not in readme_text:
+            errors.append(
+                f"README.md: Dataset '{rel_posix}' is not referenced in README.md."
+            )
+
     if errors:
         print("Validation FAILED:")
         for err in errors:
@@ -99,7 +135,7 @@ def main() -> int:
         return 1
 
     print(
-        f"Validation PASSED: checked {len(all_files)} files and {len(md_files)} Markdown documents."
+        f"Validation PASSED: checked {len(all_files)} files, {len(md_files)} Markdown documents, and {len(json_files)} JSON datasets."
     )
     return 0
 
