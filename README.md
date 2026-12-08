@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/images/sis-perdesi-title-banner.jpg" alt="SİS PERDESİ — Tütün ve Sigaranın Çok Disiplinli Anatomisi" width="100%" />
+</p>
+
 # 🌫️ Sis Perdesi (`sis-perdesi`)
 
 > **Tütün ve Sigaranın Tarihsel, Biyokimyasal, Ekonomik-Ekolojik, Psikolojik, İslami ve Metafizik Anatomisi**
@@ -185,6 +189,8 @@ Tütün yalnızca bireysel bir sağlık krizi değil; devasa bir **küresel mali
 
 ### Geleneksel Sigara vs. Yeni Nesil Ürünler Karşılaştırması
 
+![Yeni Nesil Nikotin Tuzağı: E-Sigara, HTP ve Nargile İllüzyonu](assets/images/yeni-nesil-nikotin-tuzagi.jpg)
+
 | Ürün | Mekanizma / Isı | Yaygın Yanılgı | Bilimsel Gerçek |
 | :--- | :--- | :--- | :--- |
 | **Klasik / Sarma Sigara** | 800–900 °C piroliz | "Katkısız veya light daha az zararlıdır." | Telafi edici içim ve bitkisel yanma sonucu benzer kanserojen yükü. |
@@ -208,6 +214,8 @@ Tütün yalnızca bireysel bir sağlık krizi değil; devasa bir **küresel mali
 
 ## 🧩 5. Bağımlılık Psikolojisi, Kültür ve Tütün Kontrolü
 
+![Zihin Labirenti, Duman Zincirleri ve İrade Berraklığı](assets/images/psikoloji-zihin-ve-irade.jpg)
+
 Bağımlılığın sürmesi yalnızca reseptörlerden değil; zihnin ürettiği **bilişsel çarpıtmalardan** ve kültürel kodlamalardan beslenir:
 
 - **Bilişsel Çelişki ve Alışkanlık Döngüsü:** İçici, zararı bildiği halde devam etmek için 7 klasik rasyonalizasyona sığınır (*"stres azaltıyor", "tek sigaradan bir şey olmaz", "dedem 90 yıl yaşadı"*). **Prochaska & DiClemente'nin 5 Evresi**, **dürtü sörfü (*urge surfing*)** ve **Fagerström Bağımlılık Testi (FTND)** kişinin nerede durduğunu nesnel biçimde görmesini sağlar.
@@ -227,6 +235,8 @@ Bağımlılığın sürmesi yalnızca reseptörlerden değil; zihnin ürettiği 
 ---
 
 ## 🕌 6. İslami ve Fıkhi Perspektif
+
+![Mîzân, İlim ve Emanet Bilinci](assets/images/fikih-mizan-ve-emanet.jpg)
 
 Tütün, Asr-ı Saadet'ten yaklaşık on asır sonra Eski Dünya'ya ulaştığı için Kur'an ve Sünnet'te ismiyle geçmez. İslam hukukçuları hükmü **"El-hükmü ale'ş-şey'i fer'un an tasavvurihî"** (*hüküm, şeyin mahiyetini doğru bilmeye bağlıdır*) ilkesi gereği **kıyas**, **makâsıdü'ş-şerîa** ve **Mecelle kaideleriyle** belirlemiştir:
 
@@ -284,6 +294,8 @@ Tütünün ve dumanın tam olarak insanlık tarihinin son evresinde (sanayi ça�
 ---
 
 ## 🔓 9. Disiplinlerarası Sentez: Sis Perdesini Aralamak İçin 5 Katmanlı Çıkış
+
+![Özgürlük, İyileşme ve Temiz Nefes Ufku](assets/images/ozgurluk-temiz-nefes-banner.jpg)
 
 Depodaki tüm incelemeler tek bir pratik sonuca ulaşır: Sigara bırakma süreci yalnızca "dişini sıkmak" değil, beş katmanda eşzamanlı bir **özgürleşme operasyonudur**:
 
@@ -356,12 +368,17 @@ sis-perdesi/
 │   ├── index.html
 │   ├── styles.css
 │   └── app.js
-├── assets/images/                     # Depo için üretilmiş 5 özel editoryal görsel
-│   ├── sis-perdesi-hero.jpg
-│   ├── tarihce-zaman-tuneli.jpg
-│   ├── biyokimya-nefes-ve-beyin.jpg
-│   ├── ekoloji-gezegen-ve-izmarit.jpg
-│   └── maneviyat-nefes-i-rahmani.jpg
+├── assets/images/                     # Depo için üretilmiş 10 özel editoryal görsel
+│   ├── sis-perdesi-title-banner.jpg   # Tepe başlık banner'ı (SİS PERDESİ)
+│   ├── sis-perdesi-hero.jpg           # Ana tema kapak görseli
+│   ├── tarihce-zaman-tuneli.jpg       # 500 yıllık tarihsel kolaj
+│   ├── biyokimya-nefes-ve-beyin.jpg   # Akciğer ve sinaptik dönüşüm
+│   ├── ekoloji-gezegen-ve-izmarit.jpg # Gezegen ve izmarit kirliliği panoraması
+│   ├── yeni-nesil-nikotin-tuzagi.jpg  # E-sigara, HTP ve nargile illüzyonu
+│   ├── psikoloji-zihin-ve-irade.jpg   # Bilişsel zincirlerin kırılışı
+│   ├── fikih-mizan-ve-emanet.jpg      # Mîzân, ilim ve emanet bilinci
+│   ├── maneviyat-nefes-i-rahmani.jpg  # Anikonik avlu ve şafak ışığı
+│   └── ozgurluk-temiz-nefes-banner.jpg # İyileşme ve temiz nefes ufku
 ├── scripts/
 │   └── validate_repo.py               # Depo bütünlüğü, UTF-8 ve Markdown link denetleyicisi
 ├── tarihce/

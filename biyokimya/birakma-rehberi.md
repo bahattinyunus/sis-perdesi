@@ -2,6 +2,8 @@
 
 > [← Dopamin Döngüsü](dopamin-dongusu.md) | [Ana Sayfa](../README.md) | [Sonraki: Ekonomik Maliyet →](../ekonomi-ve-ekoloji/ekonomik-maliyet.md)
 
+![Özgürlük, İyileşme ve Temiz Nefes Ufku](../assets/images/ozgurluk-temiz-nefes-banner.jpg)
+
 Sigara bağımlılığı güçlü bir nörokimyasal döngü olsa da, insan bedeni ve beyni olağanüstü bir **iyileşme ve kendini yenileme (nöroplastisite)** kapasitesine sahiptir. Bu rehber, Dünya Sağlık Örgütü (WHO) ve klinik rehberlerin kanıta dayalı yöntemlerini özetler.
 
 > *"Sıhhatin korunmasında en birinci şart, solunan havanın temizliği ve dengesidir. Zira kalbe ve ruha en hızlı ulaşan unsur havadır; hava bozulduğunda bedenin mizacı da bozulur."*

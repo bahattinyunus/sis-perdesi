@@ -2,6 +2,8 @@
 
 > [← Bırakma Rehberi](biyokimya/birakma-rehberi.md) | [Ana Sayfa](README.md) | [Etkileşimli Araçlar →](docs/index.html)
 
+![Özgürlük, İyileşme ve Temiz Nefes Ufku](assets/images/ozgurluk-temiz-nefes-banner.jpg)
+
 Bu şablonu bilgisayarınıza kopyalayıp doldurabilir ya da çıktısını alarak kalemle takip edebilirsiniz. Amaç mükemmel olmak değil; **tetikleyicileri görünür kılmak**, **3–5 dakikalık kriz dalgalarını yönetmek** ve **nefesinizi geri almaktır**.
 
 ---

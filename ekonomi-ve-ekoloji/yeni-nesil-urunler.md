@@ -2,6 +2,8 @@
 
 > [← Ekolojik Tahribat](ekolojik-tahribat.md) | [Ana Sayfa](../README.md) | [Sonraki: Bağımlılık Psikolojisi →](../psikoloji-ve-sosyoloji/bagimlilik-psikolojisi.md)
 
+![Yeni Nesil Nikotin Tuzağı: E-Sigara, HTP ve Nargile İllüzyonu](../assets/images/yeni-nesil-nikotin-tuzagi.jpg)
+
 Geleneksel sigara satışları bilimsel kanıtlar ve yasal yasaklar nedeniyle baskı altına girdikçe, tütün ve nikotin endüstrisi aynı bağımlılık döngüsünü **"daha temiz", "teknolojik" ve "zararsız"** ambalajlarla yeniden pazarlamaya yönelmiştir. Bu bölüm; elektronik sigaralar, ısıtılmış tütün ürünleri, nargile ve nikotin keseleri hakkındaki yaygın mitleri bilimsel verilerle inceler.
 
 > *"Yeni nesil nikotin ürünleri agresif biçimde çocuklara ve gençlere pazarlanmaktadır. Elektronik sigaralar etkili bir sigara bırakma aracı olarak kanıtlanmamıştır; aksine gençler arasında yeni bir nikotin bağımlılığı dalgası başlatmaktadır."*

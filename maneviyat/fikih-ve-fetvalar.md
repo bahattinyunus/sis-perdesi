@@ -2,6 +2,8 @@
 
 > [← Kültür, Sinema ve Gençlik](../psikoloji-ve-sosyoloji/kultur-sinema-ve-genclik.md) | [Ana Sayfa](../README.md) | [Sonraki: Cinler, Koku ve İrade →](cinler-koku-ve-irade.md)
 
+![Mîzân, İlim ve Emanet Bilinci](../assets/images/fikih-mizan-ve-emanet.jpg)
+
 Tütün, Hz. Muhammed (s.a.v.) döneminden yaklaşık bin yıl sonra Eski Dünya'ya ulaştığı için Kur'an-ı Kerim'de ve sahih hadislerde doğrudan ismiyle geçmez. İslam hukukunda bu tür sonradan ortaya çıkan meseleler (*nevâzil*), **kıyas**, **istislah (maslahat)** ve **makâsıdü'ş-şerîa** (dinin beş temel koruma hedefi: can, akıl, din, nesil ve mal) ilkeleri çerçevesinde değerlendirilir.
 
 ---

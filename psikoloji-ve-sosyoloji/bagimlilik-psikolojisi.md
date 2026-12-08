@@ -2,6 +2,8 @@
 
 > [← Yeni Nesil Ürünler](../ekonomi-ve-ekoloji/yeni-nesil-urunler.md) | [Ana Sayfa](../README.md) | [Sonraki: Kültür, Sinema ve Gençlik →](kultur-sinema-ve-genclik.md)
 
+![Zihin Labirenti, Duman Zincirleri ve İrade Berraklığı](../assets/images/psikoloji-zihin-ve-irade.jpg)
+
 Sigara bağımlılığı yalnızca akciğerlerde veya kan dolaşımında yaşanan bir kimyasal süreç değildir; aynı zamanda insan zihninin kendi çelişkisini gizlemek için ördüğü **bilişsel savunma mekanizmalarının** ve otomatikleşmiş **alışkanlık döngülerinin** bir ürünüdür.
 
 > *"Merak, bilimin olduğu kadar alışkanlığın da anahtarıdır. Dürtüye direnmek ya da ona teslim olmak yerine, bedende o an gerçekte ne hissettiğinizi yargılamadan gözlemlediğinizde, zihnin otomatik döngüsü çözülmeye başlar."*
