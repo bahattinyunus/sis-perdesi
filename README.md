@@ -100,6 +100,12 @@ Bu depo, bilimsel gerçekler ile tarihsel gözlemleri, fıkhi hükümleri ve tas
 
 > **⚖️ Tarafsızlık ve Çoğulculuk İlkesi:** Bu depo hiçbir görüşü gizlemeyen, tarafsız bir araştırma arşividir. Tütün dumanının kanserojenliği ve nörobiyolojik bağımlılık mekanizmaları ampirik bilimle nesnel biçimde ortaya konurken; **farklı dünya kültürleri, dinler, filozoflar, şairler ve romancıların** tütüne yönelik savunucu, estetize edici, varoluşsal, ironik, trajik ve eleştirel bütün yaklaşımları da eşit özenle belgelenir.
 
+> *"İki nimet vardır ki insanların çoğu bunlar hususunda aldanmıştır: sıhhat (sağlık) ve boş vakit."*
+> — **Hz. Muhammed (s.a.v.)** (Buhârî, *Rikâk*, 1; Tirmizî, *Zühd*, 1)
+
+> *"Sigara 20. yüzyılda kendiliğinden yayılan bir salgın değildi; modern reklamcılık, bilimsel şüphe üretimi ve siyasal lobicilikle adım adım tasarlanmış bir salgındı."*
+> — **Allan M. Brandt**, *The Cigarette Century* (2007)
+
 ---
 
 ## 📜 2. Köken ve Tarihsel Süreç
@@ -128,14 +134,32 @@ flowchart LR
 | **1914–1954** | Savaşlar, PR ve Şüphe | Dünya savaşlarında ücretsiz askeri tayın, 1929'da **Edward Bernays**'ın *Torches of Freedom* kampanyası ve 1954 *A Frank Statement* bilimsel gerçeği perdeledi. |
 | **1998–2026** | Tazminat & Yeni Nesil | 1998'de ABD'de 206 milyar dolarlık *Master Settlement Agreement*, 2003'te WHO FCTC ve 2016 sonrası aromalı vape/HTP dalgası yaşandı. |
 
+> *"Yerliler, 'tütün' (tabaco) dedikleri kurutulmuş otları bir yaprağın içine sarıp bir ucunu yakıyor, diğer ucundan nefesleriyle içlerine çekiyorlar; bunun kendilerini uyuşturduğunu ve yorgunluklarını aldığını söylüyorlardı. Bu garip âdeti gören bizim İspanyollar ise bunda ne lezzet bulduklarını bir türlü anlayamıyorlardı."*
+> — **Bartolomé de las Casas**, *Historia de las Indias* (Kolomb'un 1492 Seyir Defteri'nden aktarım)
+
 > *"Göze iğrenç, buruna nefret verici, beyne zararlı, akciğere tehlikeli bir alışkanlık... O kara ve pis dumanı, cehennemin dipsiz çukurundan yükselen korkunç Kara Styx buharına en çok benzeyen şeydir."*
 > — **İngiltere Kralı I. James**, *A Counterblaste to Tobacco* (1604)
 
-> *"Merhum Sultan Murad Han zamanında bu uğurda nice başlar kesildiği halde halkın hevesi kırılmadı; zira insan tabiatı yasaklanana düşkündür. Akıl sahiplerine düşen, zararı nizam ve bilinçle tedricen azaltmaktır."*
+> *"Bu duman, bedenin doğal dengesini bozan, ağızda ve elbisede ağır bir koku bırakan, malı beyhude yere yakıp havaya savuran ve insanı kendisine esir eden yeni bir beladır."*
+> — **Ahmed er-Rûmî el-Akhisârî**, *Risâle fi'd-Duhân* (17. yüzyıl, kavramsal özet)
+
+> *"Padişahın kahvehaneleri yıktırıp tütünü kat'i surette yasaklaması ve yakalananlara aman vermemesi üzerine şehirde büyük bir korku hâsıl oldu. Gel gör ki müptela olanlar, ölüm korkusuna rağmen izbe köşelerde, hatta helâlarda bile gizlice tütün içmekten vazgeçemediler."*
+> — **Naima Mustafa Efendi**, *Târih-i Naîmâ* (17. yüzyıl, sadeleştirilmiş aktarım)
+
+> *"Merhum Sultan Murad Han zamanında bu uğurda nice başlar kesildiği halde halkın hevesi kırılmadı; zira insan tabiatı yasaklanana düşkündür (el-insânu harîsun alâ mâ muni'a). Akıl sahiplerine düşen, kılıç zoruyla önüne geçilemeyen bu işi nizam ve bilinçle tedricen azaltmaktır."*
 > — **Kâtip Çelebi**, *Mîzânü'l-Hak fî İhtiyâri'l-Ahak* (1656, sadeleştirilmiş aktarım)
 
-> *"Şüphe bizim ürünümüzdür; çünkü halkın zihninde var olan 'gerçekler bütünü' ile rekabet etmenin en iyi yolu budur."*
-> — **Brown & Williamson Tobacco Corp.**, gizli iç yazışma (1969)
+> *"Bana bu savaşı kazanmak için neye ihtiyacımız olduğunu soruyorsunuz. Cevabım şudur: Mermi kadar tütüne de ihtiyacımız var. Tütün, gündelik tayın kadar vazgeçilmezdir."*
+> — **General John J. Pershing**, ABD Seferi Kuvvetleri Komutanı (1917)
+
+> *"Kitlelerin örgütlü alışkanlıklarının ve kanaatlerinin bilinçli ve zekice manipüle edilmesi, demokratik toplumun önemli bir unsurudur. Toplumun bu görünmez mekanizmasını yönlendirenler, ülkemizin gerçek yönetici gücü olan görünmez bir hükümet oluştururlar."*
+> — **Edward Bernays**, *Propaganda* (1928)
+
+> *"Şüphe bizim ürünümüzdür; çünkü halkın zihninde var olan 'gerçekler bütünü' ile rekabet etmenin en iyi yolu budur. Aynı zamanda bir tartışma ortamı yaratmanın da aracıdır."*
+> — **Brown & Williamson Tobacco Corp.**, gizli iç yazışma (*Smoking and Health Proposal*, 1969)
+
+> *"Sigara yalnızca bireysel bir ölüm nedeni değil; tarihin en kârlı ticari ürünü uğruna bilimsel gerçeğin on yıllarca sistematik olarak gizlendiği, insan eliyle üretilmiş en büyük endüstriyel felakettir."*
+> — **Robert N. Proctor**, *Golden Holocaust: Origins of the Cigarette Catastrophe* (2011, kavramsal özet)
 
 > 📖 **Detaylı İncelemeler:**
 > - [Mezoamerika Ritüelleri ve Avrupa'ya Giriş](tarihce/mezoamerika-avrupa.md)
@@ -149,37 +173,188 @@ flowchart LR
 
 ![Farklı Kültürlerde ve Medeniyetlerde Tütün](assets/images/kulturler-dunya-haritasi.jpg)
 
-Tütün yalnızca tıbbi veya fıkhi bir mesele değil; beş kıtada bambaşka ritüellere, yasaklara, edebî eserlere ve felsefi tartışmalara konu olmuş küresel bir olgudur:
+Tütün yalnızca tıbbi, biyokimyasal veya fıkhi bir mesele değildir; beş kıtada ve beş yüzyıl boyunca girdiği her toplumun inancı, hukuku, estetiği, siyaseti ve gündelik hayatıyla çarpışarak bambaşka anlamlara bürünmüş küresel bir aynadır. Kimi coğrafyalarda kutsal bir barış ritüeli, kimi imparatorluklarda ölüm cezasıyla yasaklanan bir fesat unsuru, kimi zaman sömürge tekeline karşı sivil bir direniş aracı, düşünce ve edebiyat tarihinde ise hazzın, melankolinin, varoluşsal özgürlüğün, ironinin, trajedinin ve ahlaki eleştirinin odağı olmuştur.
 
-### Dünya Kültürleri ve İnanç Geleneklerinden Kesitler
-- **Amerika Yerlileri:** *Chanupa* (kutsal barış çubuğu) ve *Mapacho* törenleri; günümüzde ticari/katkılı sigarayı kutsal gelenekten ayıran *Keep Tobacco Sacred* yaklaşımı.
-- **Japonya (Edo) & Çin (Ming/Qing):** Tokugawa ve Chongzhen yasaklarına rağmen doğan zarif ***kiseru*** (*tabako-bon*) kültürü ile Qing sarayının sanat eseri enfiye şişeleri (*biyan hu*).
-- **İran (1891–1892 Tönbeki Boykotu):** Mîrzâ Hasan Şîrâzî'nin fetvasıyla şah sarayında bile nargilelerin kırıldığı ve İngiliz tütün tekelini iptal ettiren tarihi sivil direniş.
-- **Rusya & Hindistan:** Çar Mihail Romanov'un 1634 ve Babür İmparatoru Cihangir'in 1617 yasaklarına karşılık 1697'de I. Petro'nun (Deli Petro) Batılılaşma hamlesiyle tütünü yasallaştırması; Sihizm'de ise kesin yasak (*Kurahit*).
+### 3.1. Dünya Kültürleri, İnanç Gelenekleri ve Tarihsel Coğrafyalar
 
-### Aydınlar, Filozoflar ve Yazarlar Sigara İçin Ne Dedi?
+- **Kuzey ve Güney Amerika Yerli Kültürleri (*Chanupa* & *Mapacho*):** Avrupa temasından binlerce yıl önce Amerika yerlileri (Lakota, Maya, Aztek ve Amazon toplulukları) tütünü gündelik bir keyif maddesi değil, kutsal bir bitki olarak konumlandırdı. Ova yerlilerinde ***Chanupa*** (kutsal barış çubuğu) kabileler arası ateşkes, yemin ve dua ayinlerinin merkeziydi; Amazon havzasında ise geleneksel şifacılar (*curanderos*) saf *Nicotiana rustica* yapraklarını (***Mapacho***) arınma ve koruma törenlerinde kullandı. Günümüzde *Keep Tobacco Sacred* gibi Yerli Amerikan halk sağlığı inisiyatifleri, törensel saf bitki geleneği ile kimyasal katkılı endüstriyel sigaralar arasındaki keskin ayrımı özellikle vurgular.
+- **Japonya (Edo Dönemi) & Çin (Ming–Qing):** Portekizli denizcilerle 16.–17. yüzyıl eşiğinde Uzak Doğu'ya ulaşan tütün, Tokugawa Şogunluğu'nun (1609–1616) yangın ve pirinç tarlalarının azalması gerekçeli yasaklarına ve Ming İmparatoru Chongzhen'in (1630'lar–1640'lar) ölüm cezalı fermanlarına rağmen toplumda yer edindi. Japonya'da yasakların gevşemesiyle bambu ve metal işçiliğinin ürünü ince uzun ***kiseru*** pipoları ile misafirperverliğin sembolü ***tabako-bon*** (tütün ve köz tepsisi) kültürü doğdu ve *ukiyo-e* tahta baskılarına yansıdı. Çin'de ise Qing hanedanlığı döneminde duman yerine buruna çekilen enfiye seçkinlerin statü simgesine dönüştü; yeşim taşı, porselen ve içten boyalı camdan üretilen minyatür enfiye şişeleri (***biyan hu***) el sanatlarının başyapıtları arasına girdi (20. yüzyıldan itibaren ise karton sigara ikramı toplumsal ağlarda/*guanxi* saygı göstergesi olarak kodlandı).
+- **İran (Safevîler & 1891–1892 Tönbeki Boykotu):** Safevî Şahı I. Abbas askerî disiplini bozduğu gerekçesiyle sert yasaklar uygulasa da ***qalyan*** (nargile) kısa sürede İran kahvehanelerinin ve konaklarının vazgeçilmezine dönüştü. 1891'de Kaçar Şahı Nâsırüddin Şah'ın ülkenin tüm tütün üretim, satış ve ihracat tekelini 50 yıllığına bir İngiliz şirketine (Major Talbot imtiyazı) devretmesi üzerine büyük müçtehit **Mîrzâ Hasan Şîrâzî** tarihi bir boykot fetvası yayımladı. Fetvanın ardından tüm ülkede ve **bizzat şahın kendi sarayında dahi nargileler kırıldı**; boykot İngiliz tekelinin iptalini sağlayarak modern Ortadoğu tarihinin ilk büyük sivil direnişlerinden birine dönüştü.
+- **Rusya (Çar Mihail vs. I. Petro) & Hindistan (Cihangir, *Bidi*, Sihizm):** Çar Mihail Romanov 1634'te büyük ahşap şehir yangınları ve Ortodoks Kilisesi'nin tepkisi nedeniyle tütünü kırbaç, burun kesme ve Sibirya sürgünü cezalarıyla yasakladı; buna karşılık 1697'de Avrupa'dan dönen **I. Petro (Deli Petro)** hem Batılılaşma hamlesi hem de donanma/ordu bütçesine vergi geliri sağlamak amacıyla yasağı kaldırıp İngiliz tüccarlara satış imtiyazı tanıdı. Güney Asya'da ise Babür İmparatoru **Cihangir** 1617'de tütünü *"insanların mizacını ve zihnini bozan bir illet"* diyerek yasakladı (*Tüzük-i Cihângîrî*). Bölgede zamanla *hukkah*, *tendu* yaprağına sarılı ***bidi*** ve çiğneme karışımları (*paan / gutkha*) yaygınlaşırken; **Sihizm** 1699'dan itibaren vaftizli Sihler (*Khalsa*) için tütünü dört büyük yasaktan (*Kurahit*) biri saydı.
 
-| Perspektif | Temsilciler | Öne Çıkan Bakış Açısı |
+> *"Kutsal çubuk (Chanupa) sıradan bir eğlence ya da günlük bağımlılık aracı değildir; ondan yükselen duman yalnızca doğruluk, barış ve dua anlarında gökyüzüne sunulan bir yemindir."*
+> — **Kuzey Amerika Yerli Geleneği** (*Keep Tobacco Sacred* ilkesi özeti)
+
+> *"Edo şehrinin misafirperverliğinde küçük bir kiseru piposu ve tütün tepsisi, sohbetin zamanını yavaşlatan ve konuğa hürmeti gösteren zarif bir eşlikçidir."*
+> — **Japonya Edo Dönemi *Tabako-bon* Geleneği** (kültürel özet)
+
+> *"Tütün kullanımının yarattığı zarar ve halkın mizacında açtığı bozulma açıkça görüldüğünden, memleketimizde bu maddenin içilmesi kesinlikle yasaklanmıştır."*
+> — **Babür İmparatoru Cihangir**, *Tüzük-i Cihângîrî* (1617 tütün yasağı fermanı özeti)
+
+> *"Bugün tütün ve tönbeki kullanımı, İmam-ı Zaman'a savaş açmak hükmündedir."*
+> — **Âyetullah Mîrzâ Hasan Şîrâzî**, 1891 İran Tönbeki Boykotu Fetvası
+
+> *"Eski yasaklar ne kadar sert olursa olsun, tütünü yasallaştırıp vergi ve ticaret nizamına bağlamak modernleşen bir devletin donanmasına ve hazinesine güç katacaktır."*
+> — **Rus Çarı I. Petro (Deli Petro)**, 1697 tütün reformu gerekçesi (tarihsel özet)
+
+> *"Vaftizli bir Sih için tütün (tamaku) dört büyük yasaktan biridir; zira beden ve zihin berraklığı korunmadan ruhsal disiplin ayakta kalamaz."*
+> — **Sihizm *Rahit Maryada* Geleneği**
+
+#### Dünya Dinleri ve İnanç Geleneklerinin Tütüne Bakışı
+
+| Gelenek / İnanç | Temel Tarihsel ve Güncel Yaklaşım | Dayanak İlke |
 | :--- | :--- | :--- |
-| **Savunan & Estetize Edenler** | **Molière, Oscar Wilde, Baudelaire, Einstein, Sartre, Chesterton, Tolkien, Richard Klein** | Kusursuz/tatminsiz haz, melankolik ilham, sakin yargı (*pipo*), zamanı düzenleyen *"sahiplenici yok etme"* ve bireysel sivil özgürlük. |
-| **İronik & Trajik Tanıklar** | **Italo Svevo, Sigmund Freud, Mark Twain, Christopher Hitchens, Yul Brynner** | *"Son sigara" (ultima sigaretta)* paradoksu, 30+ çene ameliyatına rağmen puroyu bırakamama ve son nefesteki açık uyarılar. |
-| **Ahlaki & Zihinsel Eleştirmenler** | **Lev Tolstoy, Balzac, Goethe, Mahatma Gandhi, Mehmed Âkif, Yûsuf Nâbî** | Vicdanın sesini uyuşturma eleştirisi, zihinsel tembellik, öz-denetim (*swaraj*) ve kahvehane ataleti eleştirisi. |
-| **Türk Edebiyatında İki Damar** | **Nâbî & Mehmed Âkif** vs. **Tanpınar, Sait Faik, Orhan Veli, Oğuz Atay** | Bir yanda toplumsal atalet ve israf eleştirisi; diğer yanda Boğaz kahvehanelerinin sükûneti ve modern insanın yalnızlık imgesi. |
-| **Resim, Sinema & Müzik** | **Van Gogh, René Magritte, Hollanda *Vanitas*, *The Insider*, *Thank You for Smoking*** | Ölüm/geçicilik sembolizmi (*"Bu bir pipo değildir"*), ihbarcı dramaları, lobicilik hicvi ve Anadolu Reji/Kolcu türküleri. |
+| **İslam** | İlk dönemde ihtilaf ve *tahrimen mekruh*; modern tıbbın kanserojenliği kesinleştirmesiyle çağdaş kurullarda (Diyanet, Ezher vb.) **haram**. | *Hıfzu'n-nefs*, *lâ darar*, *habâis*, *tebzîr* ([Fıkıh ve Fetvalar](maneviyat/fikih-ve-fetvalar.md)). |
+| **Hıristiyanlık** | Papa VIII. Urban (1642) kilisede yasakladı. Günümüzde Katolik/Protestan ana akımında sağlık uyarısı; Yedinci Gün Adventistleri ve Mormonlarda (LDS *Word of Wisdom*) **kesin yasak**. Buna karşın Chesterton ve C.S. Lewis pipoyu sivil özgürlük çerçevesinde savunmuştur. | Bedenin "Kutsal Ruh'un tapınağı" olması (1. Korintliler 6:19) vs. kişisel irade ve ölçülülük. |
+| **Yahudilik** | 18.–19. yy'da pek çok haham izin verdi; modern tıbbi bulgulardan sonra çağdaş Ortodoks ve Muhafazakâr otoritelerin büyük çoğunluğu **yasak** kabul eder. | *Pikuach Nefesh* (canı ve sağlığı koruma yükümlülüğü — Tesniye 4:15). |
+| **Sihizm** | Vaftizli Sihler (*Khalsa*) için tütün kesinlikle yasaktır (*Kurahit*). | 1699'da Guru Gobind Singh tarafından konulan arınma ve disiplin kuralları. |
+| **Budizm** | Doğrudan tütün metni yoksa da çağdaş Budist okulların çoğu tütün bağımlılığını zihin berraklığını bulandıran bir bağlanma (*tanha*) olarak reddeder. | Beşinci İlke (farkındalığı bulandıran maddelerden kaçınma) ve *ahimsa*. |
+| **Yerli Amerikan Ruhaniyeti** | Saf bitkinin törensel kullanımı kutsaldır; ticari/katkılı sigaralar geleneğin tahrifi ve sağlık tehdidi olarak reddedilir. | Törensel emanet ve doğayla uyum. |
+
+---
+
+### 3.2. Kim Ne Dedi? Aydınlar, Filozoflar ve Yazarların Çoğulcu Panoraması
+
+Avrupa kahvehanelerinden Paris ve Viyana bohem salonlarına, Oxford edebiyat çevrelerinden İstanbul'un Boğaz kahvelerine kadar tütün, beş asırdır birbirine taban tabana zıt yorumların odağında yer almıştır:
+
+| Perspektif | Öne Çıkan Temsilciler | Temel Yaklaşım |
+| :--- | :--- | :--- |
+| **Savunan & Estetize Edenler** | **Molière, Oscar Wilde, Baudelaire, Kipling, Einstein, Sartre, Chesterton, Tolkien, C.S. Lewis, Richard Klein** | Kusursuz/tatminsiz haz, melankolik ilham, sakin yargı (*pipo*), zamanı düzenleyen *"sahiplenici yok etme"*, sivil özgürlük ve *"yüce" (sublime)* estetik. |
+| **İronik & Trajik Tanıklar** | **Mark Twain, Italo Svevo, Sigmund Freud, George Bernard Shaw, Christopher Hitchens, Yul Brynner** | *"Son sigara" (ultima sigaretta)* döngüsü, 30+ çene ameliyatına rağmen puroyu bırakamama, kölelik itirafı ve ölüm döşeğindeki açık uyarılar. |
+| **Ahlaki & Zihinsel Eleştirmenler** | **Lev Tolstoy, Honoré de Balzac, Johann Wolfgang von Goethe, Mahatma Gandhi** | Vicdanın sesini uyuşturma eleştirisi, zihinsel körelme, saf hava/nezaket savunusu ve öz-denetim (*swaraj*). |
+| **Türk Edebiyatında İki Damar** | **Peçevi, Evliya Çelebi, Kâtip Çelebi, Nâbî, Mehmed Âkif** vs. **Tanpınar, Sait Faik, Orhan Veli, Nâzım Hikmet, Cemal Süreya, Oğuz Atay** | Bir yanda hikemî israf eleştirisi ve kahvehane ataletine itiraz; diğer yanda kültürel hafıza, gündelik hüzün ve modern yabancılaşma. |
+| **Resim, Sinema & Müzik** | **Hollanda *Vanitas*, Van Gogh, Cézanne, Magritte, *Casablanca*, *The Insider*, *Thank You for Smoking*, Anadolu Türküleri** | Geçicilik ve ölüm sembolizmi, dil-imge felsefesi, karizma kodlaması, lobicilik hicvi ve Reji/Kolcu ağıtları. |
+
+#### A. Savunanlar, Estetize Edenler ve Felsefi Anlam Yükleyenler
+
+Tarih boyunca pek çok yazar, şair ve filozof tütünü —özellikle pipo ve puroyu— zihinsel sükûnetin, edebî ilhamın, modern hazzın, dostluk sohbetinin ya da bireysel sivil özgürlüğün bir sembolü olarak yüceltmiştir:
+
+- **Molière (*Don Juan*, 1665):** Oyunun açılışında uşak Sganarelle'in ağzından tütüne tarihin en meşhur edebi övgülerinden birini yazar.
+- **Oscar Wilde (*Dorian Gray'in Portresi*, 1891):** Estetizm akımının öncüsü Wilde, sigarayı tam da geçici ve insanı daima yeni bir arzuya açık bırakan doğasıyla kusursuz bir haz nesnesi olarak kurgular.
+- **Charles Baudelaire (*Kötülük Çiçekleri* — *"La Pipe"*):** Pipoyu şairin yorgun ruhunu okşayan ve acılarını mavi bir dumanla uyutan vefalı bir yoldaş olarak kişileştirir.
+- **Rudyard Kipling (*"The Betrothed"*, 1886):** 19. yüzyıl Britanya puro kültürünü mizahi ve abartılı bir dille över.
+- **Albert Einstein (1950):** Yaşam boyu pipo içen fizikçi, 1950'de Montreal Pipo İçicileri Kulübü'nün onursal üyeliğini kabul ederken pipoyu sakin ve nesnel yargıyla ilişkilendirir.
+- **Jean-Paul Sartre (*Varlık ve Hiçlik*, 1943):** Gençliğinde ağır bir tiryaki olan Sartre, tütün içmeyi nesneyi yakıp duman haline getirerek kendi içine çekme —yani **"sahiplenici yok etme" (*destructive appropriation*)**— ve zamanı bölerek bilince özgürlük alanı açma eylemi olarak çözümler.
+- **Oxford *Inklings* Çevresi (G. K. Chesterton, J. R. R. Tolkien, C. S. Lewis):** Oxford'da *The Eagle and Child* buluşmalarında pipoyu dostluk ve tefekkürle özdeşleştirdiler. Tolkien *Yüzüklerin Efendisi* evreninde "pipo otunu" (*pipe-weed*) Shire huzurunun simgesi yaparken, Chesterton ve Lewis yasakçılığa karşı bireysel özgürlükleri savundu.
+- **Richard Klein (*Cigarettes Are Sublime*, 1993):** Sigaranın ölümcül zararına rağmen, tam da bu karanlık ve tehlikeli doğasıyla 20. yüzyıl sanatında nasıl estetik bir **"yüce" (*sublime*)** cazibe ürettiğini inceler.
+
+> *"Aristoteles ve bütün filozoflar ne derse desin, dünyada tütün gibisi yoktur; o, saygın insanların tutkusudur ve tütün olmadan yaşayan kimse yaşamayı hak etmez. Yalnızca ruhu ferahlatıp arındırmakla kalmaz, kalbi de erdeme ve cömertliğe alıştırır."*
+> — **Molière**, *Don Juan* (1665, 1. Perde 1. Sahne — Sganarelle'in tiradından aktarım)
 
 > *"Sigara, kusursuz bir hazzın kusursuz örneğidir. Enfestir ve insanı tatmin olmamış bırakır. Bundan daha fazla ne isteyebilirsiniz ki?"*
-> — **Oscar Wilde**, *Dorian Gray'in Portresi* (1891)
+> — **Oscar Wilde**, *Dorian Gray'in Portresi* (1891, Lord Henry Wotton)
+
+> *"Ben bir yazarın piposuyum; gökyüzü gibi mavi bir duman sararım efendimin etrafını ve çalışmaktan yorulan ruhunu okşayıp acılarını uyuturum."*
+> — **Charles Baudelaire**, *Kötülük Çiçekleri* ("La Pipe" şiirinden düzyazı aktarım)
+
+> *"Bir kadın yalnızca bir kadındır, ama iyi bir puro gerçek bir duman şölenidir."*
+> — **Rudyard Kipling**, *"The Betrothed"* (1886)
 
 > *"Pipo içmenin, tüm insani meselelerde bir ölçüde sakin ve nesnel bir yargıya katkı sağladığına inanıyorum."*
 > — **Albert Einstein**, Montreal Pipo İçicileri Kulübü'ne mesajı (1950)
 
+> *"Sigara içmek, dünyanın bir parçasını yakıp duman halinde kendi içine çekerek nesneyi 'sahiplenici yok etme' eylemidir; aynı zamanda zamanı parçalara bölerek bilince bir özgürlük alanı açar."*
+> — **Jean-Paul Sartre**, *Varlık ve Hiçlik* (1943, kavramsal özet)
+
+> *"İnsanın elinden masum bir keyfi ve dost meclislerinin sıcak dumanını zorla almaya kalkan katı yasakçılık, çoğu zaman iyileştirmek istediği alışkanlıktan daha büyük bir özgürlük kaybına yol açar."*
+> — **G. K. Chesterton**, sivil özgürlükler ve pipo kültürü üzerine yazılarından kavramsal özet
+
+> *"Uzun bir yolculuğun ardından oturup pipo otunu yakmak, en fırtınalı günlerin ortasında bile insana yuvayı, barışı ve sade bir dostluk sofrasını hatırlatır."*
+> — **J. R. R. Tolkien**, *Yüzüklerin Efendisi* ("Pipo Otu" geleneğinden kavramsal özet)
+
+> *"Bırakın insanlar kendi dumanlarının bedelini kendileri hesaplasın; çünkü devletin her küçük keyfe dadılık etmeye başlaması özgür bireyin sonudur."*
+> — **C. S. Lewis**, devlet paternalizmi ve ahlakçılık eleştirisi bağlamında kavramsal özet
+
+> *"Bir insan sigarasını bırakmıyorsa, bunun nedeni yalnızca bağımlılık değildir; tütün, tehlikeli ve ölümcül doğasına rağmen modern edebiyatta estetik bir 'yüce' (sublime) ve melankolik cazibe üretmiştir."*
+> — **Richard Klein**, *Cigarettes Are Sublime* (1993, kavramsal özet)
+
+#### B. Bağımlılıkla Yüzleşenler: İronik ve Trajik Tanıklıklar
+
+Birçok ünlü isim ise tütünle kurduğu tutkulu bağın zamanla nasıl çaresiz bir esarete, ertelenmiş kararlara ve ağır bedensel bedellere dönüştüğünü bizzat kendi hayatıyla kayda geçirmiştir:
+
+- **Mark Twain (1835–1910):** Bırakıp yeniden başlama döngüsünü keskin bir mizahla özetlemiştir.
+- **Italo Svevo (*Zeno'nun Bilinci*, 1923):** Roman kahramanı Zeno üzerinden **"son sigara" (*ultima sigaretta*)** psikolojisini işler: İnsan yarın bırakacağına inandığı an, elindeki sigaraya sahte bir zafer ve özgürlük tadı yükler ve bu yüzden bırakmayı ömür boyu erteler.
+- **Sigmund Freud (1856–1939):** Günde yaklaşık 20 puro içen Freud, ağız ve çene kanseri nedeniyle 30'dan fazla ameliyat geçirmesine ve protez çene kullanmasına rağmen doktorların yasağına uyamadı.
+- **George Bernard Shaw (1856–1950):** Alışkanlığın "zevk" maskesi altında nasıl bir köleliğe dönüştüğünü vurgulamıştır.
+- **Christopher Hitchens (*Mortality*, 2012):** Yıllarca sigara ve viskiyi bireysel özgürlük adına savunduktan sonra yakalandığı yemek borusu kanseri sürecini tüm açıklığıyla yazdı.
+- **Yul Brynner (1920–1985):** İkonik aktör, akciğer kanserinden ölümünün ardından yayımlanmak üzere kameraların karşısına geçip doğrudan tek bir uyarı bıraktı.
+
+> *"Sigarayı bırakmak dünyanın en kolay işidir; bunu çok iyi biliyorum çünkü tam bin kez bıraktım."*
+> — **Mark Twain**
+
+> *"Her sigarayı 'son sigara' (ultima sigaretta) ilan ederim; çünkü yarın bırakacağımı düşündüğüm an, o gün içtiğim sigara bana dünyadaki bütün sigaralardan daha lezzetli gelir."*
+> — **Italo Svevo**, *Zeno'nun Bilinci* (1923, kavramsal aktarım)
+
+> *"Otuzdan fazla ameliyat geçirdim, acı içindeyim ve doktorlar yasaklıyor; ama puro olmadan düşünemiyor ve çalışamıyorum."*
+> — **Sigmund Freud**, mektupları ve yaşam tanıklıklarından kavramsal özet (1923–1939)
+
+> *"Sigara içmeyi seviyorum ama tütünü bıraktığımda kendimi yeniden doğmuş gibi hissediyorum; insanı kendine köle eden bir alışkanlığa 'zevk' demek büyük bir yanılgıdır."*
+> — **George Bernard Shaw**, sağlık ve alışkanlık üzerine sözlerinden kavramsal özet
+
+> *"Yaşamım boyunca sigaranın ve içkinin risklerini bilerek savundum; fakat hastalık kapıyı çaldığında bedenin ödediği faturanın hiçbir felsefi kılıf tanımadığını bütün çıplaklığıyla gördüm."*
+> — **Christopher Hitchens**, *Mortality* (2012, kavramsal özet)
+
+> *"Artık ben aranızda değilim; size şunu söylemek istiyorum: Ne yaparsanız yapın, sakın sigara içmeyin."*
+> — **Yul Brynner**, akciğer kanserinden vefatı sonrası yayımlanan kamu spotu (1985)
+
+#### C. Keskin Ahlaki, Zihinsel ve Toplumsal Eleştiri Getirenler
+
+Modern epidemiyolojik istatistikler henüz ortaya çıkmadan önce dahi önemli düşünürler tütünü vicdan, zihin berraklığı, temizlik ve öz-denetim üzerinden eleştirmiştir:
+
+- **Lev Tolstoy (*"İnsanlar Neden Kendilerini Uyuştururlar?"*, 1890):** Tütün ve diğer keyif verici maddelerin, insanın kendi vicdanının sesini ve ahlaki sorumluluklarını bastırmak için kullanıldığını savundu.
+- **Honoré de Balzac (*Modern Uyarıcılar Üzerine İnceleme*, 1839):** Kendisi yoğun kahve tüketmesine rağmen tütünün zihinsel inceliği körelttiğini ve sinir sistemini uyuşukluğa sürüklediğini yazdı.
+- **Johann Wolfgang von Goethe:** Dumanlı ortamlardan kaçınarak tütünün hem havayı hem nezaketi zedelediğini dile getirdi.
+- **Mahatma Gandhi (*Gerçekle Deneylerimin Hikâyesi*, 1927):** Gençliğinde izmarit toplayıp gizlice sigara içerken evden para aşırmaya kadar sürüklendiğini fark edince babasına itirafta bulunmuş; bu kırılma anını özyönetim (*swaraj*) ve dürüstlük ilkesinin başlangıcı saymıştır.
+
 > *"İnsanlar neden kendilerini uyuştururlar? Doğru olmayan bir şey yapacakları zaman vicdanlarının sesini bastırmak için; işte tam o anda bir sigara yakar ve zihinlerini dumanla örterler."*
 > — **Lev Tolstoy**, *"İnsanlar Neden Kendilerini Uyuştururlar?"* (1890, kavramsal aktarım)
+
+> *"Tütün, insan beyninin ince ve berrak çalışma gücünü sinsice köreltir; bedeni uyuşukluğa, ruhu ise sessiz bir tembelliğe sürükler."*
+> — **Honoré de Balzac**, *Modern Uyarıcılar Üzerine İnceleme* (1839, kavramsal özet)
+
+> *"Dumanın doldurduğu bir odada ne temiz nefes kalır ne de incelik; doğanın saf havasını bozan her alışkanlık insan ruhunun berraklığına gölge düşürür."*
+> — **Johann Wolfgang von Goethe**, sohbet ve mektuplarından kavramsal özet
+
+> *"Gençliğimde özendiğim o gizli sigara alışkanlığı beni evden para aşırmaya kadar sürüklediğinde, kurtuluşun tek yolunun hatamı babama dürüstçe itiraf etmek ve irademi özgürleştirmek olduğunu anladım."*
+> — **Mahatma Gandhi**, *Gerçekle Deneylerimin Hikâyesi* (Otobiyografi özeti)
+
+#### D. Türk Düşünce ve Edebiyatında İki Damar: Eleştiriden Modern Yalnızlığa
+
+Türk tarih, düşünce ve edebiyat geleneğinde de tek sesli değil, birbirini dengeleyen ve çarpıştıran iki güçlü çizgi vardır:
+
+- **Eleştirel, Tarihsel ve Hikemî Damar:** **Peçevi İbrahim Efendi** 17. yüzyılda tütünün Osmanlı şehirlerine girişini ve kahvehaneleri kaplayan ağır dumanını sertçe kınarken; **Evliya Çelebi** yasak döneminde tiryakilerin ölüm korkusuna rağmen küp ve kuyu diplerinde içmeye devam edişini gözlemler (**Kâtip Çelebi** ise 2. bölümde alıntılandığı üzere kılıç zoru yerine tedrici bilinç önerir). **Yûsuf Nâbî** (*Hayriyye*) tütünü hem malın ateşe verilmesi hem de temiz nefesin israfı olarak görür. **Mehmed Âkif Ersoy** (*Safahat* — *"Mahalle Kahvesi"*) ise kahvehanelerin dumanlı, hareketsiz atmosferini toplumsal geri kalmışlığın ve zaman israfının sembolü olarak eleştirir.
+- **Estetik Hafıza, Gündelik Hayat ve Modern Melankoli Damarı:** **Ahmet Hamdi Tanpınar** (*Beş Şehir*, *Huzur*) eski İstanbul kahvehanelerindeki nargile fokurtusunu kaybolan zamanın sükûnetli bir dekoru olarak anar. **Sait Faik Abasıyanık** Burgazada kıyı kahvelerinde sıradan insanların yalnızlığını ve dertleşmesini sigara eşliğinde insani bir sıcaklıkla anlatır. **Orhan Veli Kanık**, **Nâzım Hikmet** ve **Cemal Süreya** şiirlerinde sigara kâh emeğin ve yoksulluğun, kâh hücredeki zaman sayacının, kâh şehirli hüznün gündelik bir imgesine dönüşür. **Oğuz Atay**'ın *Tutunamayanlar* evreninde ise sigara, kalabalıklar içinde iletişimsiz kalan modern bireyin elini nereye koyacağını bilemediği varoluşsal huzursuzluğunun sahne nesnesidir.
+
+> *"İngiliz kâfirleri, Hicri 1009 senesinde tütün denilen o kerih otu memleketimize getirdiler. Öyle bir hale geldi ki kahvehanelerde o murdar dumanın kesafetinden insanlar birbirini göremez oldu. Sokaklarda ve pazarlarda dahi ellerinden çubukları düşmez, birbirlerinin yüzüne o pis dumanı üfler, evlerinin içini ve üstlerini başlarını kokuturlardı."*
+> — **Peçevi İbrahim Efendi**, *Peçevi Tarihi* (17. yüzyıl, sadeleştirilmiş aktarım)
+
+> *"Yasak devrinde tütün müptelaları korkudan bacalardan duman çıkmasın diye küp ve kuyu diplerinde gizlenir, canları pahasına o acı dumanı çekmekten geri durmazlardı."*
+> — **Evliya Çelebi**, *Seyahatnâme* (17. yüzyıl İstanbul gözlemleri özeti)
+
+> *"Ne belâdır ki kokuşmuş bir dumanı zevk sanıp akçeni ateşe verir, temiz nefesini ve vaktini havaya savurursun."*
+> — **Yûsuf Nâbî**, *Hayriyye* (17. yüzyıl Osmanlı hikemî şiirinden sadeleştirilmiş özet)
+
+> *"Mahalle kahvesi ki hâlâ Şark'ın o tembel, dumanlı ve hareketsiz uykusunu temsil eder; orada vakit de nefes de ömür de boşuna tükenir."*
+> — **Mehmed Âkif Ersoy**, *Safahat* ("Mahalle Kahvesi" şiirinden kavramsal özet)
+
+> *"Eski İstanbul kahvehanelerinde nargilelerin fokurtusu ve yükselen duman, geçmiş zamanın ağırbaşlı sükûnetini ve şehrin kaybolan hafızasını hatırlatan bir dekor gibiydi."*
+> — **Ahmet Hamdi Tanpınar**, *Beş Şehir* / *Huzur* çizgisinden kavramsal özet
+
+> *"Burgazada'nın bir kıyı kahvesinde yakılan sigara, yalnız bir balıkçının ya da memurun derdini denize anlatırken eline aldığı en sessiz arkadaştır."*
+> — **Sait Faik Abasıyanık**, İstanbul hikâyeciliği geleneğinden tematik özet
+
+> *"Modern insan kalabalıkların ortasında ne diyeceğini ve ellerini nereye koyacağını bilemediğinde, bir sigara yakarak kendi yalnızlığına ince bir duman perdesi çeker."*
+> — **Oğuz Atay**, *Tutunamayanlar* çizgisinden tematik analiz özeti
+
+#### E. Resim, Sinema ve Müzikte Tütün İmgeleri
+
+Görsel sanatlar, sinema ve müzik de tütünün bu çok katmanlı doğasını kendi dillerine tercüme etmiştir: 17. yüzyıl **Hollanda Altın Çağı *vanitas*** natürmortları sönmüş bir pipoyu ve yükselen dumanı ömrün çabuk uçup giden nefesi olarak resmederken; **Vincent van Gogh** *Yanan Sigaralı Kafatası* (1886) tablosunda gençlik ile ölüm arasındaki kara mizahı çarpıcı biçimde çizer. **Paul Cézanne** (*Pipo İçen Adam*, 1890'lar) taşra dinginliğini formda sabitleyip, **René Magritte** ise *İmgelerin İhaneti* (1929 — *"Ceci n'est pas une pipe" / "Bu bir pipo değildir"*) ile dil, imge ve gerçeklik arasındaki kopukluğu 20. yüzyıl sanat felsefesinin merkezine taşır; Japon *ukiyo-e* ustaları (Utamaro, Hokusai) ise *kiseru* zarafetini şehir hayatına nakşeder. Sinemada klasik *Film Noir* (*Casablanca*, 1942) ve Fransız Yeni Dalgası (*À bout de souffle*, 1960) dumanı karizma ve başkaldırı koduna dönüştürürken; *The Insider* (1999), *Thank You for Smoking* (2005) ve *Mad Men* (2007–2015) endüstrinin amonyak mühendisliğini, lobicilik retoriğini ve PR illüzyonlarını hicivle ifşa etmiştir. Müzikte ise 20. yüzyıl caz/blues kulüplerinin dumanlı atmosferinin yanında, Anadolu halk belleğinde yabancı sermayeli Tütün Rejisi'nin silahlı kolcularına karşı yakılan türküler (*"Tütün Aldım Hendek'ten"*, *"Hekimoğlu"* geleneği ve yerel ağıtlar) tekele ve baskıya direnişin sesi olmuştur.
 
 > 📖 **Detaylı İncelemeler:**
 > - [Farklı Kültürlerde ve Medeniyetlerde Tütün](kulturler-ve-edebiyat/dunya-kulturlerinde-tutun.md)
 > - [Aydınlar, Filozoflar ve Yazarlar Sigara İçin Ne Dedi? (Çoğulcu Derleme)](kulturler-ve-edebiyat/aydinlar-ve-edebiyat.md)
 > - [Resim, Sinema ve Müzikte Tütün Estetiği ve Eleştirisi](kulturler-ve-edebiyat/sanat-muzik-ve-sinemada-tutun.md)
+> - [90+ Çoğulcu Alıntılar Antolojisi](alintilar.md)
 
 ---
 
@@ -211,13 +386,40 @@ flowchart TD
 ```
 
 > *"Sıhhatin korunmasında en birinci şart, solunan havanın temizliği ve dengesidir. Zira kalbe ve ruha en hızlı ulaşan unsur havadır; hava bozulduğunda bedenin mizacı da bozulur."*
-> — **İbn Sînâ**, *el-Kânûn fi't-Tıb*
+> — **İbn Sînâ**, *el-Kânûn fi't-Tıb* (solunum ve hava hijyeni ilkesi)
 
-> *"Tütün, kullanım talimatına birebir uyulduğunda dahi kullanıcılarının yarısını öldüren yegâne yasal tüketim ürünüdür."*
+> *"Sigara içmek, akciğer karsinomunun gelişiminde doğrudan ve güçlü bir nedensel etkendir; tüketilen günlük tütün miktarı arttıkça hastalığa yakalanma riski de basamaklı biçimde yükselmektedir."*
+> — **Richard Doll & Austin Bradford Hill**, *British Medical Journal* ("Smoking and Carcinoma of the Lung", 1950, özet bulgu)
+
+> *"Yarım asırlık takip göstermiştir ki yaşam boyu sigara içen erkeklerin yaklaşık yarısı bu alışkanlık yüzünden ölmekte ve ortalama yaşam sürelerinden yaklaşık 10 yıl kaybetmektedirler; buna karşılık 30 veya 40 yaşında bırakmak bu kaybın çok büyük kısmını geri kazandırır."*
+> — **Richard Doll, Richard Peto ve ark.**, *British Doctors Study* 50 Yıllık Raporu (*BMJ*, 2004, özet)
+
+> *"Sigara içmek, ABD'de akciğer kanserinin başlıca nedenidir ve kronik bronşit açısından en önemli risk faktörüdür; halk sağlığı açısından acil ve kararlı eylem gerektirmektedir."*
+> — **Dr. Luther Terry (U.S. Surgeon General)**, *Smoking and Health: Report of the Advisory Committee* (1964)
+
+> *"Tütün, kullanım talimatına birebir uyulduğunda dahi kullanıcılarının yarısını öldüren yegâne yasal tüketim ürünüdür. Dünya genelinde her yıl 8 milyondan fazla insan tütün kaynaklı hastalıklar nedeniyle hayatını kaybetmektedir."*
 > — **Dünya Sağlık Örgütü (WHO)**, *Tobacco Fact Sheet*
 
+> *"Tütün dumanına maruziyetin güvenli bir düzeyi yoktur. Tek bir sigaradan alınan duman bile kan damarlarının iç yüzeyine anında zarar verir ve DNA üzerinde kansere giden zinciri başlatabilecek kimyasal bir iz bırakır."*
+> — **U.S. Surgeon General Raporu**, *How Tobacco Smoke Causes Disease* (2010)
+
+> *"Tütünün 'doğal', 'katkısız' veya 'hafif' olarak etiketlenmesi, yanma sonucu ortaya çıkan 70'ten fazla kanserojenin biyolojik gerçekliğini değiştirmez; yalnızca risk algısını maskeler."*
+> — **Uluslararası Kanser Araştırma Ajansı (IARC)**, *Monographs Vol. 100E* (kavramsal özet)
+
 > *"Günde bir paket sigara içmek, sigara dumanına doğrudan maruz kalan dokularda her yıl yüzlerce somatik DNA mutasyonu biriktirir; yalnızca akciğer hücrelerinde yılda ortalama 150 kalıcı mutasyon ortaya çıkar."*
-> — **Ludmil B. Alexandrov ve ark.**, *Science* (2016)
+> — **Ludmil B. Alexandrov ve ark.**, *Science* ("Mutational signatures associated with tobacco smoking in human cancer", 2016, özet bulgu)
+
+> *"Sigara içmeye devam eden bir birey için her bir tekil sigara, yaşam beklentisinden ortalama yaklaşık 20 dakika eksiltmektedir."*
+> — **Sarah E. Jackson, Martin J. Jarvis & Robert West**, *Addiction* ("The price of a cigarette: 20 minutes of life?", 2024)
+
+> *"Nikotin bağımlılığı, basit bir alışkanlık değil; beynin ödül devrelerinin nöroadaptasyonu, reseptör çoğalması ve öğrenilmiş çevresel tetikleyicilerin birleşimiyle oluşan kronik ve nüksedici bir beyin sürecidir."*
+> — **Dr. Neal L. Benowitz**, *The New England Journal of Medicine* ("Nicotine Addiction", 2010)
+
+> *"Tütün dumanı yalnızca nikotin sağlamaz; aynı zamanda insan beynindeki monoamin oksidaz B (MAO-B) enzimini yaklaşık %40 oranında baskılayarak dopaminin parçalanmasını yavaşlatır ve bağımlılık döngüsünü saf nikotinden çok daha güçlü hale getirir."*
+> — **Dr. Joanna S. Fowler ve ark.**, *Nature* ("Inhibition of monoamine oxidase B in the brains of smokers", 1996, özet bulgu)
+
+> *"Beynin insula korteksinde hasar gelişen sigara tiryakilerinin, büyük bir çaba harcamaksızın sigara içme dürtüsünü neredeyse anında kaybetmeleri; bilinçli bedensel farkındalık devrelerinin bağımlılığı sürdürmedeki kilit rolünü ortaya koymaktadır."*
+> — **Dr. Nasir H. Naqvi ve ark.**, *Science* ("Damage to the Insula Disrupts Addiction to Cigarette Smoking", 2007, özet bulgu)
 
 > 📖 **Detaylı İncelemeler:**
 > - [Dumanın Kimyasal Analizi, DNA Mutasyonları ve Katkı Kimyası](biyokimya/duman-analizi.md)
@@ -250,10 +452,16 @@ Tütün yalnızca bireysel bir sağlık krizi değil; devasa bir **küresel mali
 | **Nikotin Keseleri** | Mukoza emilimi | "Dumansız olduğu için tamamen masumdur." | Yüksek doz nikotin bağımlılığı, diş eti çekilmesi ve damar sertliği riski. |
 
 > *"Tütün kullanımının yol açtığı ekonomik yük, endüstrinin ödediği toplam vergi gelirlerini katbekat aşmaktadır. Tütünle mücadele yalnızca bir sağlık politikası değil, aynı zamanda akılcı bir iktisadi kalkınma stratejisidir."*
-> — **WHO & U.S. National Cancer Institute**, *Monograph 21*
+> — **Dünya Sağlık Örgütü (WHO)** & **U.S. National Cancer Institute**, *The Economics of Tobacco and Tobacco Control* (Monograph 21, kavramsal özet)
 
 > *"Tütün yalnızca insan sağlığını değil, üzerinde yaşadığımız gezegenin tüm ekosistemini zehirlemektedir. Her yıl milyonlarca hektar orman yok edilirken, trilyonlarca zehirli izmarit toprağa ve denizlere karışmaktadır."*
 > — **Dünya Sağlık Örgütü (WHO)**, *Tobacco: Poisoning Our Planet* (2022)
+
+> *"Yeni nesil nikotin ürünleri agresif biçimde çocuklara ve gençlere pazarlanmaktadır. Elektronik sigaralar etkili bir sigara bırakma aracı olarak kanıtlanmamıştır; aksine gençler arasında yeni bir nikotin bağımlılığı dalgası başlatmaktadır."*
+> — **Dünya Sağlık Örgütü (WHO)**, *Call to Action on E-Cigarettes* (2023)
+
+> *"İnsanların kendi elleriyle yapıp ettikleri yüzünden karada ve denizde fesat (bozulma) ortaya çıktı."*
+> — **Kur'an-ı Kerim**, Rûm Suresi, 30/41
 
 > 📖 **Detaylı İncelemeler:**
 > - [Tütün Ekonomisi, Küresel Sağlık Faturası ve Bireysel İsraf](ekonomi-ve-ekoloji/ekonomik-maliyet.md)
@@ -272,11 +480,26 @@ Bağımlılığın sürmesi yalnızca reseptörlerden değil; zihnin ürettiği 
 - **Sinema ve Ergen Beyni:** İnsan beyninde dürtü kontrolünden sorumlu prefrontal korteks **~25 yaşına kadar** gelişir; yetişkin içicilerin %85–90'ı ilk nefesini 18 yaşından önce alır. Sinema ve aromalı dijital pazarlama yıllarca bu kırılgan eşiği hedeflemiştir.
 - **Küresel Mücadele ve Sosyal Ağ Etkisi:** **WHO FCTC**, **MPOWER** stratejisi ve Türkiye'deki **4207 sayılı Kanun** (2008–2009 dumansız hava sahası, 2019 düz paket) toplumsal normu kökten değiştirmiştir. Üstelik bir kişinin bırakması, eşinin bırakma olasılığını **%67**, yakın arkadaşınınkini **%36** artırmaktadır (*NEJM*, 2008).
 
+> *"Bağımlılık yalnızca haz arayışından ibaret değildir; kronik kullanım beynin stres sistemlerini aşırı duyarlı hale getirir ve birey artık keyif almak için değil, içmediğinde hissettiği derin huzursuzluğu dindirmek için maddeye yönelir."*
+> — **Dr. George F. Koob**, *Neuropsychopharmacology* (bağımlılığın allostaz ve negatif pekiştirme modeli özeti)
+
+> *"Sigara sizin içinizdeki bir boşluğu doldurmaz; o boşluğu bizzat kendisi yaratır. Sigara içen birinin hissettiği o 'rahatlama', sigara içmeyen bir insanın hayatının her anında zaten doğal olarak sahip olduğu normal huzur halidir."*
+> — **Allen Carr**, *Sigarayı Bırakmanın Kolay Yolu* (kavramsal aktarım)
+
 > *"Merak, bilimin olduğu kadar alışkanlığın da anahtarıdır. Dürtüye direnmek ya da ona teslim olmak yerine, bedende o an gerçekte ne hissettiğinizi yargılamadan gözlemlediğinizde, zihnin otomatik döngüsü çözülmeye başlar."*
-> — **Dr. Judson Brewer**, *The Craving Mind*
+> — **Dr. Judson Brewer**, *The Craving Mind* (kavramsal özet)
+
+> *"Alışkanlıklar yok edilemez, yalnızca dönüştürülebilirler. Aynı ipucunu koruyup rutini değiştirdiğinizde, zihnin aradığı gerçek rahatlamayı zehir olmadan da elde edersiniz."*
+> — **Charles Duhigg**, *The Power of Habit* (alışkanlık döngüsü ilkesi)
 
 > *"Uyaran ile tepki arasında bir boşluk vardır. O boşlukta kendi tepkimizi seçme gücümüz yatar. Büyümemiz ve özgürlüğümüz işte o seçimin içindedir."*
-> — **Viktor E. Frankl**
+> — **Viktor E. Frankl**, *İnsanın Anlam Arayışı* geleneğinden psikoloji ilkesi
+
+> *"Çocuklar ve ergenler yalnızca akranlarının baskısıyla değil, onlarca yıl boyunca özenle örülmüş kültürel imgelerin —sinema kahramanlarının, asi sembollerin ve dijital vitrinlerin— çekimiyle ilk nefeslerini alırlar."*
+> — **U.S. Surgeon General Raporu**, *Preventing Tobacco Use Among Youth and Young Adults* (kavramsal özet)
+
+> *"Sigara bırakma kararı bireysel bir ada değildir; sosyal ağ analizi göstermektedir ki bir kişinin sigarayı bırakması eşinin bırakma olasılığını %67, yakın arkadaşınınkini %36 ve iş arkadaşınınkini %34 artırmaktadır."*
+> — **Nicholas A. Christakis & James H. Fowler**, *The New England Journal of Medicine* (2008, özet bulgu)
 
 > 📖 **Detaylı İncelemeler:**
 > - [Bağımlılık Psikolojisi, Değişimin 5 Evresi ve Fagerström Testi](psikoloji-ve-sosyoloji/bagimlilik-psikolojisi.md)
@@ -291,6 +514,12 @@ Tütün meselesi aynı zamanda modern hukuk tarihinin en büyük tazminat davala
 - **İhbarcılar ve 1998 MSA:** 1994'te *Brown & Williamson* eski araştırma başkanı **Dr. Jeffrey Wigand** amonyak temelli bağımlılık mühendisliğini ifşa etti; 1998'de imzalanan **Master Settlement Agreement** ile şirketler 206 milyar USD uzlaşmaya ve gizli belgelerini (**UCSF *Truth Tobacco Industry Documents***) kamuoyuna açmaya mecbur kaldı.
 - **ISDS Tahkim Zaferleri & FCTC Madde 5.3:** Philip Morris'in Avustralya ve Uruguay aleyhine açtığı uluslararası yatırım tahkimi davaları reddedilerek devletlerin halk sağlığı egemenliği tescillendi; WHO FCTC Madde 5.3 ise politikaların lobicilikten korunmasını zorunlu kıldı.
 - **John Stuart Mill (*Harm Principle*) Tartışması:** Bir yanda yetişkin özerkliği, mülkiyet hakkı, verginin dar gelirliler üzerindeki regresif etkisi ve yasakların karaborsa doğurması eleştirisi; diğer yanda pasif/üçüncü el dumanın başkasına zarar vermesi, başlamanın %85–90 oranında 18 yaş öncesi gerçekleşmesi ve kamusal sağlık maliyeti argümanları dengeli biçimde incelenir.
+
+> *"Taraflar, tütün kontrolüne ilişkin halk sağlığı politikalarını belirlerken ve uygularken, bu politikaları ulusal hukuka uygun olarak tütün endüstrisinin ticari ve diğer kazanılmış çıkarlarından koruyacaklardır."*
+> — **WHO FCTC, Madde 5.3** (2003)
+
+> *"Medeni bir toplumun herhangi bir üyesi üzerinde, kendi iradesi dışında güç kullanmanın haklı kılınabileceği yegâne amaç, başkalarına gelecek zararı önlemektir. Kişinin kendi fiziksel veya ahlaki iyiliği yeterli bir gerekçe değildir."*
+> — **John Stuart Mill**, *On Liberty* (1859, kavramsal aktarım)
 
 > 📖 **Detaylı İncelemeler:**
 > - [Tütün Davaları, İhbarcılar, Uluslararası Tahkim ve Lobicilik](hukuk-ve-politika/davalar-ve-lobicilik.md)
@@ -308,11 +537,38 @@ Tütün, Asr-ı Saadet'ten yaklaşık on asır sonra Eski Dünya'ya ulaştığı
 2. **Çağdaş İslam Hukuku (20.–21. Yüzyıl — *Haram* Görüşünde Birleşme):** Tütünün kansere, kronik organ yetmezliğine ve erken ölüme doğrudan yol açtığının kesin tıbbi verilerle kanıtlanması üzerine **Diyanet İşleri Başkanlığı Din İşleri Yüksek Kurulu**, **Ezher Fetva Kurulu**, **İslam Fıkıh Akademisi** ve dört mezhebin çağdaş fakihleri **haram** hükmünde birleşmiştir.
    - **Beş Temel Şer'î Dayanak:** Canın korunması (*Bakara 2/195*, *Nisâ 4/29*), *Lâ darar ve lâ dırâr* (pasif içicilikte kul hakkı), *habâis* kapsamı (*A'râf 7/157*), malın korunması ve *tebzîr* yasağı (*İsrâ 17/27*), emanet ve oruç/ibadet adabı.
 
-> *"Şeriatın bütün hükümleri kulların dünya ve ahiret maslahatlarını (can, akıl, din, nesil ve malın korunmasını) temin etmek ve zararları defetmek üzere vaz' edilmiştir."*
-> — **İmam Şâtıbî**, *el-Muvâfakât*
+> *"Kendi ellerinizle kendinizi tehlikeye atmayın."*
+> — **Kur'an-ı Kerim**, Bakara Suresi, 2/195
 
-> *"Zarar izâle olunur. Kötülüklerin defedilmesi, menfaatlerin celbedilmesinden önceliklidir (Def'-i mefâsid celb-i menâfiden evlâdır)."*
+> *"Kendinizi öldürmeyin. Şüphesiz Allah size karşı çok merhametlidir."*
+> — **Kur'an-ı Kerim**, Nisâ Suresi, 4/29
+
+> *"O peygamber onlara temiz ve hoş şeyleri (tayyibât) helal, pis ve zararlı şeyleri (habâis) haram kılar."*
+> — **Kur'an-ı Kerim**, A'râf Suresi, 7/157
+
+> *"Saçıp savuranlar (mübezzirler) şeytanların kardeşleridir. Şeytan ise Rabbine karşı çok nankördür."*
+> — **Kur'an-ı Kerim**, İsrâ Suresi, 17/27
+
+> *"İslam'da zarar vermek de zarara zararla karşılık vermek de yoktur (Lâ darara ve lâ dırâr)."*
+> — **Hz. Muhammed (s.a.v.)** (İbn Mâce, *Ahkâm*, 17; Muvatta, *Akdiye*, 31)
+
+> *"Şüphesiz ki bedenin senin üzerinde hakkı vardır."*
+> — **Hz. Muhammed (s.a.v.)** (Buhârî, *Savm*, 51; Müslim, *Sıyâm*, 183)
+
+> *"Şeriatın bütün hükümleri kulların dünya ve ahiret maslahatlarını (can, akıl, din, nesil ve malın korunmasını) temin etmek ve zararları defetmek üzere vaz' edilmiştir."*
+> — **İmam Şâtıbî**, *el-Muvâfakât* (*Makâsıdü'ş-Şerîa* temel ilkesi)
+
+> *"Tütünün sarhoş edici olmadığı bilinse bile, şayet bir kimsenin bedenine veya aklına zarar verdiği tıbben sabit olursa o kişi için kesinlikle haram olur."*
+> — **İbn Âbidîn**, *Reddü'l-Muhtâr ale'd-Dürri'l-Muhtâr* (19. yüzyıl Hanefi fıkhı, kavramsal aktarım)
+
+> *"Zarar izâle olunur (giderilir). Kötülüklerin defedilmesi, menfaatlerin celbedilmesinden önceliklidir (Def'-i mefâsid celb-i menâfiden evlâdır)."*
 > — **Mecelle-i Ahkâm-ı Adliyye**, Madde 20 & 30
+
+> *"Sigara içmek, insan sağlığına ciddi ve kesin zararlar vermesi, canı ve malı tehlikeye atması, başkasının hakkına (pasif içicilik yoluyla) tecavüz oluşturması ve israfa yol açması sebebiyle dinen haramdır; bir Müslümanın bu zararlı alışkanlıktan uzak durması gerekir."*
+> — **Diyanet İşleri Başkanlığı Din İşleri Yüksek Kurulu**, *Sigaranın Dini Hükmü Kararı* (özet metin)
+
+> *"Modern tıbbın kesin bulgularıyla ölümcül zararları sabit olan tütün ve sigaranın kullanımı, canı ve malı koruma emri gereği dinen haramdır."*
+> — **Ezher Fetva Kurulu & Uluslararası İslam Fıkıh Akademisi** (çağdaş fıkıh kurulları ortak çizgisi, kavramsal özet)
 
 > 📖 **Detaylı İnceleme:** [Tarihi Mezhep Yaklaşımları ve Çağdaş Fıkıh Fetvaları](maneviyat/fikih-ve-fetvalar.md)
 
@@ -326,11 +582,23 @@ Havas literatürü, rukye tecrübeleri ve halk irfanında *"cinlerin sigara duma
 - **Güzel Koku ve Manevi Koruma:** Sahih hadislere göre rahmet melekleri temizlik ve güzel kokudan hoşlanıp ağır/pis kokulardan rahatsız olurlar (*Buhârî, Ezân, 160; Müslim, Mesâcid, 74*). Ağır katran kokusu ve duman, manevi atmosferi ağırlaştırır.
 - **Bilgi Sınırı ve Araçsallaştırma ("1492'den Önce Neden Öğretmediler?"):** İslam kelamına göre cinler gaybı ve tüm yeryüzü coğrafyasını mutlak bilen varlıklar değildir (*Sebe', 34/14*). 1492'den önce Eski Dünya'daki varlıkların da tütünden haberi yoktu. Şeytani tesirlerin çalışma prensibi yeni bitki icat etmek değil; insanın kendi elleriyle bulduğu bağımlılıkları **irade kırılması ve *tezyîn* (kötüyü süslü gösterme)** üzerinden bir zaaf kapısı olarak araçsallaştırmaktır.
 
+> *"Cinleri de öz (dumansız) ateşten yarattı."*
+> — **Kur'an-ı Kerim**, Rahmân Suresi, 55/15
+
+> *"Kim sarımsak veya soğan yerse mescidimize yaklaşmasın, evinde otursun. Çünkü melekler de insanoğlunun rahatsız olduğu (kötü kokulu) şeylerden rahatsız olurlar."*
+> — **Hz. Muhammed (s.a.v.)** (Buhârî, *Ezân*, 160; Müslim, *Mesâcid*, 74)
+
+> *"Temizlik imanın yarısıdır."*
+> — **Hz. Muhammed (s.a.v.)** (Müslim, *Tahâret*, 1)
+
 > *"Kalp bir kale gibidir; şeytan ise bu kaleye girmek isteyen bir düşmandır. Düşman, ancak senin nefsinde açık bıraktığın kapılardan —şehvet, öfke, acelecilik ve nefsin esaretinden— içeri sızabilir."*
-> — **İmam Gazâlî**, *İhyâü Ulûmi'd-Dîn*
+> — **İmam Gazâlî**, *İhyâü Ulûmi'd-Dîn* (*Kitâbü Şerhi Acâibi'l-Kalb*, kavramsal aktarım)
 
 > *"Zaten benim sizin üzerinizde hiçbir zorlayıcı gücüm yoktu; ben sadece sizi çağırdım, siz de bana hemen icabet ettiniz. O halde beni kınamayın, kendinizi kınayın!"*
 > — **Kur'an-ı Kerim**, İbrâhîm Suresi, 14/22
+
+> *"İnsanın en çetin düşmanı kendi içinde taşıdığı hevâsıdır; dışarıdaki düşmanla kılıçla savaşılır, içerideki düşman ancak sabır ve iradeyle terbiye edilir."*
+> — **Şeyh Sâdî-i Şîrâzî**, *Bostan ve Gülistan* geleneğinden hikmetli aktarım
 
 > 📖 **Detaylı İnceleme:** [Cinler, Koku, İrade ve Bilgi Sınırı Analizi](maneviyat/cinler-koku-ve-irade.md)
 
@@ -347,11 +615,26 @@ Tütünün ve dumanın tam olarak insanlık tarihinin son evresinde (sanayi ça�
 3. **Duman (*Duhân*) ve Serap Çağı:** Duman şekilsizdir, tutulamaz ve biriktirilemez. Milyarlarca insanın somut nimetini (parasını, ömrünü ve sağlığını) yakıp havaya üflemesi, modern nihilizmin ve hakikat yerine serabın peşinden koşma halinin gündelik bir ritüele dönüşmüş biçimidir.
 4. **Kolektif Atmosfer ve Basiret Perdelenmesi:** Tasavvufta duman *"basiretin kapanması"* anlamına gelir. Küresel ölçekte her gün milyarlarca sigaranın yakılması, yalnızca fiziksel havayı değil, çağın manevi ve psikolojik atmosferini de ağırlaştıran bir sis üretir.
 
+> *"Onu şekillendirip içine kendi ruhumdan üflediğim zaman, onun için hemen secdeye kapanın."*
+> — **Kur'an-ı Kerim**, Hicr Suresi, 15/29
+
+> *"Öyleyse göğün, insanları bürüyecek açık bir duman (duhân) çıkaracağı günü bekle."*
+> — **Kur'an-ı Kerim**, Duhân Suresi, 44/10
+
+> *"Öyle bir zaman gelecek ki dini üzere sabreden kimse, elinde kor ateş tutan kimse gibi olacaktır."*
+> — **Hz. Muhammed (s.a.v.)** (Tirmizî, *Fiten*, 73)
+
 > *"Alem, Rahmân'ın nefesiyle (Nefes-i Rahmânî) varlık bulur ve her an o nefesle hayatla tazelenir. Nefes, ruhun bedendeki en latif tezahürüdür."*
-> — **Muhyiddîn İbnü'l-Arabî**, *el-Fütûhâtü'l-Mekkiyye* / *Fusûsu'l-Hikem*
+> — **Muhyiddîn İbnü'l-Arabî**, *el-Fütûhâtü'l-Mekkiyye* / *Fusûsu'l-Hikem* (kavramsal sentez)
+
+> *"Bir dem gelir İsa gibi ölmüşleri diri kılar / Bir dem girer kibr evine Firavn ile Hâman olur."*
+> — **Yunus Emre**, *Dîvân*
 
 > *"Nefis bir ejderhadır; başta küçük bir yılan gibi görünür, onu küçük görüp besledikçe büyür ve sonunda sahibini yutar."*
-> — **Mevlânâ Celâleddîn-i Rûmî**, *Mesnevî-i Ma'nevî*
+> — **Mevlânâ Celâleddîn-i Rûmî**, *Mesnevî-i Ma'nevî* (hikmetli aktarım)
+
+> *"Modern dünya, hakikatin merkezinden uzaklaştıkça her şey giderek daha istikrarsız, dağınık ve geçici bir forma sürüklenir; insan, kalıcı olanın yerine gelip geçici yanılsamaların peşinde ömrünü tüketir."*
+> — **René Guénon**, *Niceliğin Egemenliği ve Çağın Alametleri* (kavramsal sentez)
 
 > 📖 **Detaylı İnceleme:** [Metafizik Okuma: Elementler, Nefes-i Rahmânî ve Ahir Zaman](maneviyat/metafizik-okuma.md)
 
@@ -379,6 +662,15 @@ flowchart LR
 | **Ekonomik** | Yakılmayan paketlerin parasını ayrı bir birikim hesabına aktar ve somut hedef belirle. | [Ekonomik Maliyet](ekonomi-ve-ekoloji/ekonomik-maliyet.md) |
 | **Manevi** | Bedenin ve nefesin emanet olduğu bilinciyle temiz ortamlara ve dua/tefekküre yönel. | [Fıkıh ve Fetvalar](maneviyat/fikih-ve-fetvalar.md) |
 
+> *"Ey nefsine uyan! Seni bağlayan zincir demirden değil, her gün kendi ellerinle ördüğün alışkanlıklarındandır; alışkanlık zincirini kırmadan hürriyete eremezsin."*
+> — **Mevlânâ Celâleddîn-i Rûmî**, *Mesnevî* geleneğinden hikmetli aktarım
+
+> *"Bir insan için en büyük özgürlük, cebindeki küçük bir kağıt silindire ihtiyaç duymadan sokağa çıkabilmektir."*
+> — **Modern Bağımsızlık ve İrade Psikolojisi İlkesi**
+
+> *"Yiyin, için fakat israf etmeyin. Çünkü Allah israf edenleri sevmez."*
+> — **Kur'an-ı Kerim**, A'râf Suresi, 7/31
+
 ---
 
 ## 🖋️ 12. Seçme Alıntılar Vitrini
@@ -387,14 +679,21 @@ flowchart LR
 
 Tüm disiplinlerden ve dünya aydınlarından **90+ çoğulcu söz ve metin** için [Seçme Alıntılar Antolojisi (alintilar.md)](alintilar.md) dosyasına göz atabilirsiniz:
 
-- **Vakanüvis:** *"Merhum Sultan Murad Han zamanında nice başlar kesildiği halde halkın hevesi kırılmadı; akıl sahiplerine düşen, zararı nizam ve bilinçle tedricen azaltmaktır."* — **Kâtip Çelebi** (1656)
+- **Vakanüvis:** *"Merhum Sultan Murad Han zamanında nice başlar kesildiği halde halkın hevesi kırılmadı; akıl sahiplerine düşen, zararı nizam ve bilinçle tedricen azaltmaktır."* — **Kâtip Çelebi** (1656, sadeleştirilmiş aktarım)
 - **Endüstri İtirafı:** *"Şüphe bizim ürünümüzdür; çünkü halkın zihninde var olan 'gerçekler bütünü' ile rekabet etmenin en iyi yolu budur."* — **Brown & Williamson** (1969)
+- **Dünya Kültürleri:** *"Bugün tütün ve tönbeki kullanımı, İmam-ı Zaman'a savaş açmak hükmündedir."* — **Âyetullah Mîrzâ Hasan Şîrâzî** (1891 Tönbeki Boykotu Fetvası)
+- **Estetik & Haz:** *"Sigara, kusursuz bir hazzın kusursuz örneğidir. Enfestir ve insanı tatmin olmamış bırakır. Bundan daha fazla ne isteyebilirsiniz ki?"* — **Oscar Wilde**, *Dorian Gray'in Portresi* (1891)
+- **Pipo & Tefekkür:** *"Pipo içmenin, tüm insani meselelerde bir ölçüde sakin ve nesnel bir yargıya katkı sağladığına inanıyorum."* — **Albert Einstein** (1950)
+- **İronik Tanıklık:** *"Her sigarayı 'son sigara' (ultima sigaretta) ilan ederim; çünkü yarın bırakacağımı düşündüğüm an, o gün içtiğim sigara bana dünyadaki bütün sigaralardan daha lezzetli gelir."* — **Italo Svevo**, *Zeno'nun Bilinci* (1923, kavramsal aktarım)
+- **Trajik Uyarı:** *"Artık ben aranızda değilim; size şunu söylemek istiyorum: Ne yaparsanız yapın, sakın sigara içmeyin."* — **Yul Brynner** (1985)
+- **Ahlaki Eleştiri:** *"İnsanlar neden kendilerini uyuştururlar? Doğru olmayan bir şey yapacakları zaman vicdanlarının sesini bastırmak için; işte tam o anda bir sigara yakar ve zihinlerini dumanla örterler."* — **Lev Tolstoy** (1890, kavramsal aktarım)
 - **Klasik Tıp:** *"Sıhhatin korunmasında en birinci şart, solunan havanın temizliği ve dengesidir."* — **İbn Sînâ**
 - **Modern Tıp:** *"Tütün dumanına maruziyetin güvenli bir düzeyi yoktur."* — **U.S. Surgeon General** (2010)
-- **Nörobilim:** *"Sigara sizin içinizdeki bir boşluğu doldurmaz; o boşluğu bizzat kendisi yaratır."* — **Allen Carr**
+- **Nörobilim:** *"Sigara sizin içinizdeki bir boşluğu doldurmaz; o boşluğu bizzat kendisi yaratır."* — **Allen Carr** (kavramsal aktarım)
 - **Ekoloji:** *"Tütün yalnızca insan sağlığını değil, üzerinde yaşadığımız gezegenin tüm ekosistemini zehirlemektedir."* — **WHO** (2022)
+- **Hukuk Felsefesi:** *"Medeni bir toplumun herhangi bir üyesi üzerinde, kendi iradesi dışında güç kullanmanın haklı kılınabileceği yegâne amaç, başkalarına gelecek zararı önlemektir."* — **John Stuart Mill**, *On Liberty* (1859, kavramsal aktarım)
 - **Nebevi İlke:** *"Şüphesiz ki bedenin senin üzerinde hakkı vardır."* — **Hz. Muhammed (s.a.v.)** (Buhârî, *Savm*, 51)
-- **Hikmet:** *"Ne belâdır ki kokuşmuş bir dumanı zevk sanıp akçeni ateşe verir, temiz nefesini ve vaktini havaya savurursun."* — **Yûsuf Nâbî**
+- **Hikmet:** *"Ne belâdır ki kokuşmuş bir dumanı zevk sanıp akçeni ateşe verir, temiz nefesini ve vaktini havaya savurursun."* — **Yûsuf Nâbî** (sadeleştirilmiş özet)
 
 ---
 
