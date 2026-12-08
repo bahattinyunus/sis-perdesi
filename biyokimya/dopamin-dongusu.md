@@ -1,6 +1,6 @@
 # 🧠 Nikotin Reseptörleri, Dopamin Döngüsü ve Yoksunluk İllüzyonu
 
-> [← Duman Analizi](duman-analizi.md) | [Ana Sayfa](../README.md) | [Sonraki: Bırakma Rehberi →](birakma-rehberi.md)
+> [← Sistemik Etkiler Atlası](sistemik-etkiler-ve-ozel-gruplar.md) | [Ana Sayfa](../README.md) | [Sonraki: Bırakma Rehberi →](birakma-rehberi.md)
 
 ![Akciğer ve Beyinde Nikotin-Oksijen Dönüşümü](../assets/images/biyokimya-nefes-ve-beyin.jpg)
 

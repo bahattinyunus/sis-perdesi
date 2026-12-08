@@ -1,6 +1,6 @@
 # ⚖️ İslam Hukuku (Fıkıh) Perspektifi: Tarihi Tartışmalar ve Çağdaş Fetvalar
 
-> [← Kültür, Sinema ve Gençlik](../psikoloji-ve-sosyoloji/kultur-sinema-ve-genclik.md) | [Ana Sayfa](../README.md) | [Sonraki: Cinler, Koku ve İrade →](cinler-koku-ve-irade.md)
+> [← Özgürlük ve Paternalizm](../hukuk-ve-politika/ozgurluk-ve-paternalizm.md) | [Ana Sayfa](../README.md) | [Sonraki: Cinler, Koku ve İrade →](cinler-koku-ve-irade.md)
 
 ![Mîzân, İlim ve Emanet Bilinci](../assets/images/fikih-mizan-ve-emanet.jpg)
 

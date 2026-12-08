@@ -102,3 +102,15 @@ Bu depoda yer alan tarihsel, tıbbi, biyokimyasal, ekonomik, ekolojik, psikoloji
 - **J. R. R. Tolkien**, *The Lord of the Rings*; **G. K. Chesterton**, denemeler; **Albert Einstein**, Montreal Pipo İçicileri Kulübü mektubu (1950).
 - **Babür İmparatoru Cihangir**, *Tüzük-i Cihângîrî* (1617); **Nikki R. Keddie**, *Religion and Rebellion in Iran: The Tobacco Protest of 1891–1892*, Routledge, 1966.
 - **Mehmed Âkif Ersoy**, *Safahat*; **Ahmet Hamdi Tanpınar**, *Huzur* & *Beş Şehir*; **Sait Faik Abasıyanık**, öyküler; **Oğuz Atay**, *Tutunamayanlar*.
+
+---
+
+## ⚖️ 7. Hukuk, Siyaset Felsefesi, Klinik Atlas ve Sanat Tarihi Kaynakları
+
+- **John Stuart Mill**, *On Liberty* (*Özgürlük Üzerine*, 1859).
+- **UCSF Library**, *Truth Tobacco Industry Documents* (Brown & Williamson / Jeffrey Wigand ve MSA arşivi).
+- **Dünya Sağlık Örgütü (WHO)**, *Guidelines for implementation of Article 5.3 of the WHO FCTC* (Halk sağlığı politikalarının lobicilikten korunması).
+- **Dünya Sağlık Örgütü (WHO)**, *Tobacco & Postsurgical Outcomes* (Cerrahi öncesi 4–8 haftalık bırakma özeti).
+- **ICSID / WTO Tahkim Kararları**, *Philip Morris Brands Sàrl v. Oriental Republic of Uruguay* (2016) ve *Australia — Plain Packaging* WTO uyuşmazlık raporları (2018–2020).
+- **U.S. Surgeon General (CDC)**, *The Health Consequences of Smoking—50 Years of Progress* (2014 — Sistemik organ hasarı, Tip 2 diyabet ve makula dejenerasyonu bulguları).
+- **Vincent van Gogh**, *Skull of a Skeleton with Burning Cigarette* (1886, Van Gogh Museum); **René Magritte**, *La Trahison des images* (1929).

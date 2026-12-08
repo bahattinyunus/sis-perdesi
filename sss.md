@@ -41,3 +41,21 @@ Fıkıhta hüküm, meselenin mahiyeti hakkındaki bilgiye göre verilir. 17.–1
 
 ### 12. "Halk arasında cinlerin sigara dumanını sevdiği söylenir; peki 1492'den önce neden kimseye sigara içirmediler?"
 İslam kelamına göre cinler gaybı ve tüm yeryüzü coğrafyasını mutlak bilen varlıklar değildir; 1492'de Amerika kıtası keşfedilene kadar Eski Dünya'dakilerin de tütünden haberi yoktu. Dahası, şeytani ve habis tesirlerin yöntemi yeni bitki icat etmek değil; insanın kendi elleriyle bulup bağımlısı olduğu dumanlı, kötü kokulu ve iradeyi kıran araçları **zaaf kapısı olarak araçsallaştırmaktır**. ([Cinler, Koku ve İrade](maneviyat/cinler-koku-ve-irade.md))
+
+### 13. "Nikotin bandı veya sakızı da nikotin içeriyor; peki sigara neden onlardan çok daha şiddetli bağımlılık yapar?"
+İki temel fark vardır: Birincisi, sigara dumanı nikotini akciğer üzerinden **7–10 saniyede** beyne fırlatarak keskin bir dopamin zirvesi yaratır (bant ise yavaş ve düz salınım yapar). İkincisi, sigara dumanındaki beta-karbolin bileşikleri beyinde dopamini parçalayan **MAO-B** enzimini %30–40 oranında baskılar; ayrıca amonyak ve şeker katkıları bağımlılığı hızlandırır. ([Dopamin Döngüsü](biyokimya/dopamin-dongusu.md))
+
+### 14. "Gebelikte sigarayı azaltmak yeterli mi, yoksa ameliyat öncesinde bırakmak gerçekten fark yaratır mı?"
+Gebelikte "günde 2–3 taneye indirmek" bile güvenli değildir; karbonmonoksit ve nikotin plasentayı geçerek bebekte oksijen açlığı ve düşük doğum ağırlığı riskini sürdürür. Cerrahi açıdan ise planlı bir ameliyattan **4–8 hafta önce** sigarayı bırakmak yara enfeksiyonu, dikiş açılması ve solunum komplikasyonlarını belirgin biçimde azaltır. ([Sistemik Etkiler Atlası](biyokimya/sistemik-etkiler-ve-ozel-gruplar.md))
+
+### 15. "Genç yaşta sigara içenlerde görülen Buerger hastalığı nedir?"
+**Buerger hastalığı (*tromboanjitis obliterans*)**, neredeyse yalnızca sigara veya tütün kullanan genç/orta yaşlı bireylerde görülen, el ve ayaklardaki küçük ve orta boy damarların iltihaplanıp tıkanmasına yol açan ağır bir damar hastalığıdır. Sigara bırakılmazsa kangren ve uzuv ampütasyonuna kadar ilerleyebilir; tek etkili tedavisi tütünü derhal ve tamamen bırakmaktır. ([Sistemik Etkiler Atlası](biyokimya/sistemik-etkiler-ve-ozel-gruplar.md))
+
+### 16. "Devletin kapalı alanlarda sigarayı yasaklaması bireysel özgürlüğe aykırı değil midir?"
+Klasik liberal filozof **John Stuart Mill**'in *Zarar İlkesi*'ne göre devlet, başkasına zarar veren eylemleri sınırlama hakkına sahiptir. Kapalı alanda içilen sigara pasif ve üçüncü el duman yoluyla çalışanların ve çevredeki insanların sağlığını doğrudan etkilediği için kapalı alan yasakları özgürlükçü hukuk felsefesiyle de en geniş uzlaşıyı sağlayan önlemdir. ([Özgürlük ve Paternalizm](hukuk-ve-politika/ozgurluk-ve-paternalizm.md))
+
+### 17. "'Dumansız nesil' (belirli bir doğum yılından sonrakilere ömür boyu satış yasağı) politikaları neden tartışmalıdır?"
+Halk sağlığı savunucuları, yetişkin içicilerin %85–90'ının 18 yaş öncesi başladığını vurgulayarak bu yasayı kalıcı koruma olarak görür. Buna karşılık özgürlükçü eleştirmenler aynı yaştaki iki yetişkinden birine serbest diğerine yasak olmasının hukuk eşitliğini zedeleyeceğini ve karaborsayı besleyebileceğini savunur (örneğin Yeni Zelanda 2022'de kabul ettiği yasayı 2023'te yürürlükten kaldırmıştır). ([Özgürlük ve Paternalizm](hukuk-ve-politika/ozgurluk-ve-paternalizm.md))
+
+### 18. "Bu depo tek taraflı bir kampanya mı, yoksa tarafsız bir araştırma arşivi mi?"
+`sis-perdesi`, tıbbi toksikoloji ve halk sağlığı verilerini hakemli kaynaklara dayanarak nesnel biçimde sunarken; aynı zamanda dünya kültürlerinin ritüellerini, devlet müdahalesine yönelik felsefi itirazları ve **Oscar Wilde, Einstein, Molière, Sartre, Tolstoy, Freud, Svevo** gibi aydınların birbirinden tamamen farklı —savunucu, estetik, ironik ve eleştirel— görüşlerini sansürsüz biçimde belgeleyen çok disiplinli ve çoğulcu bir arşivdir. ([Aydınlar ve Edebiyat](kulturler-ve-edebiyat/aydinlar-ve-edebiyat.md))

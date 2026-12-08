@@ -1,6 +1,6 @@
 # 🎬 Sinema, Sosyal Bulaşma, Gençlik ve Küresel Tütün Kontrolü
 
-> [← Bağımlılık Psikolojisi](bagimlilik-psikolojisi.md) | [Ana Sayfa](../README.md) | [Sonraki: Fıkıh ve Fetvalar →](../maneviyat/fikih-ve-fetvalar.md)
+> [← Bağımlılık Psikolojisi](bagimlilik-psikolojisi.md) | [Ana Sayfa](../README.md) | [Sonraki: Davalar ve Lobicilik →](../hukuk-ve-politika/davalar-ve-lobicilik.md)
 
 İnsan sosyal bir varlıktır; davranışlarımız yalnızca bireysel kararlarla değil, içinde yaşadığımız kültürün bize neyi "normal", "havalı" veya "kabul edilebilir" gösterdiğiyle şekillenir. Tütün bağımlılığı bu yönüyle bireysel bir seçimden ziyade **kültürel ve sosyolojik bir bulaşma** olgusudur.
 

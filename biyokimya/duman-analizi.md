@@ -1,6 +1,6 @@
 # 🧪 Dumanın Kimyasal Analizi ve Toksikoloji
 
-> [← Endüstriyel Yayılım](../tarihce/endustriyel-yayilim.md) | [Ana Sayfa](../README.md) | [Sonraki: Dopamin Döngüsü →](dopamin-dongusu.md)
+> [← Sanat, Müzik ve Sinema](../kulturler-ve-edebiyat/sanat-muzik-ve-sinemada-tutun.md) | [Ana Sayfa](../README.md) | [Sonraki: Sistemik Etkiler Atlası →](sistemik-etkiler-ve-ozel-gruplar.md)
 
 Yanan bir sigara, biyokimyasal açıdan küçük bir **kimyasal reaktör** gibi davranır. Sigaranın yanan ucundaki sıcaklık nefes çekildiğinde **800–900 °C**'ye ulaşır. Bu yüksek ısıda tütün yaprağı, kağıt ve endüstriyel katkı maddeleri (nemlendiriciler, amonyak bileşikleri, şekerler, aromalar) piroliz ve pirosentez süreçlerinden geçerek **7.000'den fazla kimyasal bileşik** üretir.
 

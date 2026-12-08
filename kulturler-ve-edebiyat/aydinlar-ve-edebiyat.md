@@ -1,6 +1,6 @@
 # 🖋️ Aydınlar, Filozoflar ve Yazarlar Sigara İçin Ne Dedi? (Çoğulcu Derleme)
 
-> [← Dünya Kültürlerinde Tütün](dunya-kulturlerinde-tutun.md) | [Ana Sayfa](../README.md) | [Sonraki: Duman Analizi →](../biyokimya/duman-analizi.md)
+> [← Dünya Kültürlerinde Tütün](dunya-kulturlerinde-tutun.md) | [Ana Sayfa](../README.md) | [Sonraki: Sanat, Müzik ve Sinema →](sanat-muzik-ve-sinemada-tutun.md)
 
 ![Aydınlar, Edebiyat ve Çoğulcu Düşünce](../assets/images/aydinlar-ve-edebiyat-banner.jpg)
 

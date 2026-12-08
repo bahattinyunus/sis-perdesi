@@ -12,12 +12,14 @@
 [![Dil: Türkçe](https://img.shields.io/badge/Dil-T%C3%BCrk%C3%A7e-red.svg)](#)
 [![Etkileşimli Araçlar](https://img.shields.io/badge/Web%20Ara%C3%A7lar%C4%B1-GitHub%20Pages-teal.svg)](docs/index.html)
 [![Alıntılar Antolojisi](https://img.shields.io/badge/Al%C4%B1nt%C4%B1lar-90%2B%20%C3%87o%C4%9Fulcu%20Se%C3%A7ki-amber.svg)](alintilar.md)
+[![Açık Veri: JSON](https://img.shields.io/badge/A%C3%A7%C4%B1k%20Veri-JSON%20Kataloglar%C4%B1-indigo.svg)](data/quotes.json)
+[![7 Disiplin Sütunu](https://img.shields.io/badge/Disiplinler-7%20Ana%20S%C3%BCtun-slate.svg)](#)
 [![Kronoloji](https://img.shields.io/badge/Kronoloji-M%C3%96%206000%E2%80%932026-purple.svg)](kronoloji.md)
 [![Durum: Aktif Araştırma](https://img.shields.io/badge/Durum-Aktif%20Ara%C5%9Ft%C4%B1rma-brightgreen.svg)](#)
 
 ![Sis Perdesi — Dumanın Aralanıp Temiz Nefese Açılması](assets/images/sis-perdesi-hero.jpg)
 
-`sis-perdesi`; Amerika kıtasının şamanik ritüellerinden 19. yüzyılın sanayi devrimine, moleküler biyoloji ve nörobilimin ortaya koyduğu biyokimyasal tahribattan küresel ekonomi ve ekoloji yıkımına, bağımlılık psikolojisinden İslam fıkhına, kelami analizlere ve tasavvufi/metafizik *"duman, nefes ve ahir zaman"* okumalarına kadar tütün olgusunu **altı disiplin ekseninde** inceleyen açık kaynaklı bir araştırma, antoloji ve uygulama deposudur.
+`sis-perdesi`; Amerika kıtasının şamanik ritüellerinden 19. yüzyılın sanayi devrimine, moleküler biyoloji ve nörobilimin ortaya koyduğu biyokimyasal tahribattan küresel ekonomi ve ekoloji yıkımına, bağımlılık psikolojisinden uluslararası hukuk ve özgürlük-paternalizm tartışmalarına, İslam fıkhından kelami analizlere ve tasavvufi/metafizik *"duman, nefes ve ahir zaman"* okumalarına kadar tütün olgusunu **yedi disiplin ekseninde** inceleyen açık kaynaklı bir araştırma, açık veri ve uygulama deposudur.
 
 ---
 
@@ -43,12 +45,14 @@ Tütün olgusunu tek bir cümleyle özetleyen temel ampirik göstergeler:
 | Okuyucu Profili | Önerilen Başlangıç Rotası |
 | :--- | :--- |
 | **🔬 Bilim ve Tarih Araştırmacısı** | [Mezoamerika → Avrupa](tarihce/mezoamerika-avrupa.md) · [Kapsamlı Kronoloji](kronoloji.md) · [Duman Analizi](biyokimya/duman-analizi.md) · [Kaynakça](kaynakca.md) |
-| **🌐 Dünya Kültürleri & Aydınlar** | [Farklı Kültürlerde Tütün](kulturler-ve-edebiyat/dunya-kulturlerinde-tutun.md) · [Aydınlar & Edebiyat (Çoğulcu)](kulturler-ve-edebiyat/aydinlar-ve-edebiyat.md) |
+| **🌐 Dünya Kültürleri & Sanat** | [Farklı Kültürlerde Tütün](kulturler-ve-edebiyat/dunya-kulturlerinde-tutun.md) · [Aydınlar & Edebiyat (Çoğulcu)](kulturler-ve-edebiyat/aydinlar-ve-edebiyat.md) · [Resim, Sinema ve Müzik](kulturler-ve-edebiyat/sanat-muzik-ve-sinemada-tutun.md) |
+| **⚖️ Hukuk, Davalar & Özgürlük** | [Büyük Davalar, İhbarcılar & ISDS](hukuk-ve-politika/davalar-ve-lobicilik.md) · [Özgürlük vs. Paternalizm](hukuk-ve-politika/ozgurluk-ve-paternalizm.md) |
+| **🫀 Tıp ve Organ Sistemleri** | [Sistemik Organ Atlası](biyokimya/sistemik-etkiler-ve-ozel-gruplar.md) · [Duman Analizi](biyokimya/duman-analizi.md) · [Dopamin & MAO-B](biyokimya/dopamin-dongusu.md) |
 | **🌱 Bırakma Sürecindeki Birey** | [Etkileşimli Hesaplayıcı & Kriz Söndürücü](docs/index.html) · [Bilimsel Bırakma Rehberi](biyokimya/birakma-rehberi.md) · [21 Günlük Günlük Şablonu](birakma-gunlugu-sablonu.md) |
 | **💨 E-Sigara / Nargile Meraklısı** | [Yeni Nesil Nikotin Tuzağı](ekonomi-ve-ekoloji/yeni-nesil-urunler.md) · [Sıkça Sorulan Sorular (SSS)](sss.md) |
 | **🧠 Psikoloji ve Bağımlılık Analizi** | [Bağımlılık Psikolojisi & Fagerström](psikoloji-ve-sosyoloji/bagimlilik-psikolojisi.md) · [Kültür, Sinema ve Gençlik](psikoloji-ve-sosyoloji/kultur-sinema-ve-genclik.md) |
 | **🕌 Fıkhi ve Manevi İnceleme** | [Tarihi & Çağdaş Fetvalar](maneviyat/fikih-ve-fetvalar.md) · [Cinler, Koku ve İrade](maneviyat/cinler-koku-ve-irade.md) · [Metafizik Okuma](maneviyat/metafizik-okuma.md) |
-| **🖋️ Alıntılar ve Kavramlar** | [90+ Çoğulcu Alıntılar Antolojisi](alintilar.md) · [Çok Disiplinli Kavramlar Sözlüğü](sozluk.md) |
+| **🖋️ Alıntılar, SSS & Açık Veri** | [90+ Çoğulcu Alıntılar](alintilar.md) · [18 Maddelik SSS](sss.md) · [Kavramlar Sözlüğü](sozluk.md) · [`data/*.json`](data/quotes.json) |
 
 ---
 
@@ -60,14 +64,16 @@ Tütün olgusunu tek bir cümleyle özetleyen temel ampirik göstergeler:
 4. [Bilimsel, Moleküler ve Nörobiyolojik Analiz](#-4-bilimsel-moleküler-ve-nörobiyolojik-analiz)
 5. [Ekonomi, Ekoloji ve Yeni Nesil Nikotin Ürünleri](#-5-ekonomi-ekoloji-ve-yeni-nesil-nikotin-ürünleri)
 6. [Bağımlılık Psikolojisi, Kültür ve Tütün Kontrolü](#-6-bağımlılık-psikolojisi-kültür-ve-tütün-kontrolü)
-7. [İslami ve Fıkhi Perspektif](#-7-islami-ve-fıkhi-perspektif)
-8. [Spiritüel Boyut: Cinler, Koku ve İrade İlişkisi](#-8-spiritüel-boyut-cinler-koku-ve-irade-ilişkisi)
-9. [Metafizik Okuma: Nefes-i Rahmânî ve Ahir Zaman](#-9-metafizik-okuma-nefes-i-rahmânî-ve-ahir-zaman)
-10. [Disiplinlerarası Sentez: Sis Perdesini Aralamak İçin 5 Katmanlı Çıkış](#-10-disiplinlerarası-sentez-sis-perdesini-aralamak-için-5-katmanlı-çıkış)
-11. [Seçme Alıntılar Vitrini](#-11-seçme-alıntılar-vitrini)
-12. [Etkileşimli Web Uygulaması ve Uygulama Araçları](#-12-etkileşimli-web-uygulaması-ve-uygulama-araçları)
-13. [Depo Mimarisi ve İnceleme Rehberi](#-13-depo-mimarisi-ve-inceleme-rehberi)
-14. [Kaynakça, Katkı ve Lisans](#-14-kaynakça-katkı-ve-lisans)
+7. [Hukuk, Büyük Davalar ve Özgürlük–Paternalizm Tartışması](#-7-hukuk-büyük-davalar-ve-özgürlükpaternalizm-tartışması)
+8. [İslami ve Fıkhi Perspektif](#-8-islami-ve-fıkhi-perspektif)
+9. [Spiritüel Boyut: Cinler, Koku ve İrade İlişkisi](#-9-spiritüel-boyut-cinler-koku-ve-irade-ilişkisi)
+10. [Metafizik Okuma: Nefes-i Rahmânî ve Ahir Zaman](#-10-metafizik-okuma-nefes-i-rahmânî-ve-ahir-zaman)
+11. [Disiplinlerarası Sentez: Sis Perdesini Aralamak İçin 5 Katmanlı Çıkış](#-11-disiplinlerarası-sentez-sis-perdesini-aralamak-için-5-katmanlı-çıkış)
+12. [Seçme Alıntılar Vitrini](#-12-seçme-alıntılar-vitrini)
+13. [Açık Araştırma Veri Setleri (`data/`)](#-13-açık-araştırma-veri-setleri-data)
+14. [Etkileşimli Web Portalı ve Uygulama Araçları](#-14-etkileşimli-web-portalı-ve-uygulama-araçları)
+15. [Depo Mimarisi ve İnceleme Rehberi](#-15-depo-mimarisi-ve-inceleme-rehberi)
+16. [Kaynakça, Katkı ve Lisans](#-16-kaynakça-katkı-ve-lisans)
 
 ---
 
@@ -159,6 +165,7 @@ Tütün yalnızca tıbbi veya fıkhi bir mesele değil; beş kıtada bambaşka r
 | **İronik & Trajik Tanıklar** | **Italo Svevo, Sigmund Freud, Mark Twain, Christopher Hitchens, Yul Brynner** | *"Son sigara" (ultima sigaretta)* paradoksu, 30+ çene ameliyatına rağmen puroyu bırakamama ve son nefesteki açık uyarılar. |
 | **Ahlaki & Zihinsel Eleştirmenler** | **Lev Tolstoy, Balzac, Goethe, Mahatma Gandhi, Mehmed Âkif, Yûsuf Nâbî** | Vicdanın sesini uyuşturma eleştirisi, zihinsel tembellik, öz-denetim (*swaraj*) ve kahvehane ataleti eleştirisi. |
 | **Türk Edebiyatında İki Damar** | **Nâbî & Mehmed Âkif** vs. **Tanpınar, Sait Faik, Orhan Veli, Oğuz Atay** | Bir yanda toplumsal atalet ve israf eleştirisi; diğer yanda Boğaz kahvehanelerinin sükûneti ve modern insanın yalnızlık imgesi. |
+| **Resim, Sinema & Müzik** | **Van Gogh, René Magritte, Hollanda *Vanitas*, *The Insider*, *Thank You for Smoking*** | Ölüm/geçicilik sembolizmi (*"Bu bir pipo değildir"*), ihbarcı dramaları, lobicilik hicvi ve Anadolu Reji/Kolcu türküleri. |
 
 > *"Sigara, kusursuz bir hazzın kusursuz örneğidir. Enfestir ve insanı tatmin olmamış bırakır. Bundan daha fazla ne isteyebilirsiniz ki?"*
 > — **Oscar Wilde**, *Dorian Gray'in Portresi* (1891)
@@ -172,6 +179,7 @@ Tütün yalnızca tıbbi veya fıkhi bir mesele değil; beş kıtada bambaşka r
 > 📖 **Detaylı İncelemeler:**
 > - [Farklı Kültürlerde ve Medeniyetlerde Tütün](kulturler-ve-edebiyat/dunya-kulturlerinde-tutun.md)
 > - [Aydınlar, Filozoflar ve Yazarlar Sigara İçin Ne Dedi? (Çoğulcu Derleme)](kulturler-ve-edebiyat/aydinlar-ve-edebiyat.md)
+> - [Resim, Sinema ve Müzikte Tütün Estetiği ve Eleştirisi](kulturler-ve-edebiyat/sanat-muzik-ve-sinemada-tutun.md)
 
 ---
 
@@ -213,6 +221,7 @@ flowchart TD
 
 > 📖 **Detaylı İncelemeler:**
 > - [Dumanın Kimyasal Analizi, DNA Mutasyonları ve Katkı Kimyası](biyokimya/duman-analizi.md)
+> - [Baştan Ayağa Organ Sistemleri Atlası ve Özel Risk Grupları (Buerger, Gebelik, Cerrahi)](biyokimya/sistemik-etkiler-ve-ozel-gruplar.md)
 > - [Nikotin Reseptörleri, MAO-B İnhibisyonu, İnsula ve Dopamin Döngüsü](biyokimya/dopamin-dongusu.md)
 > - [Bilimsel Bırakma Rehberi, 5D Protokolü ve İyileşme Takvimi](biyokimya/birakma-rehberi.md)
 
@@ -274,7 +283,21 @@ Bağımlılığın sürmesi yalnızca reseptörlerden değil; zihnin ürettiği 
 
 ---
 
-## 🕌 7. İslami ve Fıkhi Perspektif
+## ⚖️ 7. Hukuk, Büyük Davalar ve Özgürlük–Paternalizm Tartışması
+
+Tütün meselesi aynı zamanda modern hukuk tarihinin en büyük tazminat davalarına ve siyaset felsefesinin en canlı **özgürlük vs. devlet korumacılığı** tartışmalarına sahne olmuştur:
+
+- **İhbarcılar ve 1998 MSA:** 1994'te *Brown & Williamson* eski araştırma başkanı **Dr. Jeffrey Wigand** amonyak temelli bağımlılık mühendisliğini ifşa etti; 1998'de imzalanan **Master Settlement Agreement** ile şirketler 206 milyar USD uzlaşmaya ve gizli belgelerini (**UCSF *Truth Tobacco Industry Documents***) kamuoyuna açmaya mecbur kaldı.
+- **ISDS Tahkim Zaferleri & FCTC Madde 5.3:** Philip Morris'in Avustralya ve Uruguay aleyhine açtığı uluslararası yatırım tahkimi davaları reddedilerek devletlerin halk sağlığı egemenliği tescillendi; WHO FCTC Madde 5.3 ise politikaların lobicilikten korunmasını zorunlu kıldı.
+- **John Stuart Mill (*Harm Principle*) Tartışması:** Bir yanda yetişkin özerkliği, mülkiyet hakkı, verginin dar gelirliler üzerindeki regresif etkisi ve yasakların karaborsa doğurması eleştirisi; diğer yanda pasif/üçüncü el dumanın başkasına zarar vermesi, başlamanın %85–90 oranında 18 yaş öncesi gerçekleşmesi ve kamusal sağlık maliyeti argümanları dengeli biçimde incelenir.
+
+> 📖 **Detaylı İncelemeler:**
+> - [Tütün Davaları, İhbarcılar, Uluslararası Tahkim ve Lobicilik](hukuk-ve-politika/davalar-ve-lobicilik.md)
+> - [Bireysel Özgürlük mü, Devlet Korumacılığı mı? (Mill, Dumansız Nesil ve Hukuk)](hukuk-ve-politika/ozgurluk-ve-paternalizm.md)
+
+---
+
+## 🕌 8. İslami ve Fıkhi Perspektif
 
 ![Mîzân, İlim ve Emanet Bilinci](assets/images/fikih-mizan-ve-emanet.jpg)
 
@@ -294,7 +317,7 @@ Tütün, Asr-ı Saadet'ten yaklaşık on asır sonra Eski Dünya'ya ulaştığı
 
 ---
 
-## 👁️ 8. Spiritüel Boyut: Cinler, Koku ve İrade İlişkisi
+## 👁️ 9. Spiritüel Boyut: Cinler, Koku ve İrade İlişkisi
 
 Havas literatürü, rukye tecrübeleri ve halk irfanında *"cinlerin sigara dumanını sevdiği ve sigara içen kişilere daha kolay yaklaştığı"* yönünde yaygın bir anlatı vardır. Bu konuda doğrudan *"sigara içene kesin cin musallat olur"* şeklinde sahih bir ayet veya hadis **bulunmamakla birlikte**, meselenin İslam kelamı ve tasavvuf içi mantığı şu temellere dayanır:
 
@@ -312,7 +335,7 @@ Havas literatürü, rukye tecrübeleri ve halk irfanında *"cinlerin sigara duma
 
 ---
 
-## 🌌 9. Metafizik Okuma: Nefes-i Rahmânî ve Ahir Zaman
+## 🌌 10. Metafizik Okuma: Nefes-i Rahmânî ve Ahir Zaman
 
 ![Elementler, Nefes-i Rahmânî ve Sis Perdesinin Aralanması](assets/images/maneviyat-nefes-i-rahmani.jpg)
 
@@ -333,7 +356,7 @@ Tütünün ve dumanın tam olarak insanlık tarihinin son evresinde (sanayi ça�
 
 ---
 
-## 🔓 10. Disiplinlerarası Sentez: Sis Perdesini Aralamak İçin 5 Katmanlı Çıkış
+## 🔓 11. Disiplinlerarası Sentez: Sis Perdesini Aralamak İçin 5 Katmanlı Çıkış
 
 ![Özgürlük, İyileşme ve Temiz Nefes Ufku](assets/images/ozgurluk-temiz-nefes-banner.jpg)
 
@@ -357,7 +380,7 @@ flowchart LR
 
 ---
 
-## 🖋️ 11. Seçme Alıntılar Vitrini
+## 🖋️ 12. Seçme Alıntılar Vitrini
 
 ![Aydınlar, Edebiyat ve Çoğulcu Düşünce](assets/images/aydinlar-ve-edebiyat-banner.jpg)
 
@@ -374,31 +397,48 @@ Tüm disiplinlerden ve dünya aydınlarından **90+ çoğulcu söz ve metin** i�
 
 ---
 
-## 🛠️ 12. Etkileşimli Web Uygulaması ve Uygulama Araçları
+## 📦 13. Açık Araştırma Veri Setleri (`data/`)
 
-Depo, okumaların yanında doğrudan karar ve bırakma sürecine destek olmak için sıfır bağımlılıklı bir web arayüzü ([docs/index.html](docs/index.html)) içerir:
+Araştırmacılar, öğrenciler ve yazılım geliştiriciler için deponun temel bulguları temiz ve yapılandırılmış UTF-8 JSON veri setleri olarak da sunulmaktadır:
 
-1. **💰 Maliyet, Sağlık ve Ekoloji Hesaplayıcı:** Günlük tüketim ve paket fiyatıyla 1–20 yıllık maddi kayıp, bileşik birikim, tahmini ömür etkisi, katran ve izmarit/su/ağaç ayak izi simülasyonu.
+| Veri Seti | İçerik | Kayıt Sayısı |
+| :--- | :--- | :--- |
+| [`data/quotes.json`](data/quotes.json) | Kategori, tutum (*stance*: `bilimsel`, `savunan`, `estetik`, `ironik`, `elestirel`, `manevi`, `tarihsel`), yazar, eser ve yıl etiketli alıntılar | 38 kayıt |
+| [`data/timeline.json`](data/timeline.json) | MÖ 6000–2022 arası tarih, kültür, tıp, ekonomi ve hukuk dönüm noktaları | 26 kayıt |
+| [`data/products-comparison.json`](data/products-comparison.json) | Klasik sigara, sarma tütün, e-sigara, HTP, nargile ve nikotin keselerinin teknik karşılaştırması | 6 ürün |
+
+---
+
+## 🛠️ 14. Etkileşimli Web Portalı ve Uygulama Araçları
+
+Depo, okumaların yanında doğrudan karar, araştırma ve bırakma sürecine destek olmak için sıfır bağımlılıklı bir web portalı ([docs/index.html](docs/index.html)) içerir:
+
+1. **💰 Maliyet, Sağlık ve Ekoloji Hesaplayıcı:** Günlük tüketim ve paket fiyatıyla (`localStorage` hafızalı) 1–20 yıllık maddi kayıp, bileşik birikim, tahmini ömür etkisi, katran ve izmarit/su/ağaç ayak izi simülasyonu.
 2. **🧪 Fagerström Bağımlılık Testi (FTND):** 6 soruluk anlık bağımlılık düzeyi ve klinik destek yönlendirmesi.
 3. **🌬️ 5D Kriz Söndürücü & 4-4-6 Nefes Egzersizi:** Canlı animasyonlu nefes rehberi ve 3 dakikalık istek dalgası sayacı.
-4. **⏱️ Etkileşimli İyileşme Takvimi:** 20 dakikadan 15 yıla kadar biyolojik yenilenme durakları.
-5. **📚 Arşiv Gezgini & Alıntı Seçici:** Tüm bölümlere hızlı erişim ve kategori filtreli hikmet seçici.
+4. **🔬 Ürün Karşılaştırma Laboratuvarı:** İki nikotin/tütün ürününü sıcaklık, toksin profili, CO yükü, nikotin hızı ve mit/gerçek ekseninde yan yana kıyaslama aracı.
+5. **🎯 "Gerçek mi, Mit mi?" Bilgi Testi:** 8 soruluk anında açıklamalı etkileşimli mit-kırıcı quiz.
+6. **⏱️ Etkileşimli İyileşme Takvimi & 📚 Canlı Arşiv Gezgini:** 20 dk–15 yıl durakları, anahtar kelime aramalı belge gezgini, tutum filtreli ve tek tık kopyalanabilir alıntı seçici.
 
 > 💡 **GitHub Pages Etkinleştirme:** Depo ayarlarında (`Settings → Pages → Source: Deploy from a branch → main / docs`) seçildiğinde bu arayüz doğrudan canlı web uygulaması olarak yayınlanır. Yerelde görüntülemek için `docs/index.html` dosyasını tarayıcıda açabilirsiniz.
 
 ---
 
-## 📁 13. Depo Mimarisi ve İnceleme Rehberi
+## 📁 15. Depo Mimarisi ve İnceleme Rehberi
 
 ```text
 sis-perdesi/
 ├── README.md                          # Ana monografi ve sentez metni
-├── alintilar.md                       # 8 bölüm, 55+ kaynaklı seçme alıntılar antolojisi
+├── alintilar.md                       # 11 bölüm, 97 kayıtlı çoğulcu alıntılar antolojisi
 ├── kronoloji.md                       # MÖ 6000'den 2026'ya tütün tarihi zaman çizelgesi
 ├── sozluk.md                          # Çok disiplinli kavramlar sözlüğü
-├── sss.md                             # Sıkça sorulan sorular ve yaygın mitler
+├── sss.md                             # 18 maddelik sıkça sorulan sorular ve yaygın mitler
 ├── birakma-gunlugu-sablonu.md         # 21 günlük pratik irade ve bırakma çalışma defteri
-├── kaynakca.md                        # Akademik, tıbbi, ekonomik, ekolojik ve dini kaynakça
+├── kaynakca.md                        # Akademik, tıbbi, hukuki, edebi ve dini kaynakça
+├── data/                              # Makine tarafından okunabilir açık JSON veri setleri
+│   ├── quotes.json
+│   ├── timeline.json
+│   └── products-comparison.json
 ├── CONTRIBUTING.md                    # Katkı rehberi ve yazım ilkeleri
 ├── LICENSE                            # MIT Lisansı
 ├── .editorconfig                      # UTF-8 ve satır sonu standardizasyonu
@@ -431,9 +471,11 @@ sis-perdesi/
 │   └── endustriyel-yayilim.md         # Bonsack, 1954 Plaza zirvesi, Bernays ve 1998 MSA
 ├── kulturler-ve-edebiyat/
 │   ├── dunya-kulturlerinde-tutun.md   # Japonya, Çin, İran, Rusya, Hindistan ve dünya dinleri
-│   └── aydinlar-ve-edebiyat.md        # Savunan, estetize eden, ironik ve eleştiren aydınlar
+│   ├── aydinlar-ve-edebiyat.md        # Savunan, estetize eden, ironik ve eleştiren aydınlar
+│   └── sanat-muzik-ve-sinemada-tutun.md # Van Gogh, Magritte, film noir, The Insider ve halk türküleri
 ├── biyokimya/
 │   ├── duman-analizi.md               # 7.000+ bileşen, TP53 mutasyonları ve katkı kimyası
+│   ├── sistemik-etkiler-ve-ozel-gruplar.md # 10 organ sistemi atlası, Buerger, gebelik ve cerrahi
 │   ├── dopamin-dongusu.md             # α4β2 reseptörleri, MAO-B, insula ve allostaz
 │   └── birakma-rehberi.md             # İyileşme takvimi, 5D protokolü ve kanıta dayalı yöntemler
 ├── ekonomi-ve-ekoloji/
@@ -443,6 +485,9 @@ sis-perdesi/
 ├── psikoloji-ve-sosyoloji/
 │   ├── bagimlilik-psikolojisi.md      # Bilişsel çelişki, Prochaska 5 evre ve Fagerström testi
 │   └── kultur-sinema-ve-genclik.md    # Sinema, ergen beyni, WHO FCTC/MPOWER ve 4207 sayılı Kanun
+├── hukuk-ve-politika/
+│   ├── davalar-ve-lobicilik.md        # Jeffrey Wigand, 1998 MSA, ISDS tahkim ve FCTC Madde 5.3
+│   └── ozgurluk-ve-paternalizm.md     # J.S. Mill Zarar İlkesi, dumansız nesil ve hukuk felsefesi
 └── maneviyat/
     ├── fikih-ve-fetvalar.md           # Dört mezhep matrisi, usûl-i fıkıh ve çağdaş fetva kurulları
     ├── cinler-koku-ve-irade.md        # Kelami sınırlar, koku/melek dengesi ve zaaf kapısı
@@ -451,7 +496,7 @@ sis-perdesi/
 
 ---
 
-## 🤝 14. Kaynakça, Katkı ve Lisans
+## 🤝 16. Kaynakça, Katkı ve Lisans
 
 - **Referans Dosyaları:** [alintilar.md](alintilar.md) · [kronoloji.md](kronoloji.md) · [sozluk.md](sozluk.md) · [sss.md](sss.md) · [birakma-gunlugu-sablonu.md](birakma-gunlugu-sablonu.md) · [kaynakca.md](kaynakca.md)
 - **Katkıda Bulunma:** Tarihsel belgeler, hakemli tıbbi veriler, fıkhi metin referansları veya kavramsal düzeltmeler için [CONTRIBUTING.md](CONTRIBUTING.md) rehberini inceleyip Pull Request gönderebilir ya da Issue açabilirsiniz. Katkı öncesi `python scripts/validate_repo.py` ve `node --check docs/app.js` kontrollerini çalıştırabilirsiniz.
