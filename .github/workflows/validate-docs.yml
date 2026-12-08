@@ -23,6 +23,9 @@ jobs:
         with:
           node-version: "20"
 
+      - name: Tek kaynaklı web veri paketlerini doğrula
+        run: python scripts/build_site_data.py --check
+
       - name: Depo kodlama, JSON ve Markdown bağlantı doğrulaması
         run: python scripts/validate_repo.py
 
@@ -33,4 +36,7 @@ jobs:
         run: python scripts/repo_stats.py
 
       - name: Web uygulaması sözdizimi kontrolü
-        run: node --check docs/app.js
+        run: |
+          node --check docs/data-bundle.js
+          node --check docs/docs-bundle.js
+          node --check docs/app.js

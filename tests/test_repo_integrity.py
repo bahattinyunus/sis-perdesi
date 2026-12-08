@@ -29,7 +29,7 @@ class TestRepoIntegrity(unittest.TestCase):
 
     def test_json_datasets_schema_and_unique_ids(self) -> None:
         quotes = json.loads((ROOT / "data" / "quotes.json").read_text(encoding="utf-8"))
-        self.assertGreaterEqual(len(quotes), 35)
+        self.assertGreaterEqual(len(quotes), 60)
         q_ids = [item["id"] for item in quotes]
         self.assertEqual(len(q_ids), len(set(q_ids)), "Duplicate IDs in quotes.json")
         for item in quotes:
@@ -85,6 +85,38 @@ class TestRepoIntegrity(unittest.TestCase):
             [],
             msg=f"JS references missing DOM IDs in docs/index.html: {missing}",
         )
+
+    def test_docs_images_match_root_assets(self) -> None:
+        root_imgs = sorted((ROOT / "assets" / "images").glob("*.jpg"))
+        docs_imgs_dir = ROOT / "docs" / "assets" / "images"
+        self.assertTrue(docs_imgs_dir.exists(), "docs/assets/images directory is missing.")
+        for img in root_imgs:
+            copy_path = docs_imgs_dir / img.name
+            self.assertTrue(copy_path.exists(), f"Missing web asset copy: {copy_path}")
+            self.assertEqual(
+                img.stat().st_size,
+                copy_path.stat().st_size,
+                f"Web asset size mismatch for {img.name}",
+            )
+
+    def test_site_bundles_in_sync_with_sources(self) -> None:
+        result = subprocess.run(
+            [sys.executable, str(ROOT / "scripts" / "build_site_data.py"), "--check"],
+            cwd=ROOT,
+            capture_output=True,
+            text=True,
+        )
+        self.assertEqual(
+            result.returncode,
+            0,
+            msg=f"build_site_data.py --check failed:\n{result.stdout}\n{result.stderr}",
+        )
+
+    def test_netlify_config_and_gitignore(self) -> None:
+        netlify_toml = (ROOT / "netlify.toml").read_text(encoding="utf-8")
+        self.assertIn('publish = "docs"', netlify_toml)
+        gitignore = (ROOT / ".gitignore").read_text(encoding="utf-8")
+        self.assertIn(".netlify/", gitignore)
 
 
 if __name__ == "__main__":

@@ -6,6 +6,20 @@
 
 ---
 
+## [v4.0.0] — Tek Kaynaklı Veri Hattı, Sayfa İçi Monografi Okuyucu, SVG Kanıt Panosu ve Netlify Yayını
+- **Tek Kaynaklı Derleme Hattı (`scripts/build_site_data.py`):**
+  - `data/*.json` ve 27 Markdown belgesini tek noktadan derleyerek `docs/data-bundle.js` ve `docs/docs-bundle.js` dosyalarını deterministik biçimde üreten (ve `--check` ile senkron doğrulayan) yapı kuruldu; `docs/app.js` içindeki kopyalanmış sabit veriler kaldırıldı.
+- **Genişletilmiş Veri & Kültür Seçkisi:**
+  - `data/quotes.json` 38 kayıttan **60 çoğulcu kayda** genişletildi; `README.md` 3. bölümü ve tüm ana bölümleri bol alıntılı monografi formatına yükseltildi.
+- **Web Portalı v4 (`docs/` & `https://sis-perdesi.netlify.app`):**
+  - **Sayfa İçi Tam Monografi Okuyucu:** Bento sütun kartları, 27 arşiv belgesi, 38 sözlük kavramı ve dahili `.md` bağlantıları doğrudan site içi biçimlendirilmiş Markdown okuyucu modalında açılır hale getirildi.
+  - **Ampirik Veri & Kanıt Panosu:** BMJ (2004) ömür kazanımı, Cochrane tedavi çarpanları, NEJM (2008) sosyal ağ bulaşması ve piroliz ısı profili için etkileşimli SVG grafikler eklendi.
+  - **Yeni Keşif Araçları:** `Ctrl+K` tam metin arama paleti, 6 sekmeli Dünya Kültürleri ve İnançlar Atlası, 38 terimli Kavramlar Sözlüğü, saniye saniye işleyen kişisel bırakma sayacı, HTML5 Canvas parçacık katmanı, `404.html`, `manifest.webmanifest`, `robots.txt` ve `sitemap.xml` eklendi.
+- **Canlı Yayın & CI Sertleştirme:**
+  - `netlify.toml` ve `.gitignore` ile Netlify yayını yapılandırıldı; `tests/test_repo_integrity.py` 7 otomatik bütünlük testine çıkarıldı.
+
+---
+
 ## [v3.0.0] — Hukuk Sütunu, Klinik Farmakoloji, Açık Veri ve Test Altyapısı
 - **Yeni Hukuk & Siyaset Felsefesi Sütunu (`hukuk-ve-politika/`):**
   - 1954–1994 dava duvarı, ihbarcı Dr. Jeffrey Wigand, 1998 MSA (206 milyar USD), ISDS tahkim davaları ve WHO FCTC Madde 5.3 ([davalar-ve-lobicilik.md](hukuk-ve-politika/davalar-ve-lobicilik.md)).

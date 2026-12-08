@@ -9,6 +9,8 @@
   <meta property="og:description" content="7 disiplinli açık kaynak araştırma, 50+ çoğulcu alıntı galerisi ve etkileşimli bırakma/karşılaştırma laboratuvarı." />
   <meta property="og:image" content="assets/images/sis-perdesi-title-banner.jpg" />
   <meta name="theme-color" content="#070a0f" />
+  <link rel="canonical" href="https://sis-perdesi.netlify.app/" />
+  <link rel="manifest" href="manifest.webmanifest" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23e07a3f'/%3E%3Cstop offset='100%25' stop-color='%2334d399'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23070a0f'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='url(%23g)' stroke-width='4'/%3E%3Cpath d='M22 36c4-9 16-9 20-16-2 11-8 20-20 16z' fill='%2334d399'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -34,6 +36,7 @@
         <a href="#yedi-sutun">7 Sütun</a>
         <a href="#kultur-atlas">Kültürler</a>
         <a href="#aydinlar-galerisi">Aydınlar</a>
+        <a href="#veri-panosu">Veri Panosu</a>
         <a href="#hesaplayici">Hesaplayıcı</a>
         <a href="#fagerstrom">Test</a>
         <a href="#karsilastirma">Karşılaştır</a>
@@ -133,6 +136,7 @@
                 <option value="ironik">İronik / Trajik</option>
                 <option value="elestirel">Eleştirel</option>
                 <option value="bilimsel">Bilimsel</option>
+                <option value="tarihsel">Tarihsel</option>
                 <option value="manevi">Manevi / Fıkhi</option>
               </select>
             </div>
@@ -277,6 +281,7 @@
             <button type="button" class="chip" data-stance="ironik">İronik &amp; Trajik</button>
             <button type="button" class="chip" data-stance="elestirel">Eleştirel &amp; Ahlaki</button>
             <button type="button" class="chip" data-stance="bilimsel">Bilim &amp; Hukuk</button>
+            <button type="button" class="chip" data-stance="tarihsel">Tarihsel</button>
             <button type="button" class="chip" data-stance="manevi">Fıkıh &amp; Tasavvuf</button>
           </div>
         </div>
@@ -285,8 +290,24 @@
       </div>
     </section>
 
+    <!-- AMPİRİK VERİ & KANIT PANOSU -->
+    <section id="veri-panosu" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">02 · Ampirik Veri &amp; Kanıt Panosu</span>
+          <h2>Bilimsel Bulguların Görsel Anatomisi</h2>
+          <p>Hakemli epidemiyoloji, Cochrane meta-analizleri, sosyal ağ çalışmaları ve toksikoloji verilerini etkileşimli SVG grafiklerle inceleyin.</p>
+        </div>
+
+        <div class="card chart-card reveal">
+          <div id="chartTabs" class="filter-bar" role="tablist" aria-label="Bilimsel Grafik Seçimi"></div>
+          <div id="chartStage" class="chart-stage" role="tabpanel" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
     <!-- 01 HESAPLAYICI -->
-    <section id="hesaplayici" class="section">
+    <section id="hesaplayici" class="section section-alt">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-tag">02 · Nicel Analiz</span>
@@ -376,7 +397,7 @@
     </section>
 
     <!-- 02 FAGERSTRÖM -->
-    <section id="fagerstrom" class="section section-alt">
+    <section id="fagerstrom" class="section">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-tag">03 · Klinik Ölçek</span>
@@ -464,7 +485,7 @@
     </section>
 
     <!-- 03 ÜRÜN KARŞILAŞTIRMA -->
-    <section id="karsilastirma" class="section">
+    <section id="karsilastirma" class="section section-alt">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-tag">04 · Toksikoloji Laboratuvarı</span>
@@ -497,7 +518,7 @@
     </section>
 
     <!-- 04 MİT TESTİ -->
-    <section id="mit-testi" class="section section-alt">
+    <section id="mit-testi" class="section">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-tag">05 · Bilgi ve Farkındalık</span>
@@ -528,7 +549,7 @@
     </section>
 
     <!-- 05 KRİZ SÖNDÜRÜCÜ -->
-    <section id="kriz-araci" class="section">
+    <section id="kriz-araci" class="section section-alt">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-tag">06 · Akut Müdahale</span>
@@ -603,7 +624,7 @@
     </section>
 
     <!-- 06 BİYOLOJİK İYİLEŞME -->
-    <section id="takvim" class="section section-alt">
+    <section id="takvim" class="section">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-tag">07 · Biyolojik Onarım</span>
@@ -619,7 +640,7 @@
     </section>
 
     <!-- 07 TARİH ÇİZELGESİ -->
-    <section id="tarih-cizelgesi" class="section">
+    <section id="tarih-cizelgesi" class="section section-alt">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-tag">08 · Tarihsel Perspektif</span>
@@ -642,7 +663,7 @@
     </section>
 
     <!-- 08 21 GÜNLÜK TAKİP -->
-    <section id="gunluk-takip" class="section section-alt">
+    <section id="gunluk-takip" class="section">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-tag">09 · 21 Günlük İrade Takipçisi</span>
@@ -684,7 +705,7 @@
     </section>
 
     <!-- 09 SÖZLÜK -->
-    <section id="sozluk" class="section">
+    <section id="sozluk" class="section section-alt">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-tag">10 · Çok Disiplinli Kavramlar Sözlüğü</span>
@@ -713,7 +734,7 @@
     </section>
 
     <!-- 10 ARŞİV -->
-    <section id="arsiv" class="section section-alt">
+    <section id="arsiv" class="section">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-tag">11 · Çok Disiplinli Kütüphane</span>
@@ -782,15 +803,18 @@
 
   <!-- SAYFA İÇİ MONOGRAFİ OKUYUCU MODAL -->
   <div id="docModal" class="modal-backdrop" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <div class="modal-dialog card">
+    <div class="modal-dialog modal-reader card">
       <div class="modal-head">
-        <span id="modalKicker" class="badge">Disiplin Özeti</span>
+        <div class="modal-head-meta">
+          <span id="modalKicker" class="badge">Monografi Okuyucu</span>
+          <span id="modalMeta" class="mono-tag muted small-text"></span>
+        </div>
         <button id="modalCloseBtn" type="button" class="icon-btn" aria-label="Pencereyi kapat">✕ Kapat</button>
       </div>
       <h2 id="modalTitle" class="modal-title"></h2>
-      <div id="modalBody" class="modal-body"></div>
+      <div id="modalBody" class="modal-body md-content"></div>
       <div class="modal-foot">
-        <a id="modalGithubLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Tam Monografiyi GitHub’da Oku ↗</a>
+        <a id="modalGithubLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub’da Kaynak Dosyayı Aç ↗</a>
       </div>
     </div>
   </div>
@@ -799,13 +823,15 @@
   <div id="cmdModal" class="modal-backdrop" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="Hızlı arama">
     <div class="modal-dialog cmd-dialog card">
       <div class="cmd-head">
-        <input id="cmdInput" type="search" placeholder="Bölümler, 54 alıntı, 38 kavram ve 27 belge içinde ara..." aria-label="Portal içinde hızlı ara" />
+        <input id="cmdInput" type="search" placeholder="Bölümler, 60 alıntı, 38 kavram ve 27 tam monografi içinde ara..." aria-label="Portal içinde hızlı ara" />
         <button id="cmdCloseBtn" type="button" class="icon-btn" aria-label="Kapat">Esc</button>
       </div>
       <div id="cmdResults" class="cmd-results"></div>
     </div>
   </div>
 
+  <script src="data-bundle.js"></script>
+  <script src="docs-bundle.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

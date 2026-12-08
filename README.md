@@ -708,7 +708,7 @@ Araştırmacılar, öğrenciler ve yazılım geliştiriciler için deponun temel
 
 | Veri Seti | İçerik | Kayıt Sayısı |
 | :--- | :--- | :--- |
-| [`data/quotes.json`](data/quotes.json) | Kategori, tutum (*stance*: `bilimsel`, `savunan`, `estetik`, `ironik`, `elestirel`, `manevi`, `tarihsel`), yazar, eser ve yıl etiketli alıntılar | 38 kayıt |
+| [`data/quotes.json`](data/quotes.json) | Kategori, tutum (*stance*: `bilimsel`, `savunan`, `estetik`, `ironik`, `elestirel`, `manevi`, `tarihsel`), yazar, eser ve yıl etiketli alıntılar | 60 kayıt |
 | [`data/timeline.json`](data/timeline.json) | MÖ 6000–2022 arası tarih, kültür, tıp, ekonomi ve hukuk dönüm noktaları | 26 kayıt |
 | [`data/products-comparison.json`](data/products-comparison.json) | Klasik sigara, sarma tütün, e-sigara, HTP, nargile ve nikotin keselerinin teknik karşılaştırması | 6 ürün |
 | [`data/glossary.json`](data/glossary.json) | 7 disiplinden temel teknik, hukuki, kültürel ve manevi kavram tanımları | 38 kayıt |
@@ -719,15 +719,15 @@ Araştırmacılar, öğrenciler ve yazılım geliştiriciler için deponun temel
 
 Depo, okumaların yanında doğrudan karar, araştırma ve bırakma sürecine destek olmak için **[sis-perdesi.netlify.app](https://sis-perdesi.netlify.app)** adresinde canlı yayında olan sıfır bağımlılıklı bir web portalı ([docs/index.html](docs/index.html)) içerir:
 
-1. **🏛️ 7 Disiplin Bento Vitrini, Sayfa İçi Okuyucu & Dünya Kültürleri Atlası:** 12 özel editoryal görselle desteklenen 7 ana sütun kartları (tıklandığında sayfa içi özet okuyucuyu açar) ile *Chanupa*, Japon *Kiseru*, 1891 İran Tönbeki Boykotu ve 6 büyük inanç geleneği matrisi.
-2. **🖋️ 54+ Çoğulcu Alıntı Galerisi & ⚡ `Ctrl+K` Hızlı Arama Paleti:** Savunan, estetik, ironik/trajik, eleştirel, bilimsel ve manevi tutumlara göre filtrelenebilir söz duvarı ve tüm bölümler/kavramlar/belgeler içinde anlık klavye araması.
-3. **💰 Maliyet, Sağlık ve Ekoloji Hesaplayıcı + WHO Hız Projeksiyonu:** Günlük tüketim ve paket fiyatıyla (`localStorage` hafızalı) 1–20 yıllık maddi kayıp, bileşik birikim, tahmini ömür etkisi, katran ve izmarit/su/ağaç ayak izi simülasyonu.
+1. **🏛️ 7 Disiplin Bento Vitrini, Sayfa İçi Tam Monografi Okuyucu & Dünya Kültürleri Atlası:** 12 özel editoryal görselle desteklenen 7 ana sütun kartları ve 27 arşivin tamamı doğrudan sayfa içinde biçimlendirilmiş Markdown okuyucuda açılır; *Chanupa*, Japon *Kiseru*, 1891 İran Tönbeki Boykotu ve 6 büyük inanç geleneği matrisi sekmelerle incelenir.
+2. **🖋️ 60 Çoğulcu Alıntı Galerisi & ⚡ `Ctrl+K` Tam Metin Arama Paleti:** `data/quotes.json` tek kaynağından beslenen tutum filtreli söz duvarı ile tüm bölümler, kavramlar, alıntılar ve 27 monografinin tam metni içinde anlık klavye araması.
+3. **📈 Ampirik Veri & Kanıt Panosu + 💰 Maliyet/Ekoloji Hesaplayıcı:** BMJ (2004) ömür kazanımı, Cochrane tedavi çarpanları, NEJM (2008) sosyal ağ bulaşması ve piroliz ısı profili SVG grafikleri ile 1–20 yıllık finansal/ekolojik simülasyon ve WHO hız projeksiyonu.
 4. **🧪 Fagerström Bağımlılık Testi (FTND):** SVG göstergeli 6 soruluk anlık bağımlılık düzeyi ve klinik destek yönlendirmesi.
 5. **🌬️ 5D Kriz Söndürücü & 4-4-6 Nefes Egzersizi:** Canlı animasyonlu nefes rehberi ve 3 dakikalık istek dalgası sayacı.
 6. **🔬 Ürün Karşılaştırma Laboratuvarı & 🎯 "Gerçek mi, Mit mi?" Testi:** Altı nikotin/tütün ürününü yan yana kıyaslama laboratuvarı ve 8 soruluk anında açıklamalı mit-kırıcı quiz.
 7. **⏳ Etkileşimli Tarih Çizelgesi, 📓 Canlı Bırakma Sayacı & 📚 38 Kavram Sözlüğü:** Son sigara tarihine göre saniye saniye işleyen kişisel sayaç, Markdown çıktılı 21 günlük takip defteri, 38 kavramlık sözlük, 27 belgelik canlı arşiv gezgini ve koyu *"Sis"* / aydınlık *"Berrak"* tema desteği.
 
-> 🚀 **Canlı Yayın & Dağıtım:** Web portalı [netlify.toml](netlify.toml) yapılandırmasıyla **[https://sis-perdesi.netlify.app](https://sis-perdesi.netlify.app)** üzerinde yayındadır; ayrıca GitHub Pages (`main / docs`) üzerinden veya yerelde [docs/index.html](docs/index.html) dosyasını tarayıcıda açarak da çalıştırılabilir.
+> 🚀 **Canlı Yayın & Tek Kaynaklı Derleme:** Web portalı [netlify.toml](netlify.toml) yapılandırmasıyla **[https://sis-perdesi.netlify.app](https://sis-perdesi.netlify.app)** üzerinde yayındadır. `data/*.json` veya `.md` kaynakları güncellendiğinde `python scripts/build_site_data.py` komutu `docs/data-bundle.js` ve `docs/docs-bundle.js` paketlerini deterministik olarak yeniden üretir; ayrıca GitHub Pages (`main / docs`) veya yerelde [docs/index.html](docs/index.html) üzerinden de çalıştırılabilir.
 
 ---
 
@@ -742,7 +742,7 @@ sis-perdesi/
 ├── sss.md                             # 18 maddelik sıkça sorulan sorular ve yaygın mitler
 ├── birakma-gunlugu-sablonu.md         # 21 günlük pratik irade ve bırakma çalışma defteri
 ├── kaynakca.md                        # Akademik, tıbbi, hukuki, edebi ve dini kaynakça
-├── CHANGELOG.md                       # Sürüm geçmişi (v1.0.0 – v3.0.0)
+├── CHANGELOG.md                       # Sürüm geçmişi (v1.0.0 – v4.0.0)
 ├── data/                              # Makine tarafından okunabilir açık JSON veri setleri
 │   ├── quotes.json
 │   ├── timeline.json
@@ -759,8 +759,14 @@ sis-perdesi/
 │   └── workflows/validate-docs.yml    # Otomatik UTF-8, bağlantı ve JS doğrulama CI iş akışı
 ├── docs/                              # Canlı web uygulaması (Netlify & GitHub Pages)
 │   ├── index.html
+│   ├── 404.html
 │   ├── styles.css
 │   ├── app.js
+│   ├── data-bundle.js                 # Otomatik üretilen açık veri paketi
+│   ├── docs-bundle.js                 # Otomatik üretilen tam monografi paketi
+│   ├── manifest.webmanifest
+│   ├── robots.txt
+│   ├── sitemap.xml
 │   └── assets/images/                 # Web yayını için kopyalanmış 12 editoryal görsel
 ├── assets/images/                     # Depo için üretilmiş 12 özel editoryal görsel
 │   ├── sis-perdesi-title-banner.jpg   # Ultra-geniş tepe başlık banner'ı (SİS PERDESİ)
@@ -776,6 +782,7 @@ sis-perdesi/
 │   ├── maneviyat-nefes-i-rahmani.jpg  # Anikonik avlu ve şafak ışığı
 │   └── ozgurluk-temiz-nefes-banner.jpg # İyileşme ve temiz nefes ufku
 ├── scripts/
+│   ├── build_site_data.py             # Tek kaynaklı JS veri ve monografi paketi derleyicisi
 │   ├── validate_repo.py               # Depo bütünlüğü, UTF-8, JSON ve bağlantı denetleyicisi
 │   └── repo_stats.py                  # Sıfır bağımlılıklı depo istatistikleri CLI aracı
 ├── tests/

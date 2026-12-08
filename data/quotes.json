@@ -340,5 +340,203 @@
     "work": "Cigarettes Are Sublime",
     "year": "1993",
     "text": "Sigara, tehlikeli ve ölümcül doğasına rağmen modern edebiyatta estetik bir 'yüce' (sublime) ve melankolik cazibe üretmiştir."
+  },
+  {
+    "id": "q39",
+    "category": "aydinlar",
+    "stance": "estetik",
+    "author": "Charles Baudelaire",
+    "work": "Kötülük Çiçekleri (La Pipe, düzyazı aktarım)",
+    "year": "1857",
+    "text": "Ben bir yazarın piposuyum; gökyüzü gibi mavi bir duman sararım efendimin etrafını ve çalışmaktan yorulan ruhunu okşayıp acılarını uyuturum."
+  },
+  {
+    "id": "q40",
+    "category": "aydinlar",
+    "stance": "savunan",
+    "author": "G. K. Chesterton",
+    "work": "Sivil Özgürlükler Yazıları (kavramsal özet)",
+    "year": "1910",
+    "text": "İnsanın elinden masum bir keyfi ve dost meclislerinin sıcak dumanını zorla almaya kalkan katı yasakçılık, çoğu zaman iyileştirmek istediği alışkanlıktan daha büyük bir özgürlük kaybına yol açar."
+  },
+  {
+    "id": "q41",
+    "category": "aydinlar",
+    "stance": "estetik",
+    "author": "J. R. R. Tolkien",
+    "work": "Yüzüklerin Efendisi (Pipo Otu geleneği, kavramsal özet)",
+    "year": "1954",
+    "text": "Uzun bir yolculuğun ardından oturup pipo otunu yakmak, en fırtınalı günlerin ortasında bile insana yuvayı, barışı ve sade bir dostluk sofrasını hatırlatır."
+  },
+  {
+    "id": "q42",
+    "category": "aydinlar",
+    "stance": "savunan",
+    "author": "C. S. Lewis",
+    "work": "Devlet Paternalizmi Eleştirisi (kavramsal özet)",
+    "year": "1958",
+    "text": "Bırakın insanlar kendi dumanlarının bedelini kendileri hesaplasın; çünkü devletin her küçük keyfe dadılık etmeye başlaması özgür bireyin sonudur."
+  },
+  {
+    "id": "q43",
+    "category": "aydinlar",
+    "stance": "estetik",
+    "author": "Rudyard Kipling",
+    "work": "The Betrothed",
+    "year": "1886",
+    "text": "Bir kadın yalnızca bir kadındır, ama iyi bir puro gerçek bir duman şölenidir."
+  },
+  {
+    "id": "q44",
+    "category": "aydinlar",
+    "stance": "ironik",
+    "author": "Mark Twain",
+    "work": "Özdeyişler",
+    "year": "19. yy",
+    "text": "Sigarayı bırakmak dünyanın en kolay işidir; bunu çok iyi biliyorum çünkü tam bin kez bıraktım."
+  },
+  {
+    "id": "q45",
+    "category": "aydinlar",
+    "stance": "ironik",
+    "author": "George Bernard Shaw",
+    "work": "Sağlık ve Alışkanlık Üzerine (kavramsal özet)",
+    "year": "20. yy",
+    "text": "Sigara içmeyi seviyorum ama tütünü bıraktığımda kendimi yeniden doğmuş gibi hissediyorum; insanı kendine köle eden bir alışkanlığa 'zevk' demek büyük bir yanılgıdır."
+  },
+  {
+    "id": "q46",
+    "category": "aydinlar",
+    "stance": "elestirel",
+    "author": "Johann Wolfgang von Goethe",
+    "work": "Sohbet ve Mektuplar (kavramsal özet)",
+    "year": "1820",
+    "text": "Dumanın doldurduğu bir odada ne temiz nefes kalır ne de incelik; doğanın saf havasını bozan her alışkanlık insan ruhunun berraklığına gölge düşürür."
+  },
+  {
+    "id": "q47",
+    "category": "tarih",
+    "stance": "tarihsel",
+    "author": "Peçevi İbrahim Efendi",
+    "work": "Peçevi Tarihi (sadeleştirilmiş aktarım)",
+    "year": "17. yy",
+    "text": "İngiliz kâfirleri, Hicri 1009 senesinde tütün denilen o kerih otu memleketimize getirdiler. Öyle bir hale geldi ki kahvehanelerde o murdar dumanın kesafetinden insanlar birbirini göremez oldu."
+  },
+  {
+    "id": "q48",
+    "category": "tarih",
+    "stance": "tarihsel",
+    "author": "Evliya Çelebi",
+    "work": "Seyahatnâme (gözlemler özeti)",
+    "year": "17. yy",
+    "text": "Yasak devrinde tütün müptelaları korkudan bacalardan duman çıkmasın diye küp ve kuyu diplerinde gizlenir, canları pahasına o acı dumanı çekmekten geri durmazlardı."
+  },
+  {
+    "id": "q49",
+    "category": "aydinlar",
+    "stance": "elestirel",
+    "author": "Yûsuf Nâbî",
+    "work": "Hayriyye (sadeleştirilmiş özet)",
+    "year": "1701",
+    "text": "Ne belâdır ki kokuşmuş bir dumanı zevk sanıp akçeni ateşe verir, temiz nefesini ve vaktini havaya savurursun."
+  },
+  {
+    "id": "q50",
+    "category": "aydinlar",
+    "stance": "elestirel",
+    "author": "Mehmed Âkif Ersoy",
+    "work": "Safahat — Mahalle Kahvesi (kavramsal özet)",
+    "year": "1911",
+    "text": "Mahalle kahvesi ki hâlâ Şark'ın o tembel, dumanlı ve hareketsiz uykusunu temsil eder; orada vakit de nefes de ömür de boşuna tükenir."
+  },
+  {
+    "id": "q51",
+    "category": "aydinlar",
+    "stance": "estetik",
+    "author": "Ahmet Hamdi Tanpınar",
+    "work": "Beş Şehir / Huzur (kavramsal özet)",
+    "year": "1946",
+    "text": "Eski İstanbul kahvehanelerinde nargilelerin fokurtusu ve yükselen duman, geçmiş zamanın ağırbaşlı sükûnetini ve şehrin kaybolan hafızasını hatırlatan bir dekor gibiydi."
+  },
+  {
+    "id": "q52",
+    "category": "aydinlar",
+    "stance": "ironik",
+    "author": "Sait Faik Abasıyanık",
+    "work": "İstanbul Hikâyeciliği (tematik özet)",
+    "year": "1950",
+    "text": "Burgazada'nın bir kıyı kahvesinde yakılan sigara, yalnız bir balıkçının ya da memurun derdini denize anlatırken eline aldığı en sessiz arkadaştır."
+  },
+  {
+    "id": "q53",
+    "category": "aydinlar",
+    "stance": "ironik",
+    "author": "Oğuz Atay",
+    "work": "Tutunamayanlar (tematik analiz özeti)",
+    "year": "1972",
+    "text": "Modern insan kalabalıkların ortasında ne diyeceğini ve ellerini nereye koyacağını bilemediğinde, bir sigara yakarak kendi yalnızlığına ince bir duman perdesi çeker."
+  },
+  {
+    "id": "q54",
+    "category": "tarih",
+    "stance": "tarihsel",
+    "author": "Babür İmparatoru Cihangir",
+    "work": "Tüzük-i Cihângîrî (yasağı özeti)",
+    "year": "1617",
+    "text": "Tütün kullanımının yarattığı zarar ve halkın mizacında açtığı bozulma açıkça görüldüğünden, memleketimizde bu maddenin içilmesi kesinlikle yasaklanmıştır."
+  },
+  {
+    "id": "q55",
+    "category": "tarih",
+    "stance": "tarihsel",
+    "author": "Rus Çarı I. Petro (Deli Petro)",
+    "work": "Tütün Reformu Gerekçesi (tarihsel özet)",
+    "year": "1697",
+    "text": "Eski yasaklar ne kadar sert olursa olsun, tütünü yasallaştırıp vergi ve ticaret nizamına bağlamak modernleşen bir devletin donanmasına ve hazinesine güç katacaktır."
+  },
+  {
+    "id": "q56",
+    "category": "tarih",
+    "stance": "manevi",
+    "author": "Kuzey Amerika Yerli Geleneği",
+    "work": "Keep Tobacco Sacred İlkesi (özet)",
+    "year": "Geleneksel",
+    "text": "Kutsal çubuk (Chanupa) sıradan bir eğlence ya da günlük bağımlılık aracı değildir; ondan yükselen duman yalnızca doğruluk, barış ve dua anlarında gökyüzüne sunulan bir yemindir."
+  },
+  {
+    "id": "q57",
+    "category": "tarih",
+    "stance": "estetik",
+    "author": "Japonya Edo Dönemi Geleneği",
+    "work": "Tabako-bon & Kiseru Kültürü (kültürel özet)",
+    "year": "17.–19. yy",
+    "text": "Edo şehrinin misafirperverliğinde küçük bir kiseru piposu ve tütün tepsisi, sohbetin zamanını yavaşlatan ve konuğa hürmeti gösteren zarif bir eşlikçidir."
+  },
+  {
+    "id": "q58",
+    "category": "maneviyat",
+    "stance": "manevi",
+    "author": "Sihizm Geleneği",
+    "work": "Rahit Maryada (Kurahit)",
+    "year": "1699",
+    "text": "Vaftizli bir Sih için tütün (tamaku) dört büyük yasaktan biridir; zira beden ve zihin berraklığı korunmadan ruhsal disiplin ayakta kalamaz."
+  },
+  {
+    "id": "q59",
+    "category": "bilim",
+    "stance": "bilimsel",
+    "author": "U.S. Surgeon General",
+    "work": "How Tobacco Smoke Causes Disease",
+    "year": "2010",
+    "text": "Tütün dumanına maruziyetin güvenli bir düzeyi yoktur. Tek bir sigaradan alınan duman bile kan damarlarının iç yüzeyine anında zarar verir."
+  },
+  {
+    "id": "q60",
+    "category": "maneviyat",
+    "stance": "manevi",
+    "author": "İbn Âbidîn",
+    "work": "Reddü'l-Muhtâr (kavramsal aktarım)",
+    "year": "19. yy",
+    "text": "Tütünün sarhoş edici olmadığı bilinse bile, şayet bir kimsenin bedenine veya aklına zarar verdiği tıbben sabit olursa o kişi için kesinlikle haram olur."
   }
 ]

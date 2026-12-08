@@ -1,0 +1,17 @@
+{
+  "name": "Sis Perdesi — Tütün ve Sigaranın Çok Disiplinli Anatomisi",
+  "short_name": "Sis Perdesi",
+  "description": "Tütün ve sigaranın tarihsel, biyokimyasal, ekonomik-ekolojik, hukuki, kültürel, fıkhi ve metafizik anatomisi; etkileşimli bırakma ve araştırma portalı.",
+  "lang": "tr",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070a0f",
+  "theme_color": "#070a0f",
+  "icons": [
+    {
+      "src": "assets/images/sis-perdesi-hero.jpg",
+      "sizes": "1200x800",
+      "type": "image/jpeg"
+    }
+  ]
+}
