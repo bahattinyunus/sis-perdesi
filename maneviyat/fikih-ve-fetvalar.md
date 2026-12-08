@@ -1,6 +1,6 @@
 # ⚖️ İslam Hukuku (Fıkıh) Perspektifi: Tarihi Tartışmalar ve Çağdaş Fetvalar
 
-> [← Bırakma Rehberi](../biyokimya/birakma-rehberi.md) | [Ana Sayfa](../README.md) | [Sonraki: Cinler, Koku ve İrade →](cinler-koku-ve-irade.md)
+> [← Kültür, Sinema ve Gençlik](../psikoloji-ve-sosyoloji/kultur-sinema-ve-genclik.md) | [Ana Sayfa](../README.md) | [Sonraki: Cinler, Koku ve İrade →](cinler-koku-ve-irade.md)
 
 Tütün, Hz. Muhammed (s.a.v.) döneminden yaklaşık bin yıl sonra Eski Dünya'ya ulaştığı için Kur'an-ı Kerim'de ve sahih hadislerde doğrudan ismiyle geçmez. İslam hukukunda bu tür sonradan ortaya çıkan meseleler (*nevâzil*), **kıyas**, **istislah (maslahat)** ve **makâsıdü'ş-şerîa** (dinin beş temel koruma hedefi: can, akıl, din, nesil ve mal) ilkeleri çerçevesinde değerlendirilir.
 
@@ -71,6 +71,7 @@ Fıkıh literatüründe eski dönemdeki *mekruh* görüşü, **tütünün zarar�
 ---
 
 > 📖 **İlgili Belgeler:**
+> - [Tütün Ekonomisi ve Bireysel İsraf Analizi](../ekonomi-ve-ekoloji/ekonomik-maliyet.md)
 > - [Cinler, Koku ve İrade İlişkisi](cinler-koku-ve-irade.md)
 > - [Metafizik Okuma: Nefes-i Rahmânî ve Ahir Zaman](metafizik-okuma.md)
 > - [Osmanlı'da Tütün Yasakları ve Kâtip Çelebi](../tarihce/osmanli-yasaklari.md)

@@ -41,7 +41,7 @@ Tasavvuf metafiziğinde **nefes**, sıradan bir oksijen-karbondioksit değişimi
 > *"Alem, Rahmân'ın nefesiyle (Nefes-i Rahmânî) varlık bulur ve her an o nefesle hayatla tazelenir. Nefes, ruhun bedendeki en latif tezahürüdür."*
 > — **Muhyiddîn İbnü'l-Arabî**, *el-Fütûhâtü'l-Mekkiyye* / *Fusûsu'l-Hikem* (kavramsal sentez)
 
-- Anadolu irfanında **Yunus Emre** de insan ömrünün ve sıhhatinin tek bir temiz nefese bağlı oluşunu şu dizelerle hatırlatır:
+- Osmanlı ve Anadolu irfanında sıhhatli bir nefesin bütün dünya saltanatından üstün olduğu ve her nefesin bir imtihan eşiği taşıdığı şu dizelerle hatırlatılır:
 
 > *"Olmaya devlet cihanda bir nefes sıhhat gibi."*
 > — **Muhibbî (Kanuni Sultan Süleyman)** (Nefesin ve sıhhatin tüm dünya saltanatından üstünlüğünü özetleyen meşhur beyit)

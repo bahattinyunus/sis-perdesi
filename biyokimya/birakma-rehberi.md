@@ -1,6 +1,6 @@
 # 🌱 Bilimsel Bırakma Rehberi ve Vücudun İyileşme Takvimi
 
-> [← Dopamin Döngüsü](dopamin-dongusu.md) | [Ana Sayfa](../README.md) | [Sonraki: Fıkıh ve Fetvalar →](../maneviyat/fikih-ve-fetvalar.md)
+> [← Dopamin Döngüsü](dopamin-dongusu.md) | [Ana Sayfa](../README.md) | [Sonraki: Ekonomik Maliyet →](../ekonomi-ve-ekoloji/ekonomik-maliyet.md)
 
 Sigara bağımlılığı güçlü bir nörokimyasal döngü olsa da, insan bedeni ve beyni olağanüstü bir **iyileşme ve kendini yenileme (nöroplastisite)** kapasitesine sahiptir. Bu rehber, Dünya Sağlık Örgütü (WHO) ve klinik rehberlerin kanıta dayalı yöntemlerini özetler.
 
@@ -70,5 +70,8 @@ Sigarayı bırakmak bir "mahrumiyet" veya "fedakârlık" değildir; aksine bir *
 ---
 
 > 📖 **İlgili Belgeler:**
+> - [21 Günlük İrade ve Bırakma Günlüğü Şablonu](../birakma-gunlugu-sablonu.md)
+> - [Etkileşimli Bırakma Araçları (Web)](../docs/index.html)
 > - [Nikotin Reseptörleri ve Dopamin Döngüsü](dopamin-dongusu.md)
+> - [Bağımlılık Psikolojisi ve Fagerström Testi](../psikoloji-ve-sosyoloji/bagimlilik-psikolojisi.md)
 > - [Tarihi ve Çağdaş Fıkıh Fetvaları](../maneviyat/fikih-ve-fetvalar.md)

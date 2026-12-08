@@ -100,3 +100,32 @@ Bu antoloji; tütün, duman, bağımlılık, nefes, sıhhat ve irade üzerine be
 
 > *"Modern dünya, hakikatin merkezinden uzaklaştıkça her şey giderek daha istikrarsız, dağınık ve geçici bir forma sürüklenir."*
 > — **René Guénon**, *Niceliğin Egemenliği ve Çağın Alametleri*
+
+---
+
+## 🌍 5. Ekonomi, İsraf ve Ekoloji Üzerine
+
+> *"Tütün kullanımının yol açtığı ekonomik yük, endüstrinin ödediği toplam vergi gelirlerini katbekat aşmaktadır. Tütünle mücadele yalnızca bir sağlık politikası değil, aynı zamanda akılcı bir iktisadi kalkınma stratejisidir."*
+> — **Dünya Sağlık Örgütü (WHO)** & **U.S. National Cancer Institute**, *The Economics of Tobacco and Tobacco Control*
+
+> *"Tütün yalnızca insan sağlığını değil, üzerinde yaşadığımız gezegenin tüm ekosistemini zehirlemektedir. Her yıl milyonlarca hektar orman yok edilirken, trilyonlarca zehirli izmarit toprağa ve denizlere karışmaktadır."*
+> — **Dünya Sağlık Örgütü (WHO)**, *Tobacco: Poisoning Our Planet* (2022)
+
+> *"Yeni nesil nikotin ürünleri agresif biçimde çocuklara ve gençlere pazarlanmaktadır. Elektronik sigaralar etkili bir sigara bırakma aracı olarak kanıtlanmamıştır; aksine gençler arasında yeni bir nikotin bağımlılığı dalgası başlatmaktadır."*
+> — **Dünya Sağlık Örgütü (WHO)**, *Call to Action on E-Cigarettes* (2023)
+
+> *"Saçıp savuranlar (mübezzirler) şeytanların kardeşleridir. Şeytan ise Rabbine karşı çok nankördür."*
+> — **Kur'an-ı Kerim**, İsrâ Suresi, 17/27
+
+---
+
+## 🧩 6. Bağımlılık Psikolojisi ve Toplumsal İyileşme Üzerine
+
+> *"Merak, bilimin olduğu kadar alışkanlığın da anahtarıdır. Dürtüye direnmek ya da ona teslim olmak yerine, bedende o an gerçekte ne hissettiğinizi yargılamadan gözlemlediğinizde, zihnin otomatik döngüsü çözülmeye başlar."*
+> — **Dr. Judson Brewer**, *The Craving Mind* (farkındalık temelli yaklaşım özeti)
+
+> *"Çocuklar ve ergenler yalnızca akranlarının baskısıyla değil, onlarca yıl boyunca özenle örülmüş kültürel imgelerin —sinema kahramanlarının, asi sembollerin ve dijital vitrinlerin— çekimiyle ilk nefeslerini alırlar."*
+> — **U.S. Surgeon General Raporu**, *Preventing Tobacco Use Among Youth and Young Adults*
+
+> *"Alışkanlıklar yok edilemez, yalnızca dönüştürülebilirler. Aynı ipucunu koruyup rutini değiştirdiğinizde, zihnin aradığı gerçek rahatlamayı zehir olmadan da elde edersiniz."*
+> — **Charles Duhigg**, *The Power of Habit* (alışkanlık döngüsü ilkesi)

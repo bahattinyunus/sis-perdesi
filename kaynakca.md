@@ -2,7 +2,7 @@
 
 > [← Ana Sayfaya Dön](README.md)
 
-Bu depoda yer alan tarihsel, tıbbi, biyokimyasal, fıkhi ve tasavvufi incelemeler aşağıdaki temel kaynaklar ve literatür ışığında derlenmiştir.
+Bu depoda yer alan tarihsel, tıbbi, biyokimyasal, ekonomik, ekolojik, psikolojik, fıkhi ve tasavvufi incelemeler aşağıdaki temel kaynaklar ve literatür ışığında derlenmiştir.
 
 ---
 
@@ -27,17 +27,39 @@ Bu depoda yer alan tarihsel, tıbbi, biyokimyasal, fıkhi ve tasavvufi incelemel
 - **İbn Sînâ**, *el-Kânûn fi't-Tıb* (Hava temizliği ve solunum hijyeni bahisleri).
 - **Richard Doll & Austin Bradford Hill**, "Smoking and Carcinoma of the Lung", *British Medical Journal (BMJ)*, 1950; ve *British Doctors Study*, 1954.
 - **Dünya Sağlık Örgütü (WHO)**, *WHO Report on the Global Tobacco Epidemic* ve *Tobacco Fact Sheets*.
+- **Dünya Sağlık Örgütü (WHO)**, *Call to Action on E-Cigarettes* (2023) ve ısıtılmış tütün ürünleri (HTP) bilgi notları.
 - **Uluslararası Kanser Araştırma Ajansı (IARC)**, *IARC Monographs on the Evaluation of Carcinogenic Risks to Humans: Tobacco Smoke and Involuntary Smoking* (Vol. 83 & Vol. 100E).
-- **U.S. Department of Health and Human Services (CDC / Surgeon General)**, *How Tobacco Smoke Causes Disease: The Biology and Behavioral Basis for Smoking-Attributable Disease* (2010) ve *Smoking Cessation: A Report of the Surgeon General* (2020).
+- **U.S. Department of Health and Human Services (CDC / Surgeon General)**, *How Tobacco Smoke Causes Disease: The Biology and Behavioral Basis for Smoking-Attributable Disease* (2010), *E-Cigarette Use Among Youth and Young Adults* (2016) ve *Smoking Cessation: A Report of the Surgeon General* (2020).
+- **Centers for Disease Control and Prevention (CDC)**, *Outbreak of Lung Injury Associated with the Use of E-Cigarette, or Vaping, Products (EVALI)* raporları (2019–2020).
 - **Neal L. Benowitz**, "Nicotine Addiction", *The New England Journal of Medicine (NEJM)*, 2010; 362:2295–2303.
-- **Allen Carr**, *The Easy Way to Stop Smoking* (*Sigarayı Bırakmanın Kolay Yolu*).
-- **Viktor E. Frankl**, *Man's Search for Meaning* (*İnsanın Anlam Arayışı*).
+- **Sarah E. Jackson, Martin J. Jarvis & Robert West**, "The price of a cigarette: 20 minutes of life?", *Addiction*, 2024.
 - **Türk Toraks Derneği**, *Tütün Kontrolü ve Sigara Bırakma Rehberleri*.
 - **T.C. Sağlık Bakanlığı**, *ALO 171 Sigara Bırakma Danışma Hattı* ve tütünle mücadele yayınları.
 
 ---
 
-## 🕌 3. İslam Hukuku (Fıkıh), Kelam, Tasavvuf ve Felsefe Kaynakları
+## 🌍 3. Ekonomi, Ekoloji ve Halk Sağlığı Politikası Kaynakları
+
+- **Dünya Sağlık Örgütü (WHO) & U.S. National Cancer Institute**, *The Economics of Tobacco and Tobacco Control* (NCI Tobacco Control Monograph 21), 2016.
+- **Mark Goodchild, Nigar Nargis & Edouard Tursan d'Espaignet**, "Global economic cost of smoking-attributable diseases", *Tobacco Control (BMJ)*, 2018; 27(1):58–64.
+- **Dünya Sağlık Örgütü (WHO)**, *Tobacco: Poisoning Our Planet*, 2022. (Ormansızlaşma, su ayak izi, karbon emisyonu ve izmarit mikroplastiği verileri).
+- **Dünya Sağlık Örgütü (WHO)**, *Framework Convention on Tobacco Control (FCTC)* (2003) ve *MPOWER* politika paketi.
+- **T.C. Mevzuatı**, *4207 Sayılı Tütün Ürünlerinin Zararlarının Önlenmesi ve Kontrolü Hakkında Kanun* (1996; 5727 sayılı değişiklik 2008; düz paket düzenlemesi 2019).
+
+---
+
+## 🧩 4. Bağımlılık Psikolojisi ve Sosyal Ağ Kaynakları
+
+- **Todd F. Heatherton, Lynn T. Kozlowski, Richard C. Frecker & Karl-Olov Fagerström**, "The Fagerström Test for Nicotine Dependence: a revision of the Fagerström Tolerance Questionnaire", *British Journal of Addiction*, 1991; 86(9):1119–1127.
+- **Nicholas A. Christakis & James H. Fowler**, "The Collective Dynamics of Smoking in a Large Social Network", *The New England Journal of Medicine (NEJM)*, 2008; 358:2249–2258.
+- **Judson Brewer**, *The Craving Mind: From Cigarettes to Smartphones to Love*, Yale University Press, 2017.
+- **Charles Duhigg**, *The Power of Habit* (*Alışkanlıkların Gücü*), Random House, 2012.
+- **Allen Carr**, *The Easy Way to Stop Smoking* (*Sigarayı Bırakmanın Kolay Yolu*).
+- **Viktor E. Frankl**, *Man's Search for Meaning* (*İnsanın Anlam Arayışı*).
+
+---
+
+## 🕌 5. İslam Hukuku (Fıkıh), Kelam, Tasavvuf ve Felsefe Kaynakları
 
 - **Kur'an-ı Kerim** (Bakara 2/195; Nisâ 4/29; A'râf 7/31, 157; İbrâhîm 14/22; Hicr 15/27–29; İsrâ 17/27; Rûm 30/41; Sebe' 34/14; Duhân 44/10; Rahmân 55/15).
 - **Hadis Kaynakları:** Buhârî (*Ezân*, 160; *Savm*, 51), Müslim (*Tahâret*, 1; *Mesâcid*, 74; *Sıyâm*, 183), Tirmizî (*Fiten*, 73), İbn Mâce (*Ahkâm*, 17), Mâlik (*Muvatta*, *Akdiye*, 31).
