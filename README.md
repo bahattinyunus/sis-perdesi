@@ -824,3 +824,18 @@ sis-perdesi/
 - **Referans Dosyaları:** [alintilar.md](alintilar.md) · [kronoloji.md](kronoloji.md) · [sozluk.md](sozluk.md) · [sss.md](sss.md) · [birakma-gunlugu-sablonu.md](birakma-gunlugu-sablonu.md) · [kaynakca.md](kaynakca.md) · [CHANGELOG.md](CHANGELOG.md)
 - **Katkıda Bulunma:** Tarihsel belgeler, hakemli tıbbi veriler, fıkhi metin referansları veya kavramsal düzeltmeler için [CONTRIBUTING.md](CONTRIBUTING.md) rehberini inceleyip Pull Request gönderebilir ya da Issue açabilirsiniz. Katkı öncesi `python scripts/validate_repo.py`, `python -m unittest discover -s tests -v` ve `node --check docs/app.js` kontrollerini çalıştırabilirsiniz.
 - **Lisans:** Bu depo içeriği eğitim, araştırma ve farkındalık amacıyla [MIT Lisansı](LICENSE) altında paylaşılmıştır.
+
+---
+
+<!-- ARAT-DYNAMICS-BRAND -->
+<p align="center">
+  <a href="https://github.com/ARAT-DYNAMICS">
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
+  </a>
+</p>
+
+<p align="center">
+  <strong>BUILDING WHAT COMES NEXT</strong><br/>
+  <sub>Designed &amp; engineered by <a href="https://github.com/ARAT-DYNAMICS"><strong>Arat Dynamics</strong></a> · Bahattin Yunus ÇETİN</sub>
+</p>
+<!-- /ARAT-DYNAMICS-BRAND -->
