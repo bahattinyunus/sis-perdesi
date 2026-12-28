@@ -4,6 +4,9 @@
 
 # 🌫️ Sis Perdesi (`sis-perdesi`)
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 > **Tütün ve Sigaranın Tarihsel, Biyokimyasal, Ekonomik-Ekolojik, Psikolojik, İslami ve Metafizik Anatomisi**
 >
 > *"Olmaya devlet cihanda bir nefes sıhhat gibi."* — **Muhibbî (Kanuni Sultan Süleyman)**
